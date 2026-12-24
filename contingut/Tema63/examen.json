@@ -1,0 +1,381 @@
+[
+ {
+  "id": "63.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Segons la idea vertebradora, què fa que un servei social sigui públic?",
+  "o": [
+   "Que els diners, l'accés i el control siguin públics",
+   "Que l'edifici sigui propietat d'una administració pública",
+   "Que hi treballin funcionaris",
+   "Que sigui gratuït per a tothom"
+  ],
+  "per": "L'amo de l'edifici i qui hi treballa no ho decideixen. Una plaça concertada és servei públic.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "63.2",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "El 2025, quin percentatge de les places de residència de Catalunya eren d'empreses mercantils?",
+  "r": 63,
+  "tol": 1,
+  "u": "%",
+  "per": "40.866 de 64.872 places. Les socials eren el 20,9 % i les públiques, el 16,1 % (Idescat).",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "63.3",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Què inclou el «sistema públic» segons l'article 2.2 de la Llei 12/2007?",
+  "o": [
+   "Els serveis públics i els privats acreditats i concertats",
+   "Només els serveis que gestiona personal de l'Administració",
+   "Tots els serveis socials que hi ha, també els de pagament",
+   "Els serveis de l'Estat i de la Seguretat Social"
+  ],
+  "per": "El conjunt es diu Xarxa de Serveis Socials d'Atenció Pública.",
+  "on": "dossier-que-son-els-serveis-socials"
+ },
+ {
+  "id": "63.4",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Una família amb bons ingressos i un fill amb discapacitat demana cita als serveis socials. Hi té dret?",
+  "o": [
+   "Sí, perquè l'accés és universal",
+   "No, perquè supera el límit de renda",
+   "Només si paga el cost sencer del servei",
+   "Només quan el cas sigui una urgència"
+  ],
+  "per": "Els serveis socials no són només per a pobres. La renda pot comptar en el copagament.",
+  "on": "dossier-que-son-els-serveis-socials"
+ },
+ {
+  "id": "63.5",
+  "part": "El sistema",
+  "t": "num",
+  "q": "Quants habitants ha de tenir, com a mínim, una àrea bàsica de serveis socials?",
+  "r": 20000,
+  "tol": 0,
+  "u": "habitants",
+  "per": "Article 34 de la Llei 12/2007. Els municipis més petits s'agrupen.",
+  "on": "els-dos-nivells"
+ },
+ {
+  "id": "63.6",
+  "part": "El sistema",
+  "t": "tria",
+  "q": "Quin d'aquests serveis és bàsic i no especialitzat?",
+  "o": [
+   "L'ajuda a domicili",
+   "La residència",
+   "El centre ocupacional",
+   "El centre residencial per a infants tutelats"
+  ],
+  "per": "També ho són la teleassistència i la intervenció socioeducativa no residencial.",
+  "on": "els-dos-nivells"
+ },
+ {
+  "id": "63.7",
+  "part": "El sistema",
+  "t": "tria",
+  "q": "Què aporta un equip de valoració?",
+  "o": [
+   "Diagnostica i determina l'accés a altres prestacions",
+   "Porta l'ajuda a domicili dels municipis petits de la comarca",
+   "Inspecciona les residències privades",
+   "Atén les urgències del cap de setmana"
+  ],
+  "per": "Article 18.4. Forma part dels serveis especialitzats.",
+  "on": "els-dos-nivells"
+ },
+ {
+  "id": "63.8",
+  "part": "El sistema",
+  "t": "tria",
+  "q": "Què vol dir que una prestació de la Cartera és garantida?",
+  "o": [
+   "Que es pot reclamar com un dret subjectiu",
+   "Que és gratuïta per a tothom, sense copagament",
+   "Que es concedeix mentre quedi pressupost",
+   "Que no cal cap valoració professional prèvia"
+  ],
+  "per": "Les no garantides, en canvi, depenen del crèdit disponible.",
+  "on": "les-prestacions-i-la-cartera"
+ },
+ {
+  "id": "63.9",
+  "part": "El sistema",
+  "t": "tria",
+  "q": "Quin problema té la Cartera que s'aplica avui?",
+  "o": [
+   "És la del 2010 i havia de durar quatre anys",
+   "No diu quins professionals han de portar cada servei",
+   "Només recull ajuts econòmics i no pas serveis",
+   "La va derogar el Decret 69/2020"
+  ],
+  "per": "És el Decret 142/2010. El 2024 es va consultar la ciutadania per fer-ne una de nova.",
+  "on": "les-prestacions-i-la-cartera"
+ },
+ {
+  "id": "63.10",
+  "part": "El sistema",
+  "t": "ordre",
+  "q": "Ordena el camí d'una persona dins d'un servei.",
+  "o": [
+   "Acollida",
+   "Valoració",
+   "Pla d'atenció",
+   "Prestació",
+   "Seguiment",
+   "Tancament"
+  ],
+  "per": "Les persones es perden als espais entre pas i pas. Per això cal comptar els dies.",
+  "on": "el-professional-de-referència"
+ },
+ {
+  "id": "63.11",
+  "part": "Públic i privat",
+  "t": "tria",
+  "q": "Què vol dir «FAC»?",
+  "o": [
+   "Finançament, accés i control",
+   "Família, administració i comunitat",
+   "Fons, autorització i concert",
+   "Formació, atenció i coordinació"
+  ],
+  "per": "Qui paga, qui decideix qui hi entra i qui respon si va malament.",
+  "on": "la-prova-del-fac"
+ },
+ {
+  "id": "63.12",
+  "part": "Públic i privat",
+  "t": "tria",
+  "q": "Un centre de dia municipal el porta una cooperativa. Quina fórmula és?",
+  "o": [
+   "Gestió delegada",
+   "Concert social",
+   "Gestió directa",
+   "Subvenció"
+  ],
+  "per": "El servei és públic i el gestiona una entitat privada (Decret 69/2020, art. 2.3).",
+  "on": "quatre-maneres-de-portar-un-servei"
+ },
+ {
+  "id": "63.13",
+  "part": "Públic i privat",
+  "t": "tria",
+  "q": "Una fundació té una residència i l'Administració hi ocupa quaranta places. Quina fórmula és?",
+  "o": [
+   "Concert social",
+   "Gestió delegada",
+   "Contracte de serveis",
+   "Comunicació prèvia"
+  ],
+  "per": "L'establiment és privat i entra a la xarxa pública (Decret 69/2020, art. 2.2).",
+  "on": "quatre-maneres-de-portar-un-servei"
+ },
+ {
+  "id": "63.14",
+  "part": "Públic i privat",
+  "t": "num",
+  "q": "Quants anys pot durar com a màxim un concert social, comptant-hi les pròrrogues?",
+  "r": 10,
+  "tol": 0,
+  "u": "anys",
+  "per": "Quatre anys inicials i pròrrogues de dos en dos (Decret 69/2020, art. 26).",
+  "on": "quatre-maneres-de-portar-un-servei"
+ },
+ {
+  "id": "63.15",
+  "part": "Públic i privat",
+  "t": "tria",
+  "q": "Què distingeix la iniciativa social de la mercantil?",
+  "o": [
+   "Que no té ànim de lucre",
+   "Que no pot cobrar mai res",
+   "Que només hi treballen persones voluntàries",
+   "Que no necessita autorització per obrir"
+  ],
+  "per": "Són fundacions, associacions o cooperatives. Reinverteixen els beneficis en la finalitat social.",
+  "on": "privat-vol-dir-dues-coses-diferents"
+ },
+ {
+  "id": "63.16",
+  "part": "Públic i privat",
+  "t": "ordre",
+  "q": "Ordena els graons que puja una entitat privada fins a la xarxa pública.",
+  "o": [
+   "Autorització",
+   "Registre",
+   "Acreditació",
+   "Provisió"
+  ],
+  "per": "Acreditat no vol dir concertat: dona la possibilitat de rebre finançament, no la seguretat.",
+  "on": "lescala-que-ha-de-pujar-una-entitat"
+ },
+ {
+  "id": "63.17",
+  "part": "Institucions i normes",
+  "t": "tria",
+  "q": "Qui inspecciona i sanciona en matèria de serveis socials?",
+  "o": [
+   "El Departament de Drets Socials i Inclusió",
+   "El consell comarcal de cada territori",
+   "La diputació de cada província",
+   "Cada entitat, amb el seu propi sistema de control de la qualitat"
+  ],
+  "per": "Article 29 de la Llei 12/2007. Els municipis hi col·laboren.",
+  "on": "dossier-institucions-publiques-i-entitats-privad"
+ },
+ {
+  "id": "63.18",
+  "part": "Institucions i normes",
+  "t": "tria",
+  "q": "Quin problema vol resoldre l'agència que crea la Llei 10/2025?",
+  "o": [
+   "Que l'atenció social i la sanitària vagin per separat",
+   "Que falten residències públiques a les comarques de muntanya",
+   "Que els municipis petits no tenen serveis bàsics",
+   "Que les entitats privades no estan registrades"
+  ],
+  "per": "És l'Agència d'Atenció Integrada Social i Sanitària. Busca un sol pla per a cada persona.",
+  "on": "dossier-institucions-publiques-i-entitats-privad"
+ },
+ {
+  "id": "63.19",
+  "part": "Institucions i normes",
+  "t": "tria",
+  "q": "Què permet el Decret llei 1/2026 respecte de la dependència?",
+  "o": [
+   "Que el programa individual el faci el Departament",
+   "Que el grau de dependència el decideixi la família",
+   "Que els ajuntaments deixin de prestar ajuda a domicili",
+   "Que s'hi accedeixi sense valoració"
+  ],
+  "per": "Fins aleshores el proposaven els serveis bàsics. Canvia els articles 17.d i 29.h de la Llei 12/2007.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "63.20",
+  "part": "Quatre recursos",
+  "t": "num",
+  "q": "Per cada 15.000 habitants, quants treballadors socials ha de tenir un equip bàsic?",
+  "r": 3,
+  "tol": 0,
+  "u": "treballadors socials",
+  "per": "I dos educadors socials. La ràtio es va fixar el 2007.",
+  "on": "recursos-humans"
+ },
+ {
+  "id": "63.21",
+  "part": "Quatre recursos",
+  "t": "num",
+  "q": "Quin percentatge mínim del cost dels equips bàsics ha de pagar la Generalitat?",
+  "r": 66,
+  "tol": 0,
+  "u": "%",
+  "per": "Article 62.2. La resta la posa l'ens local, que també paga el local i el material.",
+  "on": "recursos-econòmics"
+ },
+ {
+  "id": "63.22",
+  "part": "Quatre recursos",
+  "t": "tria",
+  "q": "Què és el mòdul social?",
+  "o": [
+   "El cost de l'atenció personal, que paga sempre l'Administració",
+   "La part del servei que ha de pagar la persona usuària segons la renda",
+   "L'edifici on es presta el servei",
+   "El preu que cobra una residència privada"
+  ],
+  "per": "Article 63.5. El copagament és la part de la persona.",
+  "on": "recursos-econòmics"
+ },
+ {
+  "id": "63.23",
+  "part": "Quatre recursos",
+  "t": "tria",
+  "q": "Quin document diu a què es compromet el servei amb la persona?",
+  "o": [
+   "La carta de serveis",
+   "L'organigrama",
+   "El pla d'autoprotecció",
+   "El registre de personal"
+  ],
+  "per": "Sense carta de serveis, cadascú promet una cosa diferent.",
+  "on": "recursos-administratius"
+ },
+ {
+  "id": "63.24",
+  "part": "Quatre recursos",
+  "t": "tria",
+  "q": "Un centre no ha rebut cap queixa en tot l'any. Què en penses?",
+  "o": [
+   "Que cal mirar si la gent sap on i com es fan",
+   "Que el servei funciona bé i no cal fer-hi cap canvi",
+   "Que els usuaris hi estan conformes",
+   "Que les queixes no serveixen per avaluar"
+  ],
+  "per": "Zero queixes sovint vol dir por o desconeixement.",
+  "on": "radiografia-dun-servei-en-deu-minuts"
+ },
+ {
+  "id": "63.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Al cas de l'Otília, qui ha de respondre de la rotació de cuidadores?",
+  "o": [
+   "L'ajuntament, perquè el servei és públic",
+   "L'empresa, perquè en contracta el personal",
+   "La Generalitat, perquè la dependència és seva",
+   "Ningú, perquè el contracte s'ha complert"
+  ],
+  "per": "Paga, dona accés i controla. Es delega la gestió, no la responsabilitat.",
+  "on": "dossier-cas-practic-breu-lotilia-i-les-onze-cuid"
+ },
+ {
+  "id": "63.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què es fa primer a Rocallobera?",
+  "o": [
+   "Aturar el tall de llum de la Yolanda",
+   "Obrir el telèfon cada dia",
+   "Reunir el grup de sis persones usuàries",
+   "Demanar més treballadores socials"
+  ],
+  "per": "El seu fill dorm amb una màquina per respirar. La urgència passa davant del programa.",
+  "on": "un-cas-resolt-en-esquema-rocallobera"
+ },
+ {
+  "id": "63.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què el programa «En deu dies» no castiga qui falta?",
+  "o": [
+   "Perquè les absències creixen amb l'espera",
+   "Perquè els usuaris no poden pagar cap multa",
+   "Perquè la integradora no vol sancionar ningú",
+   "Perquè només hi falta una persona de cada deu"
+  ],
+  "per": "Falta el 8 % amb deu dies d'espera i el 42 % amb més de trenta. I el servei és garantit.",
+  "on": "un-cas-resolt-en-esquema-rocallobera"
+ },
+ {
+  "id": "63.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "On s'ubica la SA «Qui em porta l'esmorzar?»?",
+  "o": [
+   "0210, RA1",
+   "0337, RA2",
+   "0344, RA2",
+   "0342, RA6"
+  ],
+  "per": "Organització de l'atenció a les persones en situació de dependència, de grau mitjà.",
+  "on": "situació-daprenentatge-qui-em-porta-lesmorzar"
+ }
+]

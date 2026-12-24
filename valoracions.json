@@ -15,5 +15,8 @@
  "55": {
   "facil": {"general": 7, "ajust": 0.5, "nota": 7.5, "per": "Les set portes i en Ventura lliguen gairebé tot el títol, i una orientadora ja ha vist moltes d'aquestes situacions. Costa retenir qui té cada competència i no barrejar les dades de FOESSA amb les de l'AROPE."},
   "practic": {"nota": 8.5, "fam": ["D", "A"], "per": "Resol sencer un programa per a un barri exclòs: urgència, eixos, pressupost i avaluació. Les set portes serveixen per analitzar qualsevol col·lectiu, i les teories ajuden a discutir l'encàrrec. L'esquelet del programa és al 62, i el desenvolupament comunitari, al 20 i al 21."}
- }
+ },
+ "63": {
+  "facil": {"general": 7, "ajust": 0, "nota": 7, "per": "Dues sigles, FAC i HAEM, aguanten tot el tema, i el passadís de les tres habitacions s'explica sol. Costa no barrejar concert social i gestió delegada, i retenir qui paga què i els articles. És un tema de gestió, i el perfil d'orientació hi ajuda poc."},
+  "practic": {"nota": 8, "fam": ["A", "B", "D"], "per": "Resol sencer un programa per arreglar un servei que no funciona: urgència, eixos, pressupost i avaluació. La radiografia d'un servei val per a qualsevol cas que passi en un centre. Però no dona el col·lectiu, que surt d'altres temes, i l'esquelet del programa és al 62."}}
 }
