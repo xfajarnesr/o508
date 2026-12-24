@@ -1,0 +1,73 @@
+{
+ "suposits": "https://claude.ai/artifact/GrvT7MsNKXYqo1UtayDAPk",
+ "fases": [
+  [
+   "Lectura i esquema",
+   10
+  ],
+  [
+   "El cas",
+   65
+  ],
+  [
+   "Situació d'aprenentatge",
+   85
+  ],
+  [
+   "Diversitat",
+   15
+  ],
+  [
+   "Revisió",
+   5
+  ]
+ ],
+ "families": [
+  [
+   "A",
+   "Intervenció social i educativa",
+   [
+    "Programa d'intervenció social",
+    "Programa d'intervenció educativa",
+    "Simulació de tècniques d'intervenció social"
+   ],
+   "Integració Social"
+  ],
+  [
+   "B",
+   "Autonomia personal",
+   [
+    "Programa d'hàbits d'autonomia personal",
+    "Simulació de tècniques d'habilitats bàsiques per a l'autonomia personal i social"
+   ],
+   "Atenció a Persones en Situació de Dependència, Integració Social o Educació Infantil"
+  ],
+  [
+   "C",
+   "Infància 0-6",
+   [
+    "Col·laboració entre famílies i escola infantil",
+    "Projecte educatiu per a infants",
+    "Programació de pràctica psicomotriu"
+   ],
+   "Educació Infantil"
+  ],
+  [
+   "D",
+   "Comunitat",
+   [
+    "Programa de desenvolupament comunitari"
+   ],
+   "Integració Social, Animació Sociocultural i Turística o Promoció d'Igualtat de Gènere"
+  ],
+  [
+   "E",
+   "Lleure, cultura i turisme",
+   [
+    "Programa d'animació cultural o turística",
+    "Dinamització d'un espai de lleure"
+   ],
+   "Animació Sociocultural i Turística"
+  ]
+ ]
+}
