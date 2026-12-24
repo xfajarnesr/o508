@@ -18,5 +18,9 @@
   "8": {
     "facil": {"general": 7.5, "ajust": 0.5, "nota": 8, "per": "És terreny conegut per a una orientadora i el fil és curt: cos, entorn i què hi fem. Costa no confondre autors i anys, i retenir les edats legals i els articles de la LDOIA."},
     "practic": {"nota": 8, "fam": ["A", "E"], "per": "Resol sencer un programa amb adolescents en un servei: urgència, eixos, pressupost i avaluació. També dona tècniques de taller i el guió de confidencialitat. L'esquelet del programa és al 62, i no serveix per a infància 0-6 ni per a dependència."}
+  },
+  "9": {
+    "facil": {"general": 7, "ajust": 0.5, "nota": 7.5, "per": "El fil és clar i l'orientació hi ajuda molt en identitat, família i amistats. Costa més que el 8 perquè hi ha molts autors i esquemes per no barrejar: Piaget, Marcia, Kohlberg, Turiel i Dunphy."},
+    "practic": {"nota": 8.5, "fam": ["A", "B"], "per": "Resol sencer un programa amb joves extutelats: urgència, eixos, pressupost i avaluació. Dona tècniques que es poden simular pas a pas, com el cercle i el dilema. L'esquelet del programa és al 62, i no serveix per a infància 0-6 ni per a gent gran."}
   }
 }

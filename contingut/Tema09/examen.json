@@ -1,0 +1,388 @@
+[
+ {
+  "id": "9.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quines tres feines es fan alhora a l'adolescència, segons el tema?",
+  "o": [
+   "Pensar, decidir i pertànyer",
+   "Créixer, estudiar i treballar",
+   "Obeir, discutir i marxar de casa",
+   "Explorar, competir i emparellar-se"
+  ],
+  "per": "És la idea vertebradora: pensar pel propi compte, decidir qui s'és i pertànyer a un grup.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "9.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Operacions formals",
+   "Identitat i moral",
+   "Conflictes",
+   "Família i amistat",
+   "Tècniques i norma",
+   "Cas i aula de cicle"
+  ],
+  "per": "Primer el que passa per dins, després les relacions i al final què s'hi fa.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "9.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge de joves de 17-18 anys s'ha sentit sol la major part del temps o sempre l'últim any?",
+  "r": 27.2,
+  "tol": 1,
+  "u": "%",
+  "per": "HBSC 2022, Catalunya. Als 11-12 anys és el 10,7 %.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "9.4",
+  "part": "Pensament formal",
+  "t": "tria",
+  "q": "Què vol dir que «el real és un cas del possible»?",
+  "o": [
+   "Que s'imaginen totes les situacions, no només la present",
+   "Que només es pot raonar sobre objectes que es poden tocar",
+   "Que el que és possible sempre s'acaba fent realitat",
+   "Que la fantasia substitueix la lògica fins als setze anys"
+  ],
+  "per": "És el tret central del pensament formal: es parteix de les possibilitats.",
+  "on": "què-canvia-del-real-al-possible"
+ },
+ {
+  "id": "9.5",
+  "part": "Pensament formal",
+  "t": "tria",
+  "q": "Què demostra la prova del pèndol?",
+  "o": [
+   "Si es canvia una sola variable cada vegada",
+   "Si es recorda una seqüència de moviments",
+   "Si s'entén que el pes no canvia amb la forma",
+   "Si es pot adoptar el punt de vista d'un altre"
+  ],
+  "per": "Raonar formalment vol dir aïllar variables i deixar fixes les altres.",
+  "on": "què-canvia-del-real-al-possible"
+ },
+ {
+  "id": "9.6",
+  "part": "Pensament formal",
+  "t": "tria",
+  "q": "Quina afirmació sobre el pensament formal és certa avui?",
+  "o": [
+   "Depèn del contingut i de l'experiència de cadascú",
+   "És universal i s'assoleix del tot als quinze anys",
+   "És idèntic en tots els camps en què es fa servir",
+   "Apareix sol, encara que no hi hagi aprenentatge"
+  ],
+  "per": "Fins i tot Piaget (1972) va admetre que podia arribar només en els camps coneguts.",
+  "on": "què-en-diem-avui-quatre-matisos"
+ },
+ {
+  "id": "9.7",
+  "part": "Pensament formal",
+  "t": "tria",
+  "q": "Què van trobar Gardner i Steinberg (2005)?",
+  "o": [
+   "Amb companys mirant, els adolescents arrisquen més",
+   "Amb companys mirant, els adults arrisquen més",
+   "Els adolescents no entenen les conseqüències del risc que corren",
+   "El risc és igual a totes les edats si hi ha públic"
+  ],
+  "per": "Els de 13 a 16 anys arriscaven aproximadament el doble. Els adults, igual.",
+  "on": "què-en-diem-avui-quatre-matisos"
+ },
+ {
+  "id": "9.8",
+  "part": "Identitat",
+  "t": "tria",
+  "q": "Quines dues preguntes fa servir Marcia?",
+  "o": [
+   "Si ha explorat i si s'ha compromès",
+   "Si té amics i si té parella estable",
+   "Si obeeix i si entén les normes",
+   "Si és autònom i si té ingressos"
+  ],
+  "per": "De la combinació en surten els quatre estats.",
+  "on": "la-identitat-derikson-a-marcia"
+ },
+ {
+  "id": "9.9",
+  "part": "Identitat",
+  "t": "tria",
+  "q": "«Seré advocada, com la mare», sense haver-s'ho plantejat mai. Quin estat és?",
+  "o": [
+   "Identitat prestada",
+   "Moratòria o recerca",
+   "Difusió de la identitat",
+   "Assoliment"
+  ],
+  "per": "Hi ha compromís sense exploració. També se'n diu hipoteca.",
+  "on": "la-identitat-derikson-a-marcia"
+ },
+ {
+  "id": "9.10",
+  "part": "Identitat",
+  "t": "tria",
+  "q": "Una noia prova coses i encara no decideix. Què necessita?",
+  "o": [
+   "Temps i proves reals, sense que es visqui com un fracàs",
+   "Que un adult triï per ella abans que perdi el curs",
+   "Que ningú no en parli fins que ho tingui decidit",
+   "Un diagnòstic, perquè la confusió és un trastorn"
+  ],
+  "per": "És la moratòria: explora i encara no s'hi compromet.",
+  "on": "la-identitat-derikson-a-marcia"
+ },
+ {
+  "id": "9.11",
+  "part": "Identitat",
+  "t": "num",
+  "q": "En la metaanàlisi de Kroger (2010), quin percentatge reculava d'estat d'identitat?",
+  "r": 15,
+  "tol": 1,
+  "u": "%",
+  "per": "El 36 % avançava i el 49 % es quedava igual. No és una escala que tothom puja.",
+  "on": "la-identitat-derikson-a-marcia"
+ },
+ {
+  "id": "9.12",
+  "part": "Moral",
+  "t": "ordre",
+  "q": "Ordena els nivells de Kohlberg segons la pregunta que es fan.",
+  "o": [
+   "Què hi guanyo?",
+   "Què esperen de mi?",
+   "Què és just per a tots?"
+  ],
+  "per": "Preconvencional, convencional i postconvencional.",
+  "on": "el-desenvolupament-moral"
+ },
+ {
+  "id": "9.13",
+  "part": "Moral",
+  "t": "tria",
+  "q": "«No soc cap xivato.» Quin tipus d'argument és?",
+  "o": [
+   "Convencional: lleialtat al grup",
+   "Preconvencional: por del càstig",
+   "Postconvencional: principi universal",
+   "Cap: és una falta de moral"
+  ],
+  "per": "És l'estadi 3. S'hi treballa ampliant qui són «els meus».",
+  "on": "el-desenvolupament-moral"
+ },
+ {
+  "id": "9.14",
+  "part": "Moral",
+  "t": "tria",
+  "q": "Què hi afegeix Carol Gilligan?",
+  "o": [
+   "Una ètica de la cura, no inferior a la de la justícia",
+   "Un setè estadi, reservat a persones molt formades",
+   "La idea que les noies raonen pitjor que els nois",
+   "La prova que la moral depèn només de la família"
+  ],
+  "per": "A «què és just?» s'hi suma «qui en surt mal parat?».",
+  "on": "el-desenvolupament-moral"
+ },
+ {
+  "id": "9.15",
+  "part": "Moral",
+  "t": "tria",
+  "q": "Segons Turiel, a quin domini pertany triar les amistats?",
+  "o": [
+   "Personal",
+   "Moral",
+   "Convencional",
+   "Jurídic"
+  ],
+  "per": "Moltes discussions a casa són malentesos de dominis.",
+  "on": "el-desenvolupament-moral"
+ },
+ {
+  "id": "9.16",
+  "part": "Moral",
+  "t": "tria",
+  "q": "Què fa avançar el raonament moral, segons Kohlberg?",
+  "o": [
+   "Trobar arguments millors i posar-se al lloc de l'altre",
+   "Rebre premis i càstigs clars, i sempre els mateixos, des de petit",
+   "Sentir xerrades sobre valors a tutoria",
+   "Complir les normes encara que no s'entenguin"
+  ],
+  "per": "Són el conflicte cognitiu i l'adopció de rols.",
+  "on": "el-desenvolupament-moral"
+ },
+ {
+  "id": "9.17",
+  "part": "Conflictes i tècniques",
+  "t": "num",
+  "q": "Quin percentatge d'alumnat d'11 a 18 anys ha estat maltractat a l'institut almenys un cop en dos mesos?",
+  "r": 14.7,
+  "tol": 1,
+  "u": "%",
+  "per": "HBSC 2022, Catalunya. Als 11-12 anys, el 20,4 %. En línia, el 7,5 %.",
+  "on": "dossier-principals-conflictes"
+ },
+ {
+  "id": "9.18",
+  "part": "Conflictes i tècniques",
+  "t": "tria",
+  "q": "Quan no es proposa mai una mediació?",
+  "o": [
+   "Quan hi ha assetjament",
+   "Quan discuteixen dos amics",
+   "Quan la norma no és clara",
+   "Quan ja han parlat entre ells"
+  ],
+  "per": "Hi ha desigualtat de poder i una persona a protegir. S'activa el protocol.",
+  "on": "dossier-principals-conflictes"
+ },
+ {
+  "id": "9.19",
+  "part": "Conflictes i tècniques",
+  "t": "ordre",
+  "q": "Ordena les preguntes del cercle restauratiu.",
+  "o": [
+   "Què ha passat?",
+   "Què pensaves en aquell moment?",
+   "A qui ha afectat?",
+   "Què necessites perquè s'arregli?",
+   "Què hi pot fer cadascú?"
+  ],
+  "per": "Va del fet a la reparació. El dany va abans que la culpa.",
+  "on": "el-cercle-restauratiu-cinc-preguntes"
+ },
+ {
+  "id": "9.20",
+  "part": "Conflictes i tècniques",
+  "t": "tria",
+  "q": "Com ha de ser un bon dilema moral?",
+  "o": [
+   "Versemblant, però no el fet real que acaba de passar",
+   "El fet real que acaba de passar, amb els noms dels implicats",
+   "Fantàstic, perquè ningú no s'hi pugui reconèixer",
+   "Amb una resposta correcta que el docent dona al final"
+  ],
+  "per": "Per al fet real hi ha el cercle.",
+  "on": "un-dilema-moral-en-sis-passos"
+ },
+ {
+  "id": "9.21",
+  "part": "Família i amistat",
+  "t": "tria",
+  "q": "Què és l'autonomia emocional?",
+  "o": [
+   "Veure els pares com a persones i no dependre'n per a tot",
+   "Organitzar-se els horaris, els diners i la bugada",
+   "Deixar de tenir relació amb la família als divuit",
+   "Tenir opinions diferents de les que hi ha a casa"
+  ],
+  "per": "No demana trencar. És diferent de la de conducta i de la de valors.",
+  "on": "emancipar-se-tres-autonomies-que-no-van-juntes"
+ },
+ {
+  "id": "9.22",
+  "part": "Família i amistat",
+  "t": "ordre",
+  "q": "Ordena les etapes del grup segons Dunphy.",
+  "o": [
+   "Colles petites, sovint separades",
+   "Dues colles que es troben",
+   "Es barregen",
+   "Colla mixta gran",
+   "Parelles i amics íntims"
+  ],
+  "per": "És del 1963 i convé citar-la com a pauta orientativa.",
+  "on": "lamistat-com-canvia"
+ },
+ {
+  "id": "9.23",
+  "part": "Família i amistat",
+  "t": "tria",
+  "q": "Què passa amb la confiança plena en els amics entre els 11-12 i els 15-16 anys?",
+  "o": [
+   "Baixa, del 48,6 % al 27,4 %",
+   "Puja, del 27,4 % al 48,6 %",
+   "Es manté a prop del 75 %",
+   "Baixa només entre els nois"
+  ],
+  "per": "HBSC 2022, Catalunya: «puc comptar amb els meus amics quan les coses van malament».",
+  "on": "la-cara-que-no-es-veu-la-soledat"
+ },
+ {
+  "id": "9.24",
+  "part": "Norma i pràctic",
+  "t": "tria",
+  "q": "Fins a quina edat poden durar les mesures assistencials de l'art. 151 de la LDOIA?",
+  "o": [
+   "21 anys",
+   "18 anys",
+   "23 anys",
+   "25 anys"
+  ],
+  "per": "Després de la majoria d'edat, amb el consentiment de la persona.",
+  "on": "emancipar-se-sense-xarxa-joves-extutelats"
+ },
+ {
+  "id": "9.25",
+  "part": "Norma i pràctic",
+  "t": "tria",
+  "q": "Quina part del Decret 279/2006 es pot citar?",
+  "o": [
+   "La mediació escolar, art. 23 a 28",
+   "El règim de faltes i sancions",
+   "Tot el text, que és plenament vigent",
+   "Cap, perquè la LEC el va anul·lar"
+  ],
+  "per": "El règim disciplinari està derogat: LEC, art. 37, i Decret 102/2010.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "9.26",
+  "part": "Norma i pràctic",
+  "t": "tria",
+  "q": "Al cas de la Jana, quina dada no ha mirat ningú?",
+  "o": [
+   "Ha perdut les amigues",
+   "Ha suspès tres matèries",
+   "El pare s'hi oposa",
+   "Li agrada el so"
+  ],
+  "per": "El cercle del mig del mapa de xarxa és buit.",
+  "on": "dossier-cas-practic-breu-la-jana"
+ },
+ {
+  "id": "9.27",
+  "part": "Norma i pràctic",
+  "t": "tria",
+  "q": "A La Riera, què s'ha de fer la mateixa setmana, abans del programa?",
+  "o": [
+   "Aixecar la suspensió de visites a tots vuit",
+   "Aconseguir que en Bilal digui el nom",
+   "Avisar les famílies de tots els joves",
+   "Redactar un full nou amb més normes"
+  ],
+  "per": "El càstig col·lectiu treu xarxa a qui no en té. I són majors d'edat.",
+  "on": "un-cas-resolt-en-esquema-la-riera"
+ },
+ {
+  "id": "9.28",
+  "part": "Norma i pràctic",
+  "t": "tria",
+  "q": "On encaixa la situació d'aprenentatge «El forat de la nevera»?",
+  "o": [
+   "0017 Habilitats socials, RA4",
+   "0340 Mediació comunitària, RA2",
+   "0016 Desenvolupament socioafectiu, RA1",
+   "1130 Intervenció amb joves, RA5"
+  ],
+  "per": "L'RA4 és el de gestió de conflictes. Mediació comunitària no és de la 508.",
+  "on": "dossier-aplicacio-a-laula-de-cicle"
+ }
+]
