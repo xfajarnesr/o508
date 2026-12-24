@@ -1,0 +1,378 @@
+[
+ {
+  "id": "31.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Segons la idea vertebradora, què protegeix un infant?",
+  "o": [
+   "Una cadena d'adults que ho veu, s'ho creu i ho comunica",
+   "Que l'infant aprengui aviat a defensar-se i a dir que no",
+   "Una llei prou dura amb qui maltracta",
+   "Que els serveis socials coneguin bé totes les famílies del barri"
+  ],
+  "per": "Si falla una baula, la millor llei no hi arriba.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "31.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre els blocs de l'exposició.",
+  "o": [
+   "Infància en risc",
+   "Maltractament",
+   "Circuit i revelació",
+   "Serveis especialitzats",
+   "Cas i aula de cicle"
+  ],
+  "per": "Segueix el títol oficial i acaba amb la pràctica.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "31.3",
+  "part": "Infància en risc",
+  "t": "tria",
+  "q": "Què separa el risc del desemparament?",
+  "o": [
+   "Si cal separar l'infant del nucli familiar",
+   "Si la família reconeix el problema",
+   "Si hi ha hagut una denúncia als Mossos",
+   "Si l'infant té menys de dotze anys"
+  ],
+  "per": "LDOIA, art. 102 i 105. En el risc se'l pot protegir a casa.",
+  "on": "quatre-paraules-que-no-són-sinònimes"
+ },
+ {
+  "id": "31.4",
+  "part": "Infància en risc",
+  "t": "ordre",
+  "q": "Ordena de menys a més gravetat.",
+  "o": [
+   "Factor de risc",
+   "Risc",
+   "Risc greu",
+   "Desemparament"
+  ],
+  "per": "El factor és una condició, encara no un fet. El desemparament demana separació.",
+  "on": "quatre-paraules-que-no-són-sinònimes"
+ },
+ {
+  "id": "31.5",
+  "part": "Infància en risc",
+  "t": "tria",
+  "q": "Qui elabora el compromís socioeducatiu?",
+  "o": [
+   "L'EAIA",
+   "El COCOBE",
+   "La Fiscalia de menors",
+   "L'escola, amb la família"
+  ],
+  "per": "És per al risc greu (LDOIA, art. 103.4). No és la carta de compromís educatiu.",
+  "on": "què-passa-després-el-procediment"
+ },
+ {
+  "id": "31.6",
+  "part": "Infància en risc",
+  "t": "tria",
+  "q": "Un nen porta sabates petites i la família no té diners. Què hi falta?",
+  "o": [
+   "Un ajut econòmic",
+   "Un expedient de risc",
+   "Un taller de criança per als pares",
+   "Una trucada urgent al 116 111"
+  ],
+  "per": "Si tingués el recurs, ho faria. Pobresa no és negligència.",
+  "on": "indicadors-de-risc-i-de-protecció"
+ },
+ {
+  "id": "31.7",
+  "part": "Maltractament",
+  "t": "tria",
+  "q": "Quina definició de violència fa servir la LOPIVI?",
+  "o": [
+   "Acció, omissió o tracte negligent que priva de drets",
+   "Qualsevol conducta que deixa lesions visibles",
+   "Tota agressió que faci un adult de la família de l'infant",
+   "El dany intencionat que un jutge ha donat per provat"
+  ],
+  "per": "Article 1.2. Deixar de fer el que cal també és violència.",
+  "on": "dossier-el-maltractament-infantil-indicadors"
+ },
+ {
+  "id": "31.8",
+  "part": "Maltractament",
+  "t": "tria",
+  "q": "Quin és un registre ben escrit?",
+  "o": [
+   "«Dimarts i dijous no portava esmorzar»",
+   "«La mare passa del nen»",
+   "«Sembla una família desestructurada»",
+   "«El veig trist perquè a casa el renyen massa»"
+  ],
+  "per": "Un fet amb dia. La resta són judicis o suposicions.",
+  "on": "un-indicador-no-és-una-prova"
+ },
+ {
+  "id": "31.9",
+  "part": "Maltractament",
+  "t": "tria",
+  "q": "Quants indicadors calen per comunicar?",
+  "o": [
+   "Cap nombre fix: n'hi ha prou amb indicis",
+   "Tres, i que siguin de tipus diferents",
+   "Dos, si els han vist dues persones",
+   "Un de físic o tres de conducta"
+  ],
+  "per": "La llei demana indicis, no proves. El dubte es consulta al 116 111.",
+  "on": "un-indicador-no-és-una-prova"
+ },
+ {
+  "id": "31.10",
+  "part": "Maltractament",
+  "t": "tria",
+  "q": "Separar germans per falta de places, quina forma de maltractament és?",
+  "o": [
+   "Institucional",
+   "Emocional",
+   "Negligència",
+   "Cap, és legal"
+  ],
+  "per": "El fa un servei quan una norma, una demora o un tracte perjudiquen l'infant.",
+  "on": "les-formes-principals"
+ },
+ {
+  "id": "31.11",
+  "part": "Circuit i revelació",
+  "t": "tria",
+  "q": "Un indici sense perill immediat. A qui es comunica?",
+  "o": [
+   "Als serveis socials bàsics",
+   "Al 112",
+   "A l'ICAA",
+   "A ningú fins que es repeteixi"
+  ],
+  "per": "I per escrit. Canvien la porta i la pressa, no el deure.",
+  "on": "tres-portes-segons-el-que-passa"
+ },
+ {
+  "id": "31.12",
+  "part": "Circuit i revelació",
+  "t": "num",
+  "q": "Quin número té Infància Respon?",
+  "r": 116111,
+  "tol": 0,
+  "u": "telèfon",
+  "per": "Atén les 24 hores, tots els dies de l'any. També serveix per consultar dubtes.",
+  "on": "tres-portes-segons-el-que-passa"
+ },
+ {
+  "id": "31.13",
+  "part": "Circuit i revelació",
+  "t": "tria",
+  "q": "La direcció no vol comunicar un cas. Què fa el professional?",
+  "o": [
+   "Ho comunica ell igualment",
+   "S'espera a la reunió següent",
+   "Ho parla amb la família",
+   "Ho deixa en mans del COCOBE"
+  ],
+  "per": "El deure de l'article 16 de la LOPIVI és de cada professional.",
+  "on": "tres-portes-segons-el-que-passa"
+ },
+ {
+  "id": "31.14",
+  "part": "Circuit i revelació",
+  "t": "ordre",
+  "q": "Ordena els passos de «CALMA».",
+  "o": [
+   "Creu-lo",
+   "Agraeix",
+   "Lliure relat",
+   "Mai culpa, mai secret",
+   "Avisa i apunta"
+  ],
+  "per": "Una sola pregunta oberta, i cap més.",
+  "on": "com-es-rep-una-revelació"
+ },
+ {
+  "id": "31.15",
+  "part": "Circuit i revelació",
+  "t": "tria",
+  "q": "Una nena et demana que li guardis el secret. Què li dius?",
+  "o": [
+   "Que no pots, i a qui ho diràs",
+   "Que sí, perquè no perdi la confiança",
+   "Que ho haurà d'explicar ella a la mare",
+   "Que ja en parlareu quan estigui més tranquil·la"
+  ],
+  "per": "No es promet res que no es pugui complir.",
+  "on": "com-es-rep-una-revelació"
+ },
+ {
+  "id": "31.16",
+  "part": "Circuit i revelació",
+  "t": "tria",
+  "q": "Per a què serveix Barnahus?",
+  "o": [
+   "Per atendre en una sola casa la violència sexual",
+   "Per acollir infants separats de la família",
+   "Per valorar famílies que volen adoptar",
+   "Per atendre les trucades d'infants les 24 hores"
+  ],
+  "per": "Evita la victimització secundària (LDOIA, art. 87 i 93.2).",
+  "on": "com-es-rep-una-revelació"
+ },
+ {
+  "id": "31.17",
+  "part": "Norma i terminis",
+  "t": "num",
+  "q": "En quants dies es comunica el desemparament a la Fiscalia?",
+  "r": 2,
+  "tol": 0,
+  "u": "dies",
+  "per": "LDOIA, art. 108.1.",
+  "on": "què-passa-després-el-procediment"
+ },
+ {
+  "id": "31.18",
+  "part": "Norma i terminis",
+  "t": "num",
+  "q": "Quants mesos té la família per oposar-se al desemparament davant del jutge?",
+  "r": 3,
+  "tol": 0,
+  "u": "mesos",
+  "per": "Des de la notificació (LDOIA, art. 113.1).",
+  "on": "què-passa-després-el-procediment"
+ },
+ {
+  "id": "31.19",
+  "part": "Norma i terminis",
+  "t": "num",
+  "q": "A quina edat de la víctima comença a comptar la prescripció dels delictes sexuals contra menors?",
+  "r": 35,
+  "tol": 0,
+  "u": "anys",
+  "per": "Codi penal, art. 132.1. Parlar tard no vol dir mentir.",
+  "on": "com-es-rep-una-revelació"
+ },
+ {
+  "id": "31.20",
+  "part": "Norma i terminis",
+  "t": "tria",
+  "q": "Si l'agressor és a casa, què prioritza l'article 84 de la LDOIA?",
+  "o": [
+   "Que se'n vagi l'agressor",
+   "Que l'infant ingressi en un centre",
+   "Que la família faci mediació",
+   "Que l'infant visqui amb els avis"
+  ],
+  "per": "Protegir no sempre vol dir separar l'infant.",
+  "on": "intervenció-amb-les-famílies"
+ },
+ {
+  "id": "31.21",
+  "part": "Serveis",
+  "t": "tria",
+  "q": "Qui té la tutela d'un infant en acolliment familiar?",
+  "o": [
+   "La Generalitat",
+   "La família acollidora",
+   "Els pares, com sempre",
+   "El jutjat de família"
+  ],
+  "per": "La família acollidora en té la guarda.",
+  "on": "acolliment-familiar"
+ },
+ {
+  "id": "31.22",
+  "part": "Serveis",
+  "t": "num",
+  "q": "Quants mesos dura, com a màxim, l'acolliment d'urgència i diagnòstic?",
+  "r": 6,
+  "tol": 0,
+  "u": "mesos",
+  "per": "Decret 63/2022, art. 78.2. S'hi preveuen excepcions en interès de l'infant.",
+  "on": "acolliment-familiar"
+ },
+ {
+  "id": "31.23",
+  "part": "Serveis",
+  "t": "tria",
+  "q": "En què es diferencien un centre obert i un CRAE?",
+  "o": [
+   "Al centre obert l'infant dorm a casa seva",
+   "El CRAE és només per a més de 16 anys",
+   "El centre obert el decideix un jutge",
+   "El CRAE és un recurs de justícia juvenil"
+  ],
+  "per": "El centre obert és diürn. El CRAE és residencial.",
+  "on": "centres-dacollida-i-residencials"
+ },
+ {
+  "id": "31.24",
+  "part": "Serveis",
+  "t": "num",
+  "q": "A partir de quina edat ha de consentir l'infant la seva adopció?",
+  "r": 12,
+  "tol": 0,
+  "u": "anys",
+  "per": "Codi civil, art. 235-40. Abans, se l'escolta si té prou judici.",
+  "on": "adopció"
+ },
+ {
+  "id": "31.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què mostra el registre de la Gal·la?",
+  "o": [
+   "Que no sabia quan tornaria a veure la mare",
+   "Que les visites li feien mal",
+   "Que la família acollidora no la calmava",
+   "Que tenia un trastorn de conducta"
+  ],
+  "per": "L'escola fa previsible el dimarts i envia fets a l'equip que segueix l'acolliment.",
+  "on": "dossier-cas-practic-breu-la-galla"
+ },
+ {
+  "id": "31.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què és urgent a El Rellotge?",
+  "o": [
+   "Comunicar el que ha dit l'Abril i anul·lar la cita",
+   "Parlar amb la mare i la parella per aclarir-ho",
+   "Fer de seguida els tallers de dir que no a les tres escoles",
+   "Tornar a preguntar a l'Abril amb una psicòloga"
+  ],
+  "per": "La persona de qui parla viu a casa seva. Ningú no li torna a preguntar res.",
+  "on": "un-cas-resolt-en-esquema-el-rellotge"
+ },
+ {
+  "id": "31.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què els tallers amb infants no van al principi?",
+  "o": [
+   "Perquè primer hi ha d'haver adults que sàpiguen escoltar",
+   "Perquè els infants petits no els entenen",
+   "Perquè el pressupost no arriba fins al febrer",
+   "Perquè cal el permís de la Fiscalia per fer-los a les escoles"
+  ],
+  "per": "Començar per aquí carrega la protecció sobre qui és més petit.",
+  "on": "un-cas-resolt-en-esquema-el-rellotge"
+ },
+ {
+  "id": "31.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A quin mòdul s'ubica la SA «La targeta de butxaca»?",
+  "o": [
+   "0018, RA2",
+   "0339, RA1",
+   "0337, RA4",
+   "0011, RA3"
+  ],
+  "per": "Intervenció amb famílies i atenció als infants en risc social. El 0339 és de la 625.",
+  "on": "situació-daprenentatge-la-targeta-de-butxaca"
+ }
+]
