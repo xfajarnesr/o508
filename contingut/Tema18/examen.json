@@ -1,0 +1,378 @@
+[
+ {
+  "id": "18.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quina és la idea vertebradora del tema?",
+  "o": [
+   "La manera de planificar ja és part de la intervenció",
+   "Una bona agenda cultural ha de tenir actes cada setmana",
+   "Els tràmits s'han de deixar per al final del projecte",
+   "L'èxit d'un projecte es mesura amb els assistents"
+  ],
+  "per": "Si la gent no ha decidit res, pot sortir bé com a espectacle i fallar com a animació.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "18.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Què és planificar l'ASC",
+   "Fases",
+   "Elements",
+   "Tècniques",
+   "Recursos i tràmits",
+   "El projecte com a eix"
+  ],
+  "per": "Després venen el cas, l'aula i la conclusió.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "18.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge de les persones enquestades participava en associacions culturals el 2025?",
+  "r": 12.1,
+  "tol": 0.3,
+  "u": "%",
+  "per": "El 2023 eren el 16 %. És de l'Enquesta de participació cultural.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "18.4",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Què defineix la democràcia cultural?",
+  "o": [
+   "Que la gent pugui fer cultura i decidir-la",
+   "Que la cultura arribi a tothom a bon preu",
+   "Que els tècnics triïn sempre els millors artistes",
+   "Que cada barri tingui el seu equipament"
+  ],
+  "per": "Acostar la cultura a la gent és democratització. Fer-la és democràcia cultural.",
+  "on": "de-la-democratització-a-la-democràcia-cultural"
+ },
+ {
+  "id": "18.5",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Quina és la prova de la porta?",
+  "o": [
+   "Mirar qui té les claus de l'equipament",
+   "Comptar quanta gent entra cada tarda",
+   "Comprovar que la porta sigui accessible",
+   "Preguntar l'opinió a la gent que surt"
+  ],
+  "per": "Si una entitat té les claus, comença a ser un projecte d'animació.",
+  "on": "de-la-democratització-a-la-democràcia-cultural"
+ },
+ {
+  "id": "18.6",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Quin tret és propi de la planificació de l'animació?",
+  "o": [
+   "L'adhesió és voluntària",
+   "L'avaluació és externa",
+   "La urgència ho marca tot",
+   "El tècnic ho decideix tot"
+  ],
+  "per": "Si la proposta no interessa, la sala queda buida.",
+  "on": "què-canvia-respecte-de-la-planificació-general"
+ },
+ {
+  "id": "18.7",
+  "part": "Conceptes i fases",
+  "t": "ordre",
+  "q": "Ordena els graus de participació de Trilla i Novella, de menys a més.",
+  "o": [
+   "Simple",
+   "Consultiva",
+   "Projectiva",
+   "Metaparticipació"
+  ],
+  "per": "Hi van, opinen, ho fan i decideixen com es decideix.",
+  "on": "els-graus-de-participació"
+ },
+ {
+  "id": "18.8",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Un grup de joves tria, presenta i munta un cicle de cinema. Quin grau és?",
+  "o": [
+   "Projectiva",
+   "Consultiva",
+   "Simple",
+   "Metaparticipació"
+  ],
+  "per": "Fan seu el projecte. Si demanessin canviar com es decideix, seria metaparticipació.",
+  "on": "els-graus-de-participació"
+ },
+ {
+  "id": "18.9",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Què compara la taula dels absents?",
+  "o": [
+   "Qui ve a l'equipament i qui viu al municipi",
+   "Qui s'ha apuntat a l'acte i qui ha pagat la quota",
+   "Els actes d'aquest any i els de l'any anterior",
+   "Els voluntaris previstos i els que s'han presentat"
+  ],
+  "per": "La diferència és el punt de partida del projecte.",
+  "on": "la-diagnosi-buscar-qui-no-hi-és"
+ },
+ {
+  "id": "18.10",
+  "part": "Conceptes i fases",
+  "t": "tria",
+  "q": "Què és el traspàs en un projecte d'animació?",
+  "o": [
+   "Que un grup o entitat el continuï amb suport",
+   "Que l'ajuntament el tanqui del tot quan s'acaba l'any",
+   "Que una empresa se'n quedi la programació",
+   "Que l'animador el repeteixi en un altre barri"
+  ],
+  "per": "És una opció pròpia de la reprogramació: que l'animador ja no calgui.",
+  "on": "avaluar-i-deixar-anar"
+ },
+ {
+  "id": "18.11",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Quin d'aquests és un objectiu de procés?",
+  "o": [
+   "Que vuit joves programin tres sessions abans del juny",
+   "Que vinguin seixanta persones noves abans del desembre",
+   "Que es facin deu concerts gratuïts durant tot l'estiu",
+   "Que millori la convivència entre els veïns del barri"
+  ],
+  "per": "Diu què farà el grup, no només quanta gent vindrà.",
+  "on": "objectius-de-resultat-i-objectius-de-procés"
+ },
+ {
+  "id": "18.12",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Quina és la barrera més freqüent, que no surt a cap plànol?",
+  "o": [
+   "No sentir-se convidat",
+   "No tenir ascensor",
+   "No saber l'horari",
+   "No poder pagar"
+  ],
+  "per": "Per això cal anar a buscar qui no hi és.",
+  "on": "accessibilitat-i-gènere-des-del-disseny"
+ },
+ {
+  "id": "18.13",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Què vol dir que una programació «fa camí»?",
+  "o": [
+   "Que d'una activitat se'n passa a una altra amb més paper",
+   "Que les activitats es van canviant de barri cada mes",
+   "Que el calendari s'omple a poc a poc, sense deixar cap buit durant l'any",
+   "Que hi ha una sortida o una ruta cada trimestre"
+  ],
+  "per": "Del concert al taller, i del taller a portar-lo.",
+  "on": "activitats-varietat-amb-sentit"
+ },
+ {
+  "id": "18.14",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Per què es fa servir el compte enrere?",
+  "o": [
+   "Perquè la data de l'activitat és fixa",
+   "Perquè estalvia fer un pressupost",
+   "Perquè el demana el Decret 267/2016",
+   "Perquè no calen responsables"
+  ],
+  "per": "Es parteix del dia D i es posen les tasques cap enrere.",
+  "on": "el-compte-enrere"
+ },
+ {
+  "id": "18.15",
+  "part": "Tècniques",
+  "t": "num",
+  "q": "Un taller té 480 € de despeses fixes i 3 € de material per persona. Amb una quota de 15 €, quantes inscripcions calen per no perdre diners?",
+  "r": 40,
+  "tol": 0,
+  "u": "persones",
+  "per": "480 / (15 - 3). És el punt d'equilibri.",
+  "on": "el-punt-dequilibri"
+ },
+ {
+  "id": "18.16",
+  "part": "Tècniques",
+  "t": "num",
+  "q": "Un risc té probabilitat 2 i impacte 3. Quina puntuació té a la matriu?",
+  "r": 6,
+  "tol": 0,
+  "u": "punts",
+  "per": "Es multipliquen. A partir de 6 cal un pla B escrit.",
+  "on": "la-matriu-de-riscos"
+ },
+ {
+  "id": "18.17",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Què és una escaleta?",
+  "o": [
+   "El guió del dia, amb hores i responsables",
+   "La llista de material que s'ha de comprar",
+   "El pressupost desglossat per activitats",
+   "El pla de tot l'any, amb els mesos i els objectius"
+  ],
+  "per": "Ha de cabre en un full i portar-la tothom.",
+  "on": "lescaleta-i-la-llista-de-control"
+ },
+ {
+  "id": "18.18",
+  "part": "Recursos i tràmits",
+  "t": "num",
+  "q": "Quants dirigents calen, com a mínim, en un casal amb 36 infants de 6 a 12 anys?",
+  "r": 4,
+  "tol": 0,
+  "u": "dirigents",
+  "per": "Tres desenes, i un més perquè en sobren 6, que són més de 4.",
+  "on": "activitats-amb-menors-el-decret-2672016"
+ },
+ {
+  "id": "18.19",
+  "part": "Recursos i tràmits",
+  "t": "num",
+  "q": "Amb quants dies d'antelació, com a mínim, s'ha de comunicar un casal per via electrònica?",
+  "r": 7,
+  "tol": 0,
+  "u": "dies",
+  "per": "Decret 267/2016, article 10. És obligatori a partir de 4 dies seguits o de 2 nits.",
+  "on": "activitats-amb-menors-el-decret-2672016"
+ },
+ {
+  "id": "18.20",
+  "part": "Recursos i tràmits",
+  "t": "tria",
+  "q": "A partir de 25 participants, qui ha de ser responsable d'un casal?",
+  "o": [
+   "Un director o directora de lleure",
+   "Un monitor o monitora de lleure",
+   "Un educador o educadora social",
+   "Un mestre o mestra en actiu"
+  ],
+  "per": "Fins a 24 n'hi ha prou amb un monitor o monitora.",
+  "on": "activitats-amb-menors-el-decret-2672016"
+ },
+ {
+  "id": "18.21",
+  "part": "Recursos i tràmits",
+  "t": "tria",
+  "q": "L'ajuntament no contesta una sol·licitud de llicència en un mes. Què vol dir?",
+  "o": [
+   "Que està denegada",
+   "Que està concedida",
+   "Que no en calia cap",
+   "Que cal pagar taxes"
+  ],
+  "per": "El silenci és negatiu: Decret 112/2010, article 114.",
+  "on": "actes-oberts-al-públic-cal-permís"
+ },
+ {
+  "id": "18.22",
+  "part": "Recursos i tràmits",
+  "t": "tria",
+  "q": "Quins actes queden fora de la Llei 11/2009 des de la Llei 5/2017?",
+  "o": [
+   "Els comunitaris, a fora i de fins a 500 persones",
+   "Els gratuïts, encara que hi vagin més de mil persones",
+   "Els que organitza qualsevol empresa del poble",
+   "Els que es fan en una sala amb llicència de bar"
+  ],
+  "per": "Continuen valent les ordenances, la via pública i l'assegurança.",
+  "on": "actes-oberts-al-públic-cal-permís"
+ },
+ {
+  "id": "18.23",
+  "part": "Recursos i tràmits",
+  "t": "tria",
+  "q": "Quin mínim de l'ajut s'ha de pagar a una entitat en atorgar-lo, segons la Llei 11/2023?",
+  "o": [
+   "El 50 %",
+   "El 25 %",
+   "El 66 %",
+   "El 90 %"
+  ],
+  "per": "Article 17. També preveu convocatòries plurianuals quan sigui possible.",
+  "on": "els-diners-pressupost-subvenció-i-contracte"
+ },
+ {
+  "id": "18.24",
+  "part": "Recursos i tràmits",
+  "t": "tria",
+  "q": "En quina situació és el Projecte de llei de drets culturals?",
+  "o": [
+   "En tràmit al Parlament",
+   "Vigent des del 2025",
+   "Derogat pel Govern",
+   "Rebutjat pel Ple"
+  ],
+  "per": "Al novembre de 2026 era en fase d'esmenes. No es pot citar com a llei vigent.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "18.25",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "Què va canviar quan en Biel va afegir un quart dia al casal?",
+  "o": [
+   "Calia comunicar-lo i tenir percentatge de titulats",
+   "Calia demanar una llicència municipal d'espectacle públic",
+   "Calia tancar les inscripcions als més petits",
+   "Calia fer-lo en una casa de colònies registrada"
+  ],
+  "per": "Són quatre dies seguits. A més, amb 36 infants cal un altre dirigent i un director.",
+  "on": "dossier-cas-practic-breu-en-biel-i-el-quart-dia-"
+ },
+ {
+  "id": "18.26",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "A L'Envelat, per on comença el programa?",
+  "o": [
+   "Per obrir una sala al grup que balla al porxo",
+   "Per contractar més concerts i tallers per a la gent jove",
+   "Per suprimir les activitats de les dones grans",
+   "Per canviar d'empresa i de catàleg d'actes"
+  ],
+  "per": "És urgent, barat i simbòlic: ja són a la porta.",
+  "on": "dossier-del-tema-al-suposit-practic"
+ },
+ {
+  "id": "18.27",
+  "part": "Supòsit i aula",
+  "t": "num",
+  "q": "L'Envelat gasta 60.000 € en 148 actes amb 5.920 assistències. Quantes persones hi ha de mitjana per acte?",
+  "r": 40,
+  "tol": 0,
+  "u": "persones",
+  "per": "5.920 / 148. El cost és d'uns 10 € per assistència.",
+  "on": "dossier-del-tema-al-suposit-practic"
+ },
+ {
+  "id": "18.28",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "Quin mòdul sembla fet per al tema però no és de la 508?",
+  "o": [
+   "Activitats d'oci i temps lliure",
+   "Animació i gestió cultural",
+   "Desenvolupament comunitari",
+   "Dinamització grupal"
+  ],
+  "per": "El 1123 i el 1129 (Informació juvenil) només es citen com a interrelació.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
