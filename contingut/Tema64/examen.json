@@ -1,0 +1,387 @@
+[
+ {
+  "id": "64.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Segons la idea vertebradora, què és una unitat de convivència?",
+  "o": [
+   "El que passa entre les persones que hi viuen",
+   "La llista de persones empadronades al pis",
+   "El grup de parents fins al segon grau",
+   "La parella i els fills que en depenen"
+  ],
+  "per": "Qui cuida, qui paga, qui decideix i qui calla. Per això cada casa necessita el seu projecte.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "64.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Concepte i dinàmica",
+   "Projecte",
+   "Programació",
+   "Tècniques",
+   "Avaluació",
+   "Cas i aula de cicle"
+  ],
+  "per": "Segueix l'ordre del títol oficial i acaba amb la pràctica.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "64.3",
+  "part": "Concepte i dinàmica",
+  "t": "tria",
+  "q": "Un germà que viu lluny i truca cada diumenge. Què és?",
+  "o": [
+   "Família, però no unitat de convivència",
+   "Unitat de convivència, però no família",
+   "Part de la llar segons l'Idescat",
+   "Nucli familiar monoparental"
+  ],
+  "per": "La família és un vincle. La unitat de convivència comparteix casa i organització.",
+  "on": "cinc-paraules-que-es-confonen"
+ },
+ {
+  "id": "64.4",
+  "part": "Concepte i dinàmica",
+  "t": "num",
+  "q": "Quin percentatge de les llars catalanes eren parelles amb fills el 2021?",
+  "r": 33,
+  "tol": 0.5,
+  "u": "%",
+  "per": "Idescat, 2021. És el tipus més freqüent, però només una de cada tres.",
+  "on": "tipologia-com-vivim-a-catalunya"
+ },
+ {
+  "id": "64.5",
+  "part": "Concepte i dinàmica",
+  "t": "tria",
+  "q": "En les llars monoparentals, quina part té una dona com a adulta?",
+  "o": [
+   "Unes tres de cada quatre",
+   "Aproximadament la meitat",
+   "Una de cada tres, més o menys",
+   "Pràcticament totes, el 98 %"
+  ],
+  "per": "287.100 de 373.500 llars (Idescat, 2021).",
+  "on": "tipologia-com-vivim-a-catalunya"
+ },
+ {
+  "id": "64.6",
+  "part": "Concepte i dinàmica",
+  "t": "tria",
+  "q": "Què és el límit difús, en el model de Minuchin?",
+  "o": [
+   "Tothom opina de tot i costa tenir espai propi",
+   "Ningú no sap res del que els passa als altres",
+   "Les normes són clares i es poden parlar",
+   "La família no té contacte amb el barri"
+  ],
+  "per": "Els límits poden ser clars, rígids o difusos. Pregunta: es pot tancar una porta?",
+  "on": "dinàmica-com-es-mou-una-casa"
+ },
+ {
+  "id": "64.7",
+  "part": "Concepte i dinàmica",
+  "t": "tria",
+  "q": "Quina pregunta explora l'equilibri del sistema?",
+  "o": [
+   "Si això millora, qui hi perd alguna cosa?",
+   "Quants metres quadrats té l'habitatge?",
+   "Qui és el titular del contracte?",
+   "Quants ingressos entren cada mes a casa?"
+  ],
+  "per": "Una conducta pot fer una funció. Si es treu, cal oferir una alternativa.",
+  "on": "dinàmica-com-es-mou-una-casa"
+ },
+ {
+  "id": "64.8",
+  "part": "Concepte i dinàmica",
+  "t": "ordre",
+  "q": "Ordena aquests moments del cicle vital familiar.",
+  "o": [
+   "Començar a conviure",
+   "Arribada d'infants",
+   "Adolescència",
+   "Fills que marxen",
+   "Envelliment i dependència"
+  ],
+  "per": "Avui no és una línia: hi ha tornades, segones parelles i cases amb dues etapes alhora.",
+  "on": "dinàmica-com-es-mou-una-casa"
+ },
+ {
+  "id": "64.9",
+  "part": "Projecte",
+  "t": "ordre",
+  "q": "Ordena els sis passos del projecte.",
+  "o": [
+   "Acollir la demanda",
+   "Conèixer la casa",
+   "Entendre-ho junts",
+   "Pactar",
+   "Acompanyar",
+   "Revisar i tancar"
+  ],
+  "per": "La revisió pot fer tornar a conèixer la casa. El que és urgent no espera el diagnòstic.",
+  "on": "sis-passos"
+ },
+ {
+  "id": "64.10",
+  "part": "Projecte",
+  "t": "tria",
+  "q": "Una filla demana hores per dutxar el pare. Quina és la primera resposta?",
+  "o": [
+   "Tramitar-les i, alhora, seure amb tots",
+   "Dir-li que primer cal un diagnòstic complet",
+   "Proposar una residència per al pare",
+   "Derivar-la a teràpia familiar"
+  ],
+  "per": "La demanda es respecta i la necessitat es busca a sota.",
+  "on": "de-la-demanda-a-la-necessitat"
+ },
+ {
+  "id": "64.11",
+  "part": "Projecte",
+  "t": "tria",
+  "q": "Què diferencia programa i projecte en aquest tema?",
+  "o": [
+   "El programa atén moltes cases; el projecte, una",
+   "El programa és anual; el projecte dura dos anys o més",
+   "El programa el fa l'ajuntament; el projecte, una entitat",
+   "El programa té pressupost; el projecte no en pot tenir"
+  ],
+  "per": "El projecte concreta què es farà amb aquesta unitat de convivència.",
+  "on": "per-què-un-projecte-per-a-cada-casa"
+ },
+ {
+  "id": "64.12",
+  "part": "Programació",
+  "t": "tria",
+  "q": "Què no pot faltar al «full de la nevera»?",
+  "o": [
+   "El que farà el servei",
+   "El diagnòstic complet",
+   "La firma del jutge",
+   "La llista de deutes"
+  ],
+  "per": "Si només hi ha deures per a la família, no és un acord.",
+  "on": "cinc-àrees-dintervenció"
+ },
+ {
+  "id": "64.13",
+  "part": "Programació",
+  "t": "tria",
+  "q": "Quin objectiu de l'àrea domèstica està ben escrit?",
+  "o": [
+   "Sopar asseguts quatre dies per setmana, a partir del març",
+   "Millorar els hàbits d'alimentació de tota la unitat familiar",
+   "Fer que els pares siguin conscients del problema que tenen",
+   "Treballar l'organització de la llar de manera transversal"
+  ],
+  "per": "És petit, es veu si s'ha fet i té data.",
+  "on": "cinc-àrees-dintervenció"
+ },
+ {
+  "id": "64.14",
+  "part": "Programació",
+  "t": "tria",
+  "q": "Què s'ha de comptar abans de tancar el calendari?",
+  "o": [
+   "Les hores de cura de cada persona",
+   "Les visites que falten per justificar",
+   "Els professionals que hi intervenen",
+   "Els anys que fa que els atenen els serveis"
+  ],
+  "per": "Si totes les tasques noves són de la mare, el projecte no reparteix: afegeix.",
+  "on": "la-programació-també-reparteix-les-cures"
+ },
+ {
+  "id": "64.15",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Què mostra l'ecomapa?",
+  "o": [
+   "La casa i les relacions amb l'entorn",
+   "Tres generacions de la família",
+   "El plànol de l'habitatge amb els mobles",
+   "Les fases del cicle vital"
+  ],
+  "per": "El va proposar Ann Hartman (1978). El genograma mira cap endins i enrere.",
+  "on": "genograma-i-ecomapa"
+ },
+ {
+  "id": "64.16",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Com es representa una dona en un genograma?",
+  "o": [
+   "Amb un cercle",
+   "Amb un quadrat",
+   "Amb un triangle",
+   "Amb una creu"
+  ],
+  "per": "Home, quadrat. Dona, cercle. La creu indica una mort.",
+  "on": "genograma-i-ecomapa"
+ },
+ {
+  "id": "64.17",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "«Quan el pare s'aixeca de taula, què fa la Berta?» Quina tècnica és?",
+  "o": [
+   "Pregunta circular",
+   "Reformulació",
+   "Escultura",
+   "Modelatge"
+  ],
+  "per": "Descriu el joc entre tots sense buscar culpables.",
+  "on": "la-sessió-familiar-i-les-preguntes-que-obren"
+ },
+ {
+  "id": "64.18",
+  "part": "Tècniques",
+  "t": "ordre",
+  "q": "Ordena el modelatge a domicili.",
+  "o": [
+   "La professional ho fa davant",
+   "Ho fan junts",
+   "La família ho fa amb la professional al costat",
+   "La família ho fa sola"
+  ],
+  "per": "Es retira l'ajuda a poc a poc, allà on la rutina ha de passar.",
+  "on": "la-sessió-familiar-i-les-preguntes-que-obren"
+ },
+ {
+  "id": "64.19",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Quan no es pot fer mediació familiar?",
+  "o": [
+   "Quan hi ha violència masclista",
+   "Quan hi ha persones grans",
+   "Quan hi ha fills menors d'edat a casa",
+   "Quan les parts no són parents"
+  ],
+  "per": "Llei 15/2009, art. 6: no s'inicia o s'interromp.",
+  "on": "ajuda-a-domicili-mediació-i-teràpia-qui-fa-què"
+ },
+ {
+  "id": "64.20",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Qui troba l'acord en una mediació?",
+  "o": [
+   "Les parts, amb l'ajuda de la persona mediadora",
+   "La persona mediadora, que n'imposa un",
+   "El jutge, a proposta de la persona mediadora i dels advocats",
+   "L'equip de serveis socials, en una reunió"
+  ],
+  "per": "Qui media facilita la comunicació, no pren partit i no imposa.",
+  "on": "ajuda-a-domicili-mediació-i-teràpia-qui-fa-què"
+ },
+ {
+  "id": "64.21",
+  "part": "Avaluació i norma",
+  "t": "num",
+  "q": "Quina és la puntuació màxima de l'APGAR familiar?",
+  "r": 10,
+  "tol": 0,
+  "u": "punts",
+  "per": "Cinc preguntes amb 0, 1 o 2 punts (Smilkstein, 1978). El respon cadascú.",
+  "on": "dossier-avaluacio-de-la-intervencio"
+ },
+ {
+  "id": "64.22",
+  "part": "Avaluació i norma",
+  "t": "tria",
+  "q": "El pare posa un 9 a l'APGAR i la filla, un 3. Què en fas?",
+  "o": [
+   "Parlar de la diferència",
+   "Fer-ne la mitjana, que dona un 6 per a tots dos",
+   "Repetir-lo fins que coincideixin",
+   "Descartar el de la filla"
+  ],
+  "per": "La mitjana amagaria la notícia. L'eina orienta una conversa.",
+  "on": "dossier-avaluacio-de-la-intervencio"
+ },
+ {
+  "id": "64.23",
+  "part": "Avaluació i norma",
+  "t": "num",
+  "q": "Quin article de la LDOIA preveu l'ajuda a domicili com a mesura de risc?",
+  "r": 104,
+  "tol": 0,
+  "u": "(article)",
+  "per": "Art. 104.d. El 102 defineix el risc i el 103 diu qui hi intervé.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "64.24",
+  "part": "Avaluació i norma",
+  "t": "num",
+  "q": "Quantes persones, com a màxim, poden formar una convivència d'ajuda mútua si no són parents?",
+  "r": 4,
+  "tol": 0,
+  "u": "persones",
+  "per": "Codi civil, art. 240-2. Neix amb escriptura o al cap de dos anys.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "64.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què vol en Ramon, quan algú li ho pregunta?",
+  "o": [
+   "Tornar a viure a casa seva",
+   "Anar a viure amb en Toni",
+   "Entrar en una residència",
+   "Quedar-se al llit de la Berta"
+  ],
+  "per": "Ningú no li ho havia preguntat. El pla prepara el retorn amb SAD i teleassistència.",
+  "on": "dossier-cas-practic-breu-en-ramon"
+ },
+ {
+  "id": "64.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què és el primer que es fa a Les Voltes?",
+  "o": [
+   "Anul·lar la mediació i parlar amb la Sònia sola",
+   "Refer els 14 plans de treball amb cada família",
+   "Fer un torn de neteja per a les set cuines",
+   "Obrir un expedient per l'àvia del pis 6"
+  ],
+  "per": "Hi ha indicis de violència masclista. La seguretat va abans que el programa.",
+  "on": "un-cas-resolt-en-esquema-les-voltes"
+ },
+ {
+  "id": "64.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quina és la contradicció del cas de Les Voltes?",
+  "o": [
+   "Demanen ordre i hi ha un sol pla per a 14 cases",
+   "Demanen un programa per a tot l'edifici i no hi ha pressupost",
+   "Demanen més visites i falten professionals",
+   "Demanen acords i els veïns no es coneixen"
+  ],
+  "per": "Nou dels catorze plans, el 64 %, no estan ni signats.",
+  "on": "un-cas-resolt-en-esquema-les-voltes"
+ },
+ {
+  "id": "64.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "En quin mòdul de la 508 s'ubica la SA «Qui viu aquí?»",
+  "o": [
+   "0344 Metodologia de la intervenció social",
+   "0339 Atenció a les unitats de convivència",
+   "0340 Mediació comunitària, a segon curs",
+   "0343 Sistemes augmentatius i alternatius"
+  ],
+  "per": "RA1. El 0339 té el nom del tema, però és de la 625.",
+  "on": "situació-daprenentatge-qui-viu-aquí"
+ }
+]
