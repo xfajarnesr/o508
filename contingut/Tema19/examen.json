@@ -1,0 +1,388 @@
+[
+ {
+  "id": "19.1",
+  "part": "Avaluar i controlar",
+  "t": "tria",
+  "q": "Quina frase descriu el control i no l'avaluació?",
+  "o": [
+   "S'han fet 30 de les 34 trobades previstes",
+   "Les persones més aïllades no hi venen i cal canviar l'horari",
+   "El programa no calia, perquè ja n'hi havia un de semblant al barri",
+   "El projecte s'ha de tancar perquè perjudica qui hi participa"
+  ],
+  "per": "El control compara el que s'ha fet amb el previst. Les altres tres jutgen i porten a una decisió.",
+  "on": "paraules-que-es-confonen"
+ },
+ {
+  "id": "19.2",
+  "part": "Avaluar i controlar",
+  "t": "tria",
+  "q": "Què converteix una recollida de dades en una avaluació?",
+  "o": [
+   "Que serveixi per jutjar i decidir",
+   "Que la faci una persona externa a l'entitat",
+   "Que tingui un qüestionari amb escala numèrica",
+   "Que es faci quan el projecte ja s'ha acabat"
+  ],
+  "per": "Si no pot canviar cap decisió, és un tràmit.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "19.3",
+  "part": "Avaluar i controlar",
+  "t": "tria",
+  "q": "Què vol dir la sigla «UVEE»?",
+  "o": [
+   "Útil, viable, ètica i exacta",
+   "Única, vàlida, eficaç i eficient",
+   "Útil, voluntària, externa i exacta",
+   "Unànime, viable, ètica i econòmica"
+  ],
+  "per": "Són els quatre grups d'estàndards d'una bona avaluació.",
+  "on": "les-condicions-duna-bona-avaluació"
+ },
+ {
+  "id": "19.4",
+  "part": "Avaluar i controlar",
+  "t": "tria",
+  "q": "A mig curs l'equip mira les dades per millorar el taller. Quina funció té aquesta avaluació?",
+  "o": [
+   "Formativa",
+   "Final",
+   "Diferida",
+   "D'impacte"
+  ],
+  "per": "La formativa serveix per corregir mentre es fa. La sumativa jutja al final (Scriven).",
+  "on": "tipus-davaluació"
+ },
+ {
+  "id": "19.5",
+  "part": "Disseny i comparació",
+  "t": "ordre",
+  "q": "Ordena les cinc preguntes de l'avaluació, de la primera a l'última.",
+  "o": [
+   "Cal fer-ho?",
+   "Té sentit tal com està pensat?",
+   "Es fa com tocava?",
+   "Ha canviat res per nosaltres?",
+   "Val el que costa?"
+  ],
+  "per": "Necessitat, disseny, implementació, impacte i eficiència. No té sentit saltar-se'n cap.",
+  "on": "les-cinc-preguntes"
+ },
+ {
+  "id": "19.6",
+  "part": "Disseny i comparació",
+  "t": "tria",
+  "q": "Un taller s'ha fet la meitat dels dies i amb un altre monitor. Quina avaluació falla primer?",
+  "o": [
+   "La de la implementació",
+   "La de l'impacte",
+   "La de les necessitats",
+   "La de l'eficiència"
+  ],
+  "per": "No es pot mesurar l'efecte d'una cosa que no s'ha arribat a fer com estava previst.",
+  "on": "les-cinc-preguntes"
+ },
+ {
+  "id": "19.7",
+  "part": "Disseny i comparació",
+  "t": "tria",
+  "q": "Què és el contrafactual?",
+  "o": [
+   "El que hauria passat sense la intervenció",
+   "L'opinió contrària d'una part de l'equip",
+   "L'error que es comet en recollir les dades",
+   "El resultat que s'esperava en el disseny inicial"
+  ],
+  "per": "L'impacte és la diferència entre el que ha passat i el contrafactual.",
+  "on": "la-comparació-què-hauria-passat-sense-nosaltres"
+ },
+ {
+  "id": "19.8",
+  "part": "Disseny i comparació",
+  "t": "tria",
+  "q": "Només tens una mesura d'abans i una de després. Què pots dir amb honestedat?",
+  "o": [
+   "Que hi ha hagut un canvi durant el programa",
+   "Que el canvi és degut al programa que s'ha fet",
+   "Que el programa ha estat eficient en relació amb el cost",
+   "Que el programa no ha tingut cap efecte"
+  ],
+  "per": "Sense comparació no se sap per què ha canviat.",
+  "on": "la-comparació-què-hauria-passat-sense-nosaltres"
+ },
+ {
+  "id": "19.9",
+  "part": "Disseny i comparació",
+  "t": "num",
+  "q": "Al projecte B-MINCOME, quantes llars hi havia al grup de control?",
+  "r": 383,
+  "tol": 0,
+  "u": "llars",
+  "per": "Es va sortejar qui rebia la renda: 1.000 llars amb l'ajut i 383 de control (informe preliminar de 2019).",
+  "on": "la-comparació-què-hauria-passat-sense-nosaltres"
+ },
+ {
+  "id": "19.10",
+  "part": "Disseny i comparació",
+  "t": "tria",
+  "q": "Quin criteri va afegir l'OCDE a la llista el 2019?",
+  "o": [
+   "La coherència",
+   "La pertinència",
+   "La sostenibilitat",
+   "L'eficiència"
+  ],
+  "per": "Mira si la intervenció encaixa amb les altres que ja hi ha.",
+  "on": "models"
+ },
+ {
+  "id": "19.11",
+  "part": "Disseny i comparació",
+  "t": "tria",
+  "q": "Quin model avalua la qualitat d'un servei mirant estructura, procés i resultat?",
+  "o": [
+   "El de Donabedian",
+   "El de Tyler, per objectius",
+   "El de Stake, responent",
+   "El de Patton, orientat a l'ús"
+  ],
+  "per": "Va bé per a residències, centres de dia o CRAE.",
+  "on": "models"
+ },
+ {
+  "id": "19.12",
+  "part": "Procés i eines",
+  "t": "ordre",
+  "q": "Ordena els passos del procés d'avaluació.",
+  "o": [
+   "Pregunta",
+   "Criteri",
+   "Indicador",
+   "Instrument",
+   "Recollida",
+   "Anàlisi"
+  ],
+  "per": "Després venen la decisió i el retorn. Els tres primers es fan abans de començar.",
+  "on": "dossier-el-proces-davaluacio"
+ },
+ {
+  "id": "19.13",
+  "part": "Procés i eines",
+  "t": "tria",
+  "q": "Quan s'ha d'escriure la regla de decisió?",
+  "o": [
+   "Abans de tenir cap dada nova",
+   "Quan ja es coneixen els primers resultats",
+   "Durant l'informe final",
+   "Quan la demani qui paga"
+  ],
+  "per": "Amb els resultats al davant, sempre es troba una manera de dir que han anat bé.",
+  "on": "dossier-el-proces-davaluacio"
+ },
+ {
+  "id": "19.14",
+  "part": "Procés i eines",
+  "t": "tria",
+  "q": "«18 cuidadores de les 95 que coneix el CAP.» Quin tipus d'indicador és?",
+  "o": [
+   "De cobertura",
+   "De recursos",
+   "De satisfacció",
+   "D'activitat"
+  ],
+  "per": "Diu a quantes persones s'arriba de totes les que ho necessiten.",
+  "on": "de-lobjectiu-a-lindicador"
+ },
+ {
+  "id": "19.15",
+  "part": "Procés i eines",
+  "t": "tria",
+  "q": "Una bàscula sempre marca dos quilos de més. Com és aquesta eina?",
+  "o": [
+   "Fiable, però no vàlida",
+   "Vàlida, però no fiable",
+   "Ni fiable ni vàlida",
+   "Fiable i també vàlida"
+  ],
+  "per": "Repeteix el mateix resultat, però no mesura el que ha de mesurar.",
+  "on": "validesa-i-fiabilitat"
+ },
+ {
+  "id": "19.16",
+  "part": "Procés i eines",
+  "t": "tria",
+  "q": "Per què és mala idea que l'enquesta la reparteixi qui dona el menjar?",
+  "o": [
+   "Perquè la gent respon el que queda bé",
+   "Perquè no té prou formació en estadística",
+   "Perquè la llei ho prohibeix de manera expressa",
+   "Perquè així l'enquesta deixa de ser quantitativa"
+  ],
+  "per": "És el biaix de desitjabilitat social. S'arregla amb anonimat i una altra persona.",
+  "on": "un-qüestionari-que-serveixi"
+ },
+ {
+  "id": "19.17",
+  "part": "Dades i organització",
+  "t": "tria",
+  "q": "Davant d'una casella d'un registre, quina pregunta diu si s'ha de mantenir?",
+  "o": [
+   "Qui la mirarà, quin dia i què pot canviar?",
+   "Quants anys fa que l'equip l'omple sense queixar-se'n?",
+   "La demanen també els altres serveis del municipi?",
+   "Es pot respondre amb un sí o un no?"
+  ],
+  "per": "És la prova de la casella. Si no hi ha resposta, s'esborra.",
+  "on": "quant-costa"
+ },
+ {
+  "id": "19.18",
+  "part": "Dades i organització",
+  "t": "tria",
+  "q": "Què vol dir triangular?",
+  "o": [
+   "Contrastar fonts, mètodes o moments diferents",
+   "Repartir les dades en tres grups de la mateixa mida",
+   "Repetir tres vegades la mateixa enquesta a les mateixes persones",
+   "Tenir tres signatures a l'informe"
+  ],
+  "per": "Si coincideixen, la conclusió guanya força. Si no, hi ha alguna cosa per entendre.",
+  "on": "triangular"
+ },
+ {
+  "id": "19.19",
+  "part": "Dades i organització",
+  "t": "tria",
+  "q": "«Els conflictes han baixat un 50 %», diu la memòria. Eren 4 i ara són 2. Què hi falla?",
+  "o": [
+   "Es dona un percentatge amb nombres molt petits",
+   "El percentatge està mal calculat",
+   "Hi falta la nota mitjana de satisfacció",
+   "S'hauria de separar per tipus d'instrument"
+  ],
+  "per": "Amb nombres petits es dona el recompte.",
+  "on": "quatre-paranys-amb-els-nombres"
+ },
+ {
+  "id": "19.20",
+  "part": "Dades i organització",
+  "t": "num",
+  "q": "Van començar 40 persones, en van acabar 18 i 7 han trobat feina. Quin percentatge n'ha trobat, sobre les que van començar?",
+  "r": 17.5,
+  "tol": 0.5,
+  "u": "%",
+  "per": "7 de 40 són el 17,5 %. El 39 % surt de dividir només per les que van acabar.",
+  "on": "quatre-paranys-amb-els-nombres"
+ },
+ {
+  "id": "19.21",
+  "part": "Dades i organització",
+  "t": "num",
+  "q": "A partir de quina edat pot consentir un menor el tractament de les seves dades?",
+  "r": 14,
+  "tol": 0,
+  "u": "anys",
+  "per": "Article 7 de la LO 3/2018. Abans, ho ha de fer qui en té la potestat.",
+  "on": "les-dades-personals"
+ },
+ {
+  "id": "19.22",
+  "part": "Investigació-acció i normes",
+  "t": "ordre",
+  "q": "Ordena els quatre moments de la investigació-acció.",
+  "o": [
+   "Planificar",
+   "Actuar",
+   "Observar",
+   "Reflexionar"
+  ],
+  "per": "«PAOR». I es torna a planificar, sabent-ne més.",
+  "on": "dossier-la-metodologia-dinvestigacio-accio"
+ },
+ {
+  "id": "19.23",
+  "part": "Investigació-acció i normes",
+  "t": "tria",
+  "q": "Què la distingeix d'una consulta als usuaris?",
+  "o": [
+   "Que ells trien la pregunta i decideixen",
+   "Que la porta un expert",
+   "Que fa servir mètodes qualitatius i no nombres",
+   "Que els resultats serveixen per a qualsevol barri"
+  ],
+  "per": "Si només opinen, és una consulta, que també està bé però es diu diferent.",
+  "on": "què-la-distingeix"
+ },
+ {
+  "id": "19.24",
+  "part": "Investigació-acció i normes",
+  "t": "tria",
+  "q": "Quin article de la Llei 12/2007 obliga a la participació en l'avaluació, amb retorn?",
+  "o": [
+   "L'article 56",
+   "L'article 40",
+   "L'article 17",
+   "L'article 62"
+  ],
+  "per": "Preveu informació, debat i retorn. L'article 40 es va derogar el juliol de 2026 (Llei 11/2026).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "19.25",
+  "part": "Investigació-acció i normes",
+  "t": "tria",
+  "q": "Què ha de publicar l'Administració segons l'article 12.3 de la Llei 19/2014?",
+  "o": [
+   "Els criteris i el resultat de l'avaluació dels plans",
+   "Les actes de totes les reunions dels equips tècnics",
+   "Els noms de les persones que han participat en els programes",
+   "Només el pressupost dels plans aprovats"
+  ],
+  "per": "També la metodologia. És la llei de transparència.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "19.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "La Mariona truca a qui va plegar del club de feina. Quina és la sorpresa més gran?",
+  "o": [
+   "Que sis havien plegat perquè tenien feina",
+   "Que ningú no li vol agafar el telèfon",
+   "Que tothom es queixa de la monitora del club",
+   "Que la majoria volia tornar l'endemà mateix"
+  ],
+  "per": "Marxar no era sempre un fracàs. La inserció passa a ser de 13 sobre 40, el 32,5 %.",
+  "on": "dossier-cas-practic-breu-la-mariona-i-el-9-2"
+ },
+ {
+  "id": "19.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Al Molí Nou les queixes pugen 17 i al barri veí, sense pistes, 19. Què se'n pot concloure?",
+  "o": [
+   "Que el programa no en sembla la causa",
+   "Que el programa ha fet baixar les queixes al barri",
+   "Que cal tancar al juny",
+   "Que el barri veí també necessita unes pistes"
+  ],
+  "per": "Tampoc no es pot dir que les redueixi: són dos barris i un sol any.",
+  "on": "un-cas-resolt-en-esquema-les-pistes-del-molí-nou"
+ },
+ {
+  "id": "19.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "En quin mòdul i RA se situa la SA «Tothom n'està molt content»?",
+  "o": [
+   "0344, RA5",
+   "0337, RA3",
+   "0017, RA1",
+   "0342, RA7"
+  ],
+  "per": "Metodologia de la intervenció social. Tot el RA5 és avaluació de projectes.",
+  "on": "situació-daprenentatge-tothom-nestà-molt-content"
+ }
+]

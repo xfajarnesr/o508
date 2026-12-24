@@ -18,5 +18,8 @@
  },
  "63": {
   "facil": {"general": 7, "ajust": 0, "nota": 7, "per": "Dues sigles, FAC i HAEM, aguanten tot el tema, i el passadís de les tres habitacions s'explica sol. Costa no barrejar concert social i gestió delegada, i retenir qui paga què i els articles. És un tema de gestió, i el perfil d'orientació hi ajuda poc."},
-  "practic": {"nota": 8, "fam": ["A", "B", "D"], "per": "Resol sencer un programa per arreglar un servei que no funciona: urgència, eixos, pressupost i avaluació. La radiografia d'un servei val per a qualsevol cas que passi en un centre. Però no dona el col·lectiu, que surt d'altres temes, i l'esquelet del programa és al 62."}}
+  "practic": {"nota": 8, "fam": ["A", "B", "D"], "per": "Resol sencer un programa per arreglar un servei que no funciona: urgència, eixos, pressupost i avaluació. La radiografia d'un servei val per a qualsevol cas que passi en un centre. Però no dona el col·lectiu, que surt d'altres temes, i l'esquelet del programa és al 62."}},
+ "19": {
+  "facil": {"general": 7, "ajust": 0.5, "nota": 7.5, "per": "El 9,2 de la Mariona i les cinc preguntes lliguen tot el títol, i una orientadora ja treballa amb indicadors, registres i seguiment. Costa no perdre's en els vuit blocs, retenir els models i explicar bé què és l'impacte."},
+  "practic": {"nota": 8.5, "fam": ["A", "E", "D", "B", "C"], "per": "L'avaluació surt a tots els supòsits, i aquí hi ha una fórmula de cinc línies que val per a qualsevol. Resol sencer un programa amb joves: urgència, eixos, regla de decisió, pressupost i avaluació. Però fora de l'avaluació el programa surt del 62, i el col·lectiu, d'altres temes."}}
 }
