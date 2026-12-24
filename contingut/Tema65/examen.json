@@ -1,0 +1,386 @@
+[
+ {
+  "id": "65.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Segons la idea vertebradora, què vol dir ser autònom?",
+  "o": [
+   "Decidir, amb el suport just per fer-ho",
+   "Fer totes les activitats bàsiques sense cap ajuda",
+   "No tenir cap grau de dependència reconegut",
+   "Viure sol i administrar els propis diners"
+  ],
+  "per": "Autonomia és decidir. Fer-ho sense ajuda és independència.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "65.2",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Una noia no agafa l'autobús perquè la família no vol. Quina resposta toca?",
+  "o": [
+   "Canviar l'entorn i treballar amb la família",
+   "Fer deu sessions d'educació viària amb ella",
+   "Buscar un producte de suport per orientar-se",
+   "Esperar que ella hi trobi prou motivació"
+  ],
+  "per": "El motiu és «no la deixen». Entrenar només resol el «no en sap».",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "65.3",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre els blocs de l'exposició.",
+  "o": [
+   "Avaluar i entrenar",
+   "Discapacitat",
+   "Gent gran",
+   "Conductes asocials",
+   "Cas i aula de cicle"
+  ],
+  "per": "Segueix el títol oficial i acaba amb la pràctica.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "65.4",
+  "part": "Avaluar i entrenar",
+  "t": "tria",
+  "q": "Un home tetraplègic decideix el seu dia amb un assistent personal. Com és?",
+  "o": [
+   "Autònom, però no independent",
+   "Independent, però poc autònom",
+   "Ni autònom ni independent",
+   "Autònom i independent alhora"
+  ],
+  "per": "Decideix ell, però necessita ajuda per fer-ho.",
+  "on": "autonomia-independència-i-dependència"
+ },
+ {
+  "id": "65.5",
+  "part": "Avaluar i entrenar",
+  "t": "tria",
+  "q": "Què mesura l'escala de Lawton i Brody?",
+  "o": [
+   "Activitats instrumentals",
+   "Activitats bàsiques, com menjar",
+   "Intensitat dels suports",
+   "Habilitats socials"
+  ],
+  "per": "Comprar, cuinar, diners, telèfon. Les bàsiques es valoren amb el Barthel.",
+  "on": "autonomia-independència-i-dependència"
+ },
+ {
+  "id": "65.6",
+  "part": "Avaluar i entrenar",
+  "t": "num",
+  "q": "Quina és la puntuació màxima de l'índex de Barthel?",
+  "r": 100,
+  "tol": 0,
+  "u": "punts",
+  "per": "De 0 a 100, per a les activitats bàsiques. És un instrument, no un objectiu.",
+  "on": "autonomia-independència-i-dependència"
+ },
+ {
+  "id": "65.7",
+  "part": "Avaluar i entrenar",
+  "t": "ordre",
+  "q": "Ordena l'escala d'ajudes, de més ajuda a menys.",
+  "o": [
+   "Ho fan per ell",
+   "Ajuda física",
+   "Gest o model",
+   "Una paraula",
+   "Sol"
+  ],
+  "per": "De 4 a 0. Es baixa d'un en un.",
+  "on": "lavaluació-mesurar-lajuda-no-la-persona"
+ },
+ {
+  "id": "65.8",
+  "part": "Avaluar i entrenar",
+  "t": "tria",
+  "q": "Per què convé fer una línia de base?",
+  "o": [
+   "Perquè sense ella no es pot saber si hi ha millora",
+   "Perquè ho exigeix la valoració oficial del grau",
+   "Perquè permet diagnosticar la discapacitat",
+   "Perquè substitueix l'entrevista amb la persona"
+  ],
+  "per": "Tres dies, el mateix lloc i dues persones que observen.",
+  "on": "lavaluació-mesurar-lajuda-no-la-persona"
+ },
+ {
+  "id": "65.9",
+  "part": "Avaluar i entrenar",
+  "t": "tria",
+  "q": "En l'encadenament cap enrere, què fa primer la persona?",
+  "o": [
+   "Només l'últim pas",
+   "Només el primer pas",
+   "Tots els passos amb ajuda",
+   "El pas que li costa més"
+  ],
+  "per": "Cada assaig acaba bé: la primera cosa que aprèn és acabar.",
+  "on": "entrenar-autonomia-la-tasca-a-trossos"
+ },
+ {
+  "id": "65.10",
+  "part": "Avaluar i entrenar",
+  "t": "ordre",
+  "q": "Ordena els passos de l'EHS.",
+  "o": [
+   "Instrucció",
+   "Modelatge",
+   "Assaig",
+   "Retorn",
+   "Reforç",
+   "Generalització"
+  ],
+  "per": "El que s'oblida més és l'últim: provar-ho fora de la sala.",
+  "on": "lentrenament-en-habilitats-socials-ehs-en-sis-passos"
+ },
+ {
+  "id": "65.11",
+  "part": "Avaluar i entrenar",
+  "t": "tria",
+  "q": "Una dona no diu que no a la parella perquè li té por. Què cal?",
+  "o": [
+   "Protecció i suport",
+   "Un curs d'assertivitat",
+   "Mediació",
+   "Un grup d'EHS mixt"
+  ],
+  "per": "No li falta cap habilitat. Entrenar-la a ella és carregar-li la culpa.",
+  "on": "lentrenament-en-habilitats-socials-ehs-en-sis-passos"
+ },
+ {
+  "id": "65.12",
+  "part": "Discapacitat i norma",
+  "t": "tria",
+  "q": "Quin és el terme vigent per a «ajudes tècniques»?",
+  "o": [
+   "Productes de suport",
+   "Ajuts instrumentals",
+   "Recursos ortopèdics",
+   "Material adaptat"
+  ],
+  "per": "És el de la norma ISO 9999.",
+  "on": "els-productes-de-suport-triar-los-bé"
+ },
+ {
+  "id": "65.13",
+  "part": "Discapacitat i norma",
+  "t": "ordre",
+  "q": "Ordena el que es mira segons «PATE».",
+  "o": [
+   "Persona",
+   "Ambient",
+   "Tasca",
+   "Eina"
+  ],
+  "per": "L'eina va l'última, i ha de ser la més senzilla que funcioni.",
+  "on": "els-productes-de-suport-triar-los-bé"
+ },
+ {
+  "id": "65.14",
+  "part": "Discapacitat i norma",
+  "t": "num",
+  "q": "Abans de quina edat s'ha d'haver reconegut la discapacitat per demanar els ajuts PUA?",
+  "r": 65,
+  "tol": 0,
+  "u": "anys",
+  "per": "Cal un grau del 33 % o més (Ordre DSI/151/2026).",
+  "on": "els-productes-de-suport-triar-los-bé"
+ },
+ {
+  "id": "65.15",
+  "part": "Discapacitat i norma",
+  "t": "tria",
+  "q": "On ha de ser el comunicador d'una persona que no parla?",
+  "o": [
+   "Sempre al seu abast",
+   "Al despatx, quan no hi ha classe",
+   "A la sala de logopèdia",
+   "A casa, perquè no es trenqui"
+  ],
+  "per": "Desar-lo és com tapar-li la boca.",
+  "on": "comunicar-se-és-el-primer-suport"
+ },
+ {
+  "id": "65.16",
+  "part": "Discapacitat i norma",
+  "t": "tria",
+  "q": "Què aporta l'art. 11 del Decret llei 7/2026?",
+  "o": [
+   "La resolució de dependència fa constar també la discapacitat",
+   "La discapacitat es revisa cada any en un centre de salut",
+   "Els ajuts PUA deixen de tenir límit d'edat i d'ingressos",
+   "L'assistència personal passa a ser gratuïta per a tothom"
+  ],
+  "per": "Grau I, 33 %. Graus II i III, 65 %. En vigor des del 3/12/2026.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "65.17",
+  "part": "Discapacitat i norma",
+  "t": "num",
+  "q": "Quants cops al dia, com a mínim, cal ajuda en el grau I de dependència?",
+  "r": 1,
+  "tol": 0,
+  "u": "cop al dia",
+  "per": "Grau II, dos o tres cops. Grau III, diversos i suport continu (Llei 39/2006, art. 26).",
+  "on": "autonomia-independència-i-dependència"
+ },
+ {
+  "id": "65.18",
+  "part": "Gent gran",
+  "t": "tria",
+  "q": "Què es comprova abans d'estimular la ment d'una persona gran?",
+  "o": [
+   "Que hi sent, hi veu i té amb qui parlar",
+   "Que té el grau de dependència reconegut i un PIA",
+   "Que la família està d'acord amb el taller",
+   "Que ha fet abans un test de memòria"
+  ],
+  "per": "Primer els sentits, després l'entorn i, al final, els tallers.",
+  "on": "dossier-gent-gran-estimular-en-els-entorns-comun"
+ },
+ {
+  "id": "65.19",
+  "part": "Gent gran",
+  "t": "tria",
+  "q": "Què conclou la revisió Cochrane del 2023 sobre l'estimulació cognitiva?",
+  "o": [
+   "Un benefici petit i probable en la demència lleu i moderada",
+   "Un benefici gran i durador, sobretot en la demència avançada",
+   "Que no serveix per a res si es fa en grup",
+   "Que atura la malaltia si es fa cada dia"
+  ],
+  "per": "37 estudis i 2.766 persones. Millor dos cops per setmana.",
+  "on": "tècniques-destimulació-individual-i-social"
+ },
+ {
+  "id": "65.20",
+  "part": "Gent gran",
+  "t": "tria",
+  "q": "En què consisteix la validació?",
+  "o": [
+   "Respondre a l'emoció i no discutir la dada",
+   "Corregir cada error de data amb un calendari",
+   "Conversar a partir d'objectes antics",
+   "Comprovar que la persona ha entès l'ordre"
+  ],
+  "per": "S'usa sobretot en la demència avançada.",
+  "on": "tècniques-destimulació-individual-i-social"
+ },
+ {
+  "id": "65.21",
+  "part": "Conductes asocials",
+  "t": "tria",
+  "q": "Què vol dir la B del registre ABC?",
+  "o": [
+   "La conducta, descrita amb verbs",
+   "El benestar que en treu",
+   "La barrera de l'entorn",
+   "La base de la dificultat"
+  ],
+  "per": "Antecedent, conducta (behaviour) i conseqüència.",
+  "on": "analitzar-per-a-què-li-serveix"
+ },
+ {
+  "id": "65.22",
+  "part": "Conductes asocials",
+  "t": "tria",
+  "q": "Quin efecte tenen les visites d'adolescents a presons per espantar-los?",
+  "o": [
+   "Augmenten la delinqüència",
+   "No canvien res",
+   "La redueixen durant un any",
+   "La redueixen només en nois"
+  ],
+  "per": "Revisió Cochrane, Petrosino i altres (2013).",
+  "on": "orientar-i-tractar-què-funciona-i-què-no"
+ },
+ {
+  "id": "65.23",
+  "part": "Conductes asocials",
+  "t": "num",
+  "q": "Quin percentatge de joves atesos per justícia juvenil acaba internat a Catalunya?",
+  "r": 9.5,
+  "tol": 0.5,
+  "u": "%",
+  "per": "Govern, 2025. L'internament és l'últim recurs.",
+  "on": "orientar-i-tractar-què-funciona-i-què-no"
+ },
+ {
+  "id": "65.24",
+  "part": "Conductes asocials",
+  "t": "tria",
+  "q": "Quina economia de fitxes és correcta?",
+  "o": [
+   "La que fa guanyar extres un temps limitat",
+   "La que treu punts quan algú es porta malament",
+   "La que condiciona les sortides del divendres",
+   "La que dura tot l'any i val per a tothom"
+  ],
+  "per": "Si hi ha drets en joc, és un càstig amb gomets.",
+  "on": "orientar-i-tractar-què-funciona-i-què-no"
+ },
+ {
+  "id": "65.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què és el primer que es fa amb la Neus?",
+  "o": [
+   "Canviar la pila de l'audiòfon",
+   "Apuntar-la al taller de memòria",
+   "Demanar una valoració de demència",
+   "Parlar amb la filla dels diumenges"
+  ],
+  "per": "El mateix dia. Al cap de sis setmanes es torna a valorar la cognició.",
+  "on": "dossier-cas-practic-breu-la-neus"
+ },
+ {
+  "id": "65.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què han pujat els episodis de l'Arnau?",
+  "o": [
+   "Perquè li han tret la manera de comunicar-se",
+   "Perquè la seva discapacitat ha empitjorat",
+   "Perquè el sistema de punts és massa tou",
+   "Perquè el centre no és el que li correspon"
+  ],
+  "per": "De 2 a 11 al mes des que la tauleta és en un armari.",
+  "on": "un-cas-resolt-en-esquema-la-cotonera"
+ },
+ {
+  "id": "65.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "La Remei es perd i no es corda el davantal. Què fa l'equip?",
+  "o": [
+   "Demana visita mèdica i deixa de treure-li punts",
+   "Conclou que té demència i avisa la família",
+   "L'apunta al grup d'habilitats socials",
+   "Li posa un monitor que li cordi el davantal"
+  ],
+  "per": "Pot ser la tiroide, l'oïda, una depressió o una demència. No es diagnostica des del centre.",
+  "on": "un-cas-resolt-en-esquema-la-cotonera"
+ },
+ {
+  "id": "65.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A quin mòdul s'ubica la SA «Les mans a la butxaca»?",
+  "o": [
+   "0342 Promoció de l'autonomia personal",
+   "0343 Sistemes augmentatius de comunicació",
+   "0213 Atenció i suport psicosocial",
+   "0017 Habilitats socials"
+  ],
+  "per": "RA2 i RA6. El 0343 i el 0213 són de la 625.",
+  "on": "situació-daprenentatge-les-mans-a-la-butxaca"
+ }
+]
