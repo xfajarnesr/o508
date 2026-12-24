@@ -1,0 +1,387 @@
+[
+ {
+  "id": "57.1",
+  "part": "El TIS i els models",
+  "t": "tria",
+  "q": "Quina frase pot escriure un TIS en un registre?",
+  "o": [
+   "Avui ha preguntat tres vegades quin dia era",
+   "Presenta una demència en fase inicial",
+   "És una persona dependent i poc col·laboradora",
+   "Té un trastorn que convindria medicar com més aviat millor"
+  ],
+  "per": "És un fet observat i amb data. Les altres són diagnòstics o etiquetes.",
+  "on": "qui-aporta-què-a-lequip"
+ },
+ {
+  "id": "57.2",
+  "part": "El TIS i els models",
+  "t": "tria",
+  "q": "Qui signa l'informe social, amb dictamen i proposta?",
+  "o": [
+   "La persona de treball social",
+   "El TIS que fa més hores amb la persona",
+   "Psicologia, en tots els casos",
+   "Qui obre l'expedient"
+  ],
+  "per": "El TIS hi aporta observacions, que són la base de la valoració.",
+  "on": "qui-aporta-què-a-lequip"
+ },
+ {
+  "id": "57.3",
+  "part": "El TIS i els models",
+  "t": "tria",
+  "q": "Què vol dir triar un model d'obtenció d'informació?",
+  "o": [
+   "Triar des de quina mirada s'estudia una realitat",
+   "Triar entre fer una entrevista o passar un qüestionari",
+   "Triar la plantilla d'informe que farà servir tot l'equip",
+   "Triar la mida de la mostra"
+  ],
+  "per": "El model és la manera de mirar, i la tècnica, la manera de recollir.",
+  "on": "dossier-models-dobtencio-dinformacio"
+ },
+ {
+  "id": "57.4",
+  "part": "El TIS i els models",
+  "t": "tria",
+  "q": "«Qui diu que és un problema, i qui hi guanya?» Quin model ho pregunta?",
+  "o": [
+   "El model crític",
+   "L'històric",
+   "El comparatiu",
+   "El quantitatiu"
+  ],
+  "per": "L'històric mira com s'hi ha arribat, i el comparatiu busca diferències que expliquin.",
+  "on": "sis-maneres-de-mirar-una-mateixa-realitat"
+ },
+ {
+  "id": "57.5",
+  "part": "El TIS i els models",
+  "t": "ordre",
+  "q": "Ordena els primers passos del pla de recollida d'informació.",
+  "o": [
+   "Pregunta",
+   "El que ja hi ha",
+   "Hipòtesi",
+   "Qui i quants",
+   "Eina",
+   "Prova"
+  ],
+  "per": "Després ve la recollida, amb retorn. L'eina no es tria mai la primera.",
+  "on": "el-pla-en-set-passos"
+ },
+ {
+  "id": "57.6",
+  "part": "Tècniques de recollida",
+  "t": "tria",
+  "q": "Vols saber què fan de debò els joves a la plaça. Quina tècnica tries primer?",
+  "o": [
+   "L'observació directa a hores diferents",
+   "Un qüestionari enviat a les famílies",
+   "La lectura de les memòries del servei",
+   "Un grup de persones expertes en joventut"
+  ],
+  "per": "L'observació recull el que la gent fa, i no el que en diu.",
+  "on": "lobservació"
+ },
+ {
+  "id": "57.7",
+  "part": "Tècniques de recollida",
+  "t": "ordre",
+  "q": "Ordena les fases de l'embut de l'entrevista.",
+  "o": [
+   "Obrir",
+   "Seguir",
+   "Concretar",
+   "Comprovar",
+   "Retornar"
+  ],
+  "per": "De la pregunta més oberta a la més tancada, i al final es retorna el que s'ha entès.",
+  "on": "lentrevista"
+ },
+ {
+  "id": "57.8",
+  "part": "Tècniques de recollida",
+  "t": "tria",
+  "q": "Quina pregunta és millor per saber si algú menja?",
+  "o": [
+   "Ahir, què vas dinar?",
+   "Oi que menges bé cada dia?",
+   "Per què no menges prou?",
+   "Creus que tens un problema amb l'alimentació?"
+  ],
+  "per": "Demana un fet concret, no empeny cap resposta i no fa cap retret.",
+  "on": "lentrevista"
+ },
+ {
+  "id": "57.9",
+  "part": "Tècniques de recollida",
+  "t": "num",
+  "q": "Loftus i Palmer: de 50 estudiants als quals van parlar de cotxes que «s'estavellaven», quants van dir que havien vist vidres?",
+  "r": 16,
+  "tol": 0,
+  "u": "estudiants",
+  "per": "16 de 50, davant de 7 de 50 amb «topaven». Al vídeo no hi havia cap vidre trencat.",
+  "on": "lentrevista"
+ },
+ {
+  "id": "57.10",
+  "part": "Tècniques de recollida",
+  "t": "tria",
+  "q": "Una enquesta és anònima si els sobres de retorn van numerats?",
+  "o": [
+   "No, perquè es pot saber d'on ve cada full",
+   "Sí, sempre que no s'hi demani el nom",
+   "Sí, si la llista de números la té una altra persona",
+   "Només si hi ha menys de cent respostes"
+  ],
+  "per": "No s'ha de prometre un anonimat que no es pot complir.",
+  "on": "el-qüestionari"
+ },
+ {
+  "id": "57.11",
+  "part": "Tècniques de recollida",
+  "t": "tria",
+  "q": "Què és el mostreig per bola de neu?",
+  "o": [
+   "Una persona de confiança porta a la següent",
+   "Es repeteix la mateixa enquesta cada any",
+   "S'escull un domicili de cada deu al padró",
+   "Es pregunta a tothom que passa pel carrer"
+  ],
+  "per": "Va bé per a grups difícils de trobar, però no permet donar percentatges de tothom.",
+  "on": "a-qui-preguntem-la-mostra"
+ },
+ {
+  "id": "57.12",
+  "part": "Tècniques de recollida",
+  "t": "tria",
+  "q": "Quin avantatge té el grup nominal sobre una reunió oberta?",
+  "o": [
+   "Que no hi acaba manant qui més parla",
+   "Que no necessita ningú que el condueixi",
+   "Que es pot fer amb qualsevol nombre de persones",
+   "Que dona resultats estadísticament representatius"
+  ],
+  "per": "Cadascú escriu en silenci, es posa en comú i es vota.",
+  "on": "grups-i-tècniques-collectives"
+ },
+ {
+  "id": "57.13",
+  "part": "Valoració",
+  "t": "tria",
+  "q": "A la tercera columna del «veig, penso, no sé», què s'hi escriu?",
+  "o": [
+   "Les preguntes per a la propera visita",
+   "Les conclusions que ja són segures",
+   "Els fets que ha vist un altre professional",
+   "Les propostes que l'equip ha descartat"
+  ],
+  "per": "Si és buida, no és que ho sàpigues tot: és que has deixat de mirar.",
+  "on": "tres-columnes-que-shan-de-separar"
+ },
+ {
+  "id": "57.14",
+  "part": "Valoració",
+  "t": "tria",
+  "q": "«Nou cartes sense obrir en un calaix.» A quina columna va?",
+  "o": [
+   "Veig",
+   "Penso",
+   "No sé",
+   "A cap, és informació privada"
+  ],
+  "per": "És un fet. «No pot llegir» seria una hipòtesi, i «què diuen les cartes?», una pregunta.",
+  "on": "tres-columnes-que-shan-de-separar"
+ },
+ {
+  "id": "57.15",
+  "part": "Valoració",
+  "t": "tria",
+  "q": "Tres informes diuen el mateix perquè s'han copiat l'un a l'altre. Quantes fonts tens?",
+  "o": [
+   "Una sola font de debò",
+   "Tres, i ja es pot decidir",
+   "Dues, la primera i l'última",
+   "Cap, s'han d'esborrar tots"
+  ],
+  "per": "Per triangular, les fonts han de ser independents.",
+  "on": "contrastar-les-fonts"
+ },
+ {
+  "id": "57.16",
+  "part": "Valoració",
+  "t": "num",
+  "q": "Quants àmbits valora l'SSM-CAT en una persona adulta sense menors a càrrec?",
+  "r": 13,
+  "tol": 0,
+  "u": "àmbits",
+  "per": "Són 13, i 4 més si té menors a càrrec. Cada un té cinc nivells.",
+  "on": "eines-estandarditzades"
+ },
+ {
+  "id": "57.17",
+  "part": "Valoració",
+  "t": "tria",
+  "q": "Què prediu millor la complexitat d'un cas amb l'SSM-CAT, segons l'estudi citat?",
+  "o": [
+   "El perfil, és a dir, en quins àmbits hi ha dificultats",
+   "La suma total de punts de tots els àmbits junts",
+   "El nombre d'àmbits amb una puntuació baixa",
+   "L'edat de la persona, amb independència de la puntuació"
+  ],
+  "per": "Un nivell molt baix en un àmbit i un d'alt en un altre no fan un «mig».",
+  "on": "eines-estandarditzades"
+ },
+ {
+  "id": "57.18",
+  "part": "Decisions",
+  "t": "ordre",
+  "q": "Ordena els passos de la decisió segons «DORMIR».",
+  "o": [
+   "Definir què s'ha de decidir",
+   "Buscar opcions",
+   "Mirar-ne els riscos",
+   "Parlar-ho amb la persona",
+   "Iniciar",
+   "Revisar"
+  ],
+  "per": "El quart pas, mirar-ho junts, és el que més se salta.",
+  "on": "sis-passos-abans-de-decidir-dormir"
+ },
+ {
+  "id": "57.19",
+  "part": "Decisions",
+  "t": "tria",
+  "q": "Quan canvia l'ordre i es protegeix abans de valorar?",
+  "o": [
+   "Quan hi ha un perill immediat per a algú",
+   "Quan l'equip no es posa d'acord",
+   "Quan la persona no vol participar-hi",
+   "Quan falta alguna dada"
+  ],
+  "per": "Violència, un menor en risc o un perill per a la vida no esperen cap matriu.",
+  "on": "sis-passos-abans-de-decidir-dormir"
+ },
+ {
+  "id": "57.20",
+  "part": "Decisions",
+  "t": "tria",
+  "q": "«És igual que aquell cas de l'any passat.» Quin parany és?",
+  "o": [
+   "El del cas recent",
+   "El de l'etiqueta",
+   "El del pensament de grup",
+   "El de la primera impressió"
+  ],
+  "per": "L'antídot és mirar en què és diferent.",
+  "on": "els-paranys-del-cap"
+ },
+ {
+  "id": "57.21",
+  "part": "Decisions",
+  "t": "tria",
+  "q": "Què diu la metaanàlisi de Grove i altres (2000)?",
+  "o": [
+   "Les regles fixes encerten una mica més que el judici professional",
+   "El judici professional encerta gairebé sempre més que les regles",
+   "Les persones ateses preveuen millor que els equips i que les regles",
+   "No hi ha cap diferència entre fer servir regles i no fer-ne servir"
+  ],
+  "per": "De mitjana, un 10 % més. Parla de prediccions, no de decidir amb una persona.",
+  "on": "els-paranys-del-cap"
+ },
+ {
+  "id": "57.22",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Què ha de constar en l'accés a un expedient de serveis socials des del juliol de 2026?",
+  "o": [
+   "Qui hi entra, quan, a quines dades i per quin motiu",
+   "Només el nom del servei que ha obert l'expedient",
+   "El consentiment escrit de la persona per a cada accés",
+   "La signatura de la direcció i la data de tancament"
+  ],
+  "per": "Article 42 de la Llei 12/2007, refet per la Llei 11/2026.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "57.23",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quin article dona dret a no tornar a portar un document que l'Administració ja té?",
+  "o": [
+   "L'article 28 de la Llei 39/2015",
+   "L'article 42 de la Llei 12/2007",
+   "L'article 7 de la Llei 14/2010",
+   "L'article 22 del Reglament general de protecció de dades"
+  ],
+  "per": "Apartats 2 i 3. La feina de buscar-lo és de l'Administració.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "57.24",
+  "part": "Normes",
+  "t": "num",
+  "q": "A partir de quina edat s'ha d'escoltar sempre un menor en les decisions que l'afecten?",
+  "r": 12,
+  "tol": 0,
+  "u": "anys",
+  "per": "LDOIA, article 7. Abans d'aquesta edat, segons les seves capacitats.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "57.25",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Plegues d'una feina en un servei social. Què passa amb la confidencialitat?",
+  "o": [
+   "Que continua obligant-te igual que abans",
+   "Que s'acaba el darrer dia de contracte",
+   "Que dura cinc anys més",
+   "Que només afecta les dades de salut"
+  ],
+  "per": "Article 5.3 de la LO 3/2018.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "57.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què amagava l'Anton darrere de «no col·labora»?",
+  "o": [
+   "Que li costava llegir i en sentia vergonya",
+   "Que no volia que la veïna sabés on dinava",
+   "Que tenia una malaltia que no havia explicat a ningú",
+   "Que li havien tallat el llum feia mesos"
+  ],
+  "per": "Hi havia nou cartes sense obrir, i una vencia aquell divendres.",
+  "on": "dossier-cas-practic-breu-lanton-i-la-nevera-buid"
+ },
+ {
+  "id": "57.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A Torrelluna, què es fa primer?",
+  "o": [
+   "Avisar la cap i denunciar-ho als Mossos",
+   "Trucar a la casa per preguntar per ella",
+   "Tornar a passar l'enquesta sense numerar",
+   "Obrir el local dels diumenges"
+  ],
+  "per": "«Tenen el meu passaport» pot ser un delicte greu. Trucar a la casa la podria posar en perill.",
+  "on": "un-cas-resolt-en-esquema-les-cuidadores-de-torrelluna"
+ },
+ {
+  "id": "57.28",
+  "part": "Pràctic i aula",
+  "t": "num",
+  "q": "Diumenge 1: 40 targetes repartides. Diumenge 2: 42 dones, i 21 ja la tenien. Quantes en passen per l'estació, aproximadament?",
+  "r": 80,
+  "tol": 2,
+  "u": "dones",
+  "per": "Si la meitat ja la tenia, les 40 del primer dia eren la meitat del grup: unes 80.",
+  "on": "un-cas-resolt-en-esquema-les-cuidadores-de-torrelluna"
+ }
+]
