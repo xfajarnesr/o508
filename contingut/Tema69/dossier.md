@@ -282,7 +282,7 @@ Una bona derivació té quatre passos: explicar a la família **per què** i **q
 
 Es comparteix el que és **necessari** per ajudar, amb qui hi intervé i amb el coneixement de la família. No s'envien dades sensibles per missatgeria ni es comenten casos a la sala de professors. El mateix Decret 150/2017 demana garantir la seguretat i la confidencialitat de les dades.
 
-Hi ha una excepció, i és important: davant d'indicis de violència o desprotecció, **no es promet secret ni es demana permís**. Es comunica a la direcció immediatament i s'activa el protocol. La **LOPIVI** estableix un deure de comunicació qualificat per als professionals que treballen amb infants (art. 16) i obliga els centres a tenir una persona coordinadora de benestar (art. 35). A Catalunya és la coordinació de coeducació, convivència i benestar (**COCOBE**).
+Hi ha una excepció, i és important: davant d'indicis de violència o desprotecció, **no es promet secret ni es demana permís**. Es comunica a la direcció immediatament i s'activa el protocol. Si la direcció no ho tramita, ho ha de fer el mateix professional (tema 31). La **LOPIVI** estableix un deure de comunicació qualificat per als professionals que treballen amb infants (art. 16) i obliga els centres a tenir una persona coordinadora de benestar (art. 35). A Catalunya és la coordinació de coeducació, convivència i benestar (**COCOBE**).
 
 ::: {custom-style="Memoria"}
 **◆ La xarxa en quatre erres:** **R**eferent (un per a la família), **R**epartiment (qui fa què), **R**egistre (acords escrits) i **R**evisió (data tancada). Si en falta una, és una reunió, no una xarxa.
@@ -416,7 +416,7 @@ El tema és gairebé el mòdul sencer. També es relaciona amb **0017** Habilita
 L'escola compta faltes, notes i incidències. El TIS mira què hi ha entre una dada i l'altra. La seva feina funciona quan té un **pla de treball** i no una llista d'urgències, quan intervé en el **context** i no només en l'alumne, i quan **casa, escola i barri** comparteixen un acord petit amb una data. L'acord de 2026 obre la porta a tenir aquesta mirada a més centres. Formar tècnics que sàpiguen el que els toca, el que no i a qui trucar és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 63 (serveis socials), 31 (risc i maltractament), 8 i 9 (adolescència).
+**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 63 (serveis socials), 31 (risc, maltractament i com es rep una revelació), 8 i 9 (adolescència).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

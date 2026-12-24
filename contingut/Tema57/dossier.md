@@ -69,7 +69,7 @@ El **Reial decret 1074/2012** va substituir el títol del 1995. La competència 
 | **Gent gran** | Què feia abans que ara no fa, i per què? | Temes 11 i 65 |
 | **Discapacitat** | Quina barrera li ho impedeix? | Temes 59 i 65 |
 | **Exclusió i migració** | Quina porta té tancada? | Tema 55 |
-| **Dones i violències** | Pot parlar sola i amb seguretat, ara mateix? | Tema 64 |
+| **Dones i violències** | Pot parlar sola i amb seguretat, ara mateix? | Temes 64 i 63 |
 | **Comunitat** | Qui falta sempre a les reunions? | Temes 20 i 21 |
 
 # 3 · Models d'obtenció d'informació ★

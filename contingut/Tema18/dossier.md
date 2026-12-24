@@ -476,7 +476,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li la porta i preparar-ho tan bé que un dia pugui obrir-la sense nosaltres. Els permisos, les assegurances i els números no són el contrari de la participació: són el que la fa possible sense prendre mal. La pregunta que l'alumnat s'ha d'endur és aquesta: **qui té les claus, i qui les hauria de tenir?**
 :::
 
-**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència) i 11 (gent gran).
+**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència) i 11 (gent gran).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -498,5 +498,5 @@ Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li l
 **Llibres i referents:** Ander-Egg, *Metodología y práctica de la animación sociocultural* · Trilla (coord.), *Animación sociocultural* (Ariel, 1997) · Trilla i Novella, «Educación y participación social de la infancia» (*Revista Iberoamericana de Educación*, 26, 2001) · Ventosa, *Desarrollo y evaluación de proyectos socioculturales* (CCS, 2001) · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017** i les obligacions concretes de la **Llei 25/2015**. L'article 22 de l'**Estatut** i l'article 30 de la **Llei 38/2003** són coneguts, però aquí no se n'ha llegit el text. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. L'informe complet de l'**Enquesta 2025** no era accessible.
+**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017** i les obligacions concretes de la **Llei 25/2015**. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. L'informe complet de l'**Enquesta 2025** no era accessible.
 :::

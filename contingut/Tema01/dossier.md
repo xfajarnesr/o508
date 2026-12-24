@@ -34,7 +34,7 @@ Una societat rica també necessita intervenció social. A Catalunya, el **24,8 %
 
 Però tenir un dret i fer-lo servir no és el mateix. El **52 %** de les llars que podrien cobrar l'ingrés mínim vital **no el demanen** (AIReF, cinquena opinió, juliol de 2026, a través de premsa). No ho saben, no entenen els papers, es pensen que no els toca o els fa vergonya. Entre la llei i la persona hi falta algú que hi arribi. Aquest algú és la intervenció social.
 
-El tema és la porta d'entrada a tota l'especialitat i segueix el títol oficial: d'on venim, amb quins principis, qui ho organitza i com es fa. El **tema 62** desenvolupa la planificació, el **55** tractarà la marginació i la integració, i el **63**, els serveis socials. Aquí es posa el pes en el que és propi: la **història**, els **principis** i els **models**.
+El tema és la porta d'entrada a tota l'especialitat i segueix el títol oficial: d'on venim, amb quins principis, qui ho organitza i com es fa. El **tema 62** desenvolupa la planificació, el **55**, la marginació i la integració, i el **63**, els serveis socials. Aquí es posa el pes en el que és propi: la **història**, els **principis** i els **models**.
 
 # 2 · Què és la intervenció social ★
 
@@ -139,7 +139,7 @@ A la pràctica, el problema no és oblidar un principi, sinó tenir-ne dos que e
 
 | Xoc | Exemple | Com es resol |
 |--------------------------|-------------------------------|------------------------------------|
-| **Autonomia i protecció** | Un home gran vol seguir vivint sol i ha caigut dos cops | Informar, reduir el risc i respectar la decisió si l'entén. Protegir contra la voluntat és l'excepció i té garanties legals |
+| **Autonomia i protecció** | Un home gran vol seguir vivint sol i ha caigut dos cops | Informar, reduir el risc i respectar la decisió si l'entén. Protegir contra la voluntat és l'excepció i té garanties legals (tema 65) |
 | **Igualtat i equitat** | «Per què ells sí i jo no?» | Criteris públics i explicats. La llei admet la discriminació positiva (art. 5.b) |
 | **Participació i urgència** | Cal un llit per a aquesta nit | Primer el llit. La decisió compartida comença l'endemà, no mai |
 | **Confidencialitat i coordinació** | Tres serveis atenen la mateixa família | Compartir només el que cal, amb el coneixement de la persona. Amb menors en perill, comunicar és obligatori (tema 31) |

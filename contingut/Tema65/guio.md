@@ -15,7 +15,7 @@
 | 6:30-9:30 | **3. Discapacitat** | De carència a barrera. «PATE». Qui paga i a qui deixa fora. SAAC a l'abast |
 | 9:30-12:00 | **4. Gent gran** | Primer sentits, després entorn, després tallers. Cochrane: benefici petit i probable |
 | 12:00-14:30 | **5. Conductes asocials** | ABC i quatre funcions. Conducta alternativa. Espantar empitjora. LO 5/2000 |
-| 14:30-15:30 | **6. Norma** | 39/2006, 8/2021, Convenció ONU, DL 7/2026 |
+| 14:30-15:30 | **6. Norma** | 39/2006 i 4/2026, 13/2026, Convenció ONU |
 | 15:30-19:00 | **7. Cas i aula de cicle** | La Neus en un minut. SA «Les mans a la butxaca» (0342, RA2 i RA6) |
 | 19:00-20:00 | **Conclusió** | Cada cop se la veu menys. Frase de tancament |
 
@@ -39,15 +39,15 @@
 | EHS en sis passos | Instrucció, modelatge, assaig, retorn, reforç, generalització |
 | Producte de suport: «PATE» | Persona, ambient, tasca i, l'última, l'eina |
 | Funcions d'una conducta | Atenció, una cosa, escapar, regular-se |
-| Crisi | Abans, durant i després. Contenció, últim recurs |
+| Crisi | Abans, durant i després. Atenció sense subjeccions (art. 14.6) |
 
 **Citacions i dades exactes**
 
 | Dada o norma | Què diu | Font |
 |---------------------------|--------------------------------------------------|------------------------|
-| Autonomia i dependència | Decidir com viure. Necessitar ajuda per a les bàsiques | Llei 39/2006, art. 2 |
+| Autonomia i dependència | Decidir com viure. Necessitar suports. L'entorn hi compta | Llei 39/2006, art. 2 |
 | Graus | I, un cop al dia. II, dos o tres. III, suport continu | Llei 39/2006, art. 26 |
-| Dependència i discapacitat | Una sola resolució. Grau I, 33 %. Graus II i III, 65 % | Decret llei 7/2026 |
+| Dependència i discapacitat | Una sola resolució. Grau I, 33 %. Graus II i III, 65 % | Llei 4/2026 i DL 7/2026 |
 | Ocupació amb discapacitat | 32,8 %, davant del 74,1 % | Idescat, 2024 |
 | Ajuts PUA | 33 % reconegut abans dels 65 anys | Ordre DSI/151/2026 |
 | Estimulació cognitiva | 37 estudis, 2.766 persones. Millor dos cops per setmana | Cochrane, 2023 |

@@ -15,11 +15,11 @@
 | 3 Discapacitat i productes de suport | De la carència a la barrera. Un producte només serveix si es fa servir | 6 |
 | 4 Gent gran i comunicació | Primer els sentits, després l'entorn i, al final, els tallers | 7 |
 | 5 Conductes asocials | Tota conducta diu alguna cosa. Ensenyar funciona més que espantar | 8 |
-| 6 Marc normatiu | Llei 39/2006, art. 2. Llei 8/2021. Decret llei 7/2026. LO 5/2000, art. 7 | 10 |
-| 7 Cas pràctic | La Neus, 84 anys: «ja no parla» | 10 |
+| 6 Marc normatiu | Llei 39/2006 i Llei 4/2026. Llei 13/2026, suports. LO 5/2000, art. 7 | 10 |
+| 7 Cas pràctic | La Neus, 84 anys: «ja no parla» | 11 |
 | 8 Del tema al supòsit | La Cotonera: la veu de l'Arnau, tancada en un armari | 11 |
-| 9 Aplicació a l'aula de cicle | 0342 Promoció de l'autonomia personal, RA2 i RA6 | 13 |
-| 10 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
+| 9 Aplicació a l'aula de cicle | 0342 Promoció de l'autonomia personal, RA2 i RA6 | 14 |
+| 10 Conclusió i bibliografia | Frase de tancament i fonts | 15 |
 
 ![Mapa del tema: una mateixa pregunta per a quatre blocs.](img/mapa_D.png){width=16.6cm}
 
@@ -45,7 +45,7 @@ La qüestió no és menor. El 2024, la taxa d'ocupació de les persones amb disc
 
 ## 2.1 Autonomia, independència i dependència
 
-La Llei 39/2006 (art. 2) entén l'**autonomia** com la capacitat de prendre decisions pròpies sobre com viure, i de fer les activitats bàsiques de cada dia. La **dependència** és un estat permanent en què calen altres persones o ajudes importants per a aquestes activitats, lligat a l'edat, la malaltia o la discapacitat. En la discapacitat intel·lectual i la malaltia mental, la llei hi afegeix els suports per viure a la comunitat.
+La Llei 39/2006 (art. 2) entén l'**autonomia** com la capacitat de prendre decisions pròpies sobre com viure, i de fer les activitats de cada dia. La **situació de dependència** és un estat permanent en què calen cures i suports d'altres persones per a aquestes activitats. Des del 23 d'octubre de 2026 (**Llei 4/2026**), la definició hi afegeix una idea que encaixa amb tot el tema: la dependència també la pot **causar o agreujar l'entorn**, si no és accessible o si la persona està sola.
 
 La **independència** és una altra cosa: fer-ho sense ajuda. Un home tetraplègic que decideix a quina hora es lleva i què menja, amb un assistent personal que l'ajuda, és autònom i no és independent. Un resident que es vesteix sol, però amb la roba que li ha triat el centre, és independent i poc autònom.
 
@@ -54,6 +54,8 @@ La **independència** és una altra cosa: fer-ho sense ajuda. Un home tetraplèg
 | **Bàsiques (ABVD)** | Menjar, rentar-se, vestir-se, moure's, anar al lavabo | **Índex de Barthel** (0 a 100) |
 | **Instrumentals (AIVD)** | Comprar, cuinar, diners, telèfon, medicació, transport | **Escala de Lawton i Brody** (0 a 8) |
 | **Avançades** | Feina, amistats, lleure, participació, vida afectiva | Entrevista, història de vida, mapa de xarxa |
+
+La llei ja no parla d'activitats «bàsiques»: en diu **activitats de la vida diària** i hi inclou també relacionar-se, cuidar la salut o portar els diners. La classificació de la taula continua sent útil per treballar, perquè és la que fan servir les escales.
 
 La **valoració oficial** de la dependència té tres graus (art. 26). **Grau I**, moderada: ajuda almenys un cop al dia. **Grau II**, severa: dos o tres cops al dia. **Grau III**, gran dependència: diversos cops al dia i suport continu.
 
@@ -236,7 +238,7 @@ Els factors de risc (violència a casa, fracàs escolar, consum, amistats que de
 En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vincle. A la presó, la preparació de la sortida comença el primer dia, i el suport ha de continuar a fora.
 
 ::: {custom-style="Exemple"}
-**Davant d'una crisi: abans, durant i després.** **Abans:** conèixer els senyals, tenir un pla escrit i un lloc tranquil. **Durant:** una sola persona parla, poques paraules, distància, apartar el públic i els objectes, no discutir ni amenaçar. **Després:** mirar si algú s'ha fet mal, descansar, parlar-ne quan tothom estigui serè, registrar-ho i preguntar-se què canviem **nosaltres**. La contenció física és l'últim recurs, només davant d'un perill immediat, amb protocol i personal format, i es registra sempre.
+**Davant d'una crisi: abans, durant i després.** **Abans:** conèixer els senyals, tenir un pla escrit i un lloc tranquil. **Durant:** una sola persona parla, poques paraules, distància, apartar el públic i els objectes, no discutir ni amenaçar. **Després:** mirar si algú s'ha fet mal, descansar, parlar-ne quan tothom estigui serè, registrar-ho i preguntar-se què canviem **nosaltres**. La contenció no és una tècnica educativa. En els serveis de dependència, la llei demana una **atenció lliure de subjeccions**, també de les farmacològiques (Llei 39/2006, art. 14.6). Només s'admet en una urgència vital, quan no queda cap alternativa, amb la mínima intensitat i el mínim temps, i documentada cas per cas.
 :::
 
 ::: {custom-style="Alerta"}
@@ -246,15 +248,16 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 # 6 · Marc normatiu vigent a Catalunya ★
 
 ::: {custom-style="Clau"}
-**★ Les normes que cal citar:** la **Llei 39/2006** (què és autonomia i què és dependència), la **Llei 8/2021** (es fa suport a qui decideix, no es decideix per ell) i la **Convenció de l'ONU** del 2006. Si hi ha menors amb delicte, la **LO 5/2000**.
+**★ Les normes que cal citar:** la **Llei 39/2006**, reformada per la **Llei 4/2026** (què és autonomia i què és dependència), el **Codi civil de Catalunya**, amb els suports de la **Llei 13/2026** (es fa suport a qui decideix, no es decideix per ell) i la **Convenció de l'ONU** del 2006. Si hi ha menors amb delicte, la **LO 5/2000**.
 :::
 
 | Norma | Què n'has de dir |
 |-----------------------------|---------------------------------------------------------------------|
 | **Convenció de l'ONU** (2006) | Barreres, vida independent, accessibilitat i capacitat jurídica |
-| **RDLeg 1/2013**, amb la **Llei 6/2022** | Drets de les persones amb discapacitat, ajustos raonables i accessibilitat cognitiva |
-| **Llei 39/2006** | **Art. 2:** definicions. **Art. 15:** catàleg de serveis, amb la promoció de l'autonomia al davant. **Art. 19:** assistència personal, en qualsevol grau. **Art. 26:** graus. **DA 3a:** ajuts per a ajudes tècniques i adaptació de la llar |
-| **Llei 8/2021** | Fi de la incapacitació. Suports segons la voluntat i les preferències. A Catalunya, la figura és l'**assistència** (Decret llei 19/2021) |
+| **RDLeg 1/2013**, amb la **Llei 6/2022** | Drets de les persones amb discapacitat, ajustos raonables i accessibilitat cognitiva. **Art. 4.2**, nou: la dependència de grau I equival a un 33 % de discapacitat, i la de grau II o III, a un 65 %, on una norma ho prevegi. No val per a impostos |
+| **Llei 39/2006**, amb els canvis de la **Llei 4/2026** (vigents des del 23/10/2026) | **Art. 2:** definicions. **Art. 4:** triar on i amb qui es viu. **Art. 14.6:** atenció sense subjeccions. **Art. 15:** catàleg, que ara inclou assistència personal, suports en habitatges i **productes de suport**. **Art. 19:** assistència personal, en qualsevol grau. **Art. 26:** graus. **DA 3a:** ajuts per a ajudes tècniques i adaptació de la llar |
+| **Llei 8/2021** | Fi de la incapacitació. Suports segons la voluntat i les preferències |
+| **Codi civil de Catalunya**, llibre segon, reformat per la **Llei 13/2026**, de 3 d'agost | Vigent des del **4 de febrer de 2027**. Tothom té dret als suports que necessiti per decidir (art. 222-1). N'hi ha de **no formalitzats** (222-11), **preventius** (222-14) i d'**assistència** (222-27), que pot ser per acompanyar, per cooperar o, com a excepció, per representar (222-29) |
 | **Decret llei 4/2026** (Pla CURA) | Mesures urgents per reduir l'espera en dependència. Uneix la valoració i el PIA en un sol pas |
 | **Decret llei 7/2026**, d'1 de desembre | **Art. 11:** la resolució de dependència fa constar també el grau de discapacitat que hi correspon. En vigor des del 3/12/2026 |
 | **Llei 15/2026**, de 6 de novembre | Actualitza les paraules de 24 normes catalanes, com la LDOIA, la LEC o la Llei 12/2007: **discapacitat intel·lectual** (no «psíquica») i **discapacitat psicosocial** (no «mental») |
@@ -263,7 +266,11 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 | **Llei 17/2010** | Llengua de signes catalana |
 | **LO 5/2000** | Responsabilitat penal de 14 a 17 anys. **Art. 7:** mesures |
 
-L'equivalència automàtica del Decret llei 7/2026 és d'actualitat: grau I de dependència, **33 %** de discapacitat; graus II i III, **65 %**. Vol alleugerir una llista d'espera de més de **170.000 persones**, amb una demora mitjana de **495 dies** (premsa, desembre de 2026).
+::: {custom-style="Memoria"}
+**◆ Els suports, en una escala.** Primer, que l'entorn s'entengui: **accessibilitat**. Després, un **ajust** per a aquella persona. I només si no n'hi ha prou, un **suport** (art. 222-2). Si no es diu res més, l'assistència és d'**acompanyament**: al costat, no al davant.
+:::
+
+L'equivalència automàtica entre dependència i discapacitat és d'actualitat: grau I, **33 %**; graus II i III, **65 %**. La fixa la Llei 4/2026, i el Decret llei 7/2026 fa que surti a la mateixa resolució. Vol alleugerir una llista d'espera de més de **170.000 persones**, amb una demora mitjana de **495 dies** (premsa, desembre de 2026).
 
 ::: {custom-style="Alerta"}
 **⚠ Paraules que resten punts:** «minusvàlid», «retardat», «discapacitat psíquica», «els avis» (si no són els teus), «incapacitat judicialment», «ajudes tècniques» com si fos el terme vigent. Si has de repetir el títol, fes-ho **un cop** i corregeix-lo.
@@ -391,7 +398,7 @@ L'equivalència automàtica del Decret llei 7/2026 és d'actualitat: grau I de d
 Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: preguntar per què una persona no ho fa abans de decidir què li ensenyem. De vegades cal un entrenament. De vegades, una pila, una rampa o deu minuts més. Una bona professional es reconeix perquè, quan la seva feina surt bé, **cada cop se la veu menys**.
 :::
 
-**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat en l'àmbit psíquic), 11 (envelliment), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació) i 62 (planificació).
+**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -407,7 +414,7 @@ Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: pregunta
 
 ## 10.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 6. Llei 39/2006, text consolidat del BOE amb última modificació del 22/10/2025 · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Llei 15/2026 (DOGC 9790, 09/11/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
+**Normativa:** la de l'apartat 6. Llei 39/2006, art. 2, 4, 14, 15, 19 i 26, i RDLeg 1/2013, art. 4, llegits al text consolidat del BOE (redacció de la Llei 4/2026, d'1 d'octubre) · Llei 13/2026, de 3 d'agost (BOE del 17/11/2026), en resum i per articles · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Llei 15/2026 (DOGC 9790, 09/11/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
 
 **Dades:** Idescat, *Mercat de treball de les persones amb discapacitat 2024* (22/01/2026) i cens de 2021 · Departament de Justícia i CEJFE, *La reincidència en la justícia de menors* · Govern.cat, nota sobre El Segre (2025) · CatSalut, *Catàleg de prestacions ortoprotètiques* · ACAPPS, ajuts 2026 · premsa de l'1/12/2026 sobre la llista d'espera · XTEC, mòduls d'Integració Social (04/07/2024) i d'Atenció a Persones en Situació de Dependència (15/05/2024).
 
@@ -416,5 +423,5 @@ Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: pregunta
 **Llibres i referents:** Bandura, *Social Learning Theory* (1977) · Caballo, *Manual de evaluación y entrenamiento de las habilidades sociales* (Siglo XXI) · Goldstein i altres, *Skillstreaming the Adolescent* (1980) · Mahoney i Barthel (1965) · Lawton i Brody (1969) · Verdugo, *Programa de habilidades sociales* (Amarú) · Zabala, model SETT.
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021**, el **Decret llei 19/2021**, el **Decret 209/2023**, la **Llei 17/2010** ni el **RDLeg 1/2013**. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original. Els equivalents del 33 i el 65 % venen d'un resum professional del Decret llei 7/2026.
+**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021**, el **Decret 209/2023** ni la **Llei 17/2010**. De la **Llei 13/2026** s'ha fet servir un extracte per articles, i falta veure què passa amb les assistències nomenades abans del febrer de 2027. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original.
 :::

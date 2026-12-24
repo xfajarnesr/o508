@@ -283,7 +283,7 @@ Quan apareix una possible dificultat, la família passa per un procés que no é
 
 El **CDIAP** és l'agent principal. És un servei de la xarxa de serveis socials, gratuït, per a infants amb trastorns del desenvolupament o risc de patir-ne, des de la concepció fins als 6 anys. L'equip inclou neurologia infantil, psicologia clínica, logopèdia, fisioteràpia i treball social (Decret 261/2003, art. 8). També ha d'orientar els professionals d'educació infantil (art. 7), i això sovint s'oblida. El 2025 el **53 %** de les derivacions venien de salut i el **34 %** d'educació: l'escola és la segona porta d'entrada.
 
-L'**EAP** assessora el centre, fa l'avaluació psicopedagògica i elabora l'informe de reconeixement de NESE. **Pediatria** fa el seguiment de la salut i del desenvolupament. **Serveis socials bàsics i EAIA** intervenen quan hi ha risc; si s'observen indicadors de maltractament, comunicar-ho és una obligació, no una opció (LOPIVI). Les **entitats de famílies** aporten suport entre iguals.
+L'**EAP** assessora el centre, fa l'avaluació psicopedagògica i elabora l'informe de reconeixement de NESE. **Pediatria** fa el seguiment de la salut i del desenvolupament. **Serveis socials bàsics i EAIA** intervenen quan hi ha risc; si s'observen indicadors de maltractament, comunicar-ho és una obligació, no una opció (LOPIVI, art. 16). Els indicadors i el circuit són al tema 31. Les **entitats de famílies** aporten suport entre iguals.
 
 ::: {custom-style="Memoria"}
 **◆ Tres condicions perquè la xarxa funcioni:** un **referent** clar per a la família, **acords escrits** amb data de revisió i **confidencialitat** (compartir només el que cal, i amb el consentiment de la família).
@@ -414,7 +414,7 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa) i 69 (el TIS i la CAEI a primària i secundària).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 57 (observació i informes) i 69 (el TIS i la CAEI a primària i secundària).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

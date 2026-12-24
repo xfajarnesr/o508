@@ -16,9 +16,9 @@
 | 4 Família i expectatives | Què ajuda de debò a casa. El cicle de l'expectativa i com es trenca | 6 |
 | 5 Interacció entre iguals | Tutoria i cooperació. Cinc condicions perquè un grup sigui un equip | 8 |
 | 6 Marc normatiu | LDOIA, art. 102 a 105. LEC, art. 20, 25 i 27 | 10 |
-| 7 Cas pràctic | En Nil, 8 anys, i una família que «passa de tot» | 10 |
+| 7 Cas pràctic | En Nil, 8 anys, i una família que «passa de tot» | 11 |
 | 8 Del tema al supòsit | La Passera: tres colors i 34 infants, resolt en esquema | 11 |
-| 9 Aplicació a l'aula de cicle | 0018 Intervenció amb famílies, RA2 i RA4 | 13 |
+| 9 Aplicació a l'aula de cicle | 0018 Intervenció amb famílies, RA2 i RA4 | 14 |
 | 10 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: tres relacions que ensenyen i un context que les condiciona.](img/mapa_D.png){width=16.6cm}
@@ -429,7 +429,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 Una família que se sent capaç, un educador que pregunta i s'espera cinc segons, un company que et necessita per acabar. No són tres recursos cars, però cap no surt sol: es planifiquen, s'entrenen i s'avaluen. Perquè un infant arriba fins on arriba, però **surt de casa cap on algú l'espera**.
 :::
 
-**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge) i 62 (planificació).
+**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -452,5 +452,5 @@ Una família que se sent capaç, un educador que pregunta i s'espera cinc segons
 **Llibres i referents:** Aronson, *The Jigsaw Classroom* (1978) · Barudy i Dantagnan, *Los buenos tratos a la infancia* (Gedisa) · Castro i altres, *Educational Research Review* (2015) · Fan i Chen, *Educational Psychology Review* (2001) · Furlong i altres, revisió Cochrane (2012) · Johnson i Johnson, *Aprender juntos y solos* · Jussim i Harber, *Personality and Social Psychology Review*, 9 (2005) · Merton, «The self-fulfilling prophecy» (1948) · Pinquart i Ebeling, *Educational Psychology Review* (2020) · Pujolàs, *9 idees clau. L'aprenentatge cooperatiu* (Graó) · Rosenthal i Jacobson, *Pygmalion in the Classroom* (1968).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Merton, Rosenthal, Bourdieu, Bruner, Coll i Solé, Doise i Mugny, Aronson, els Johnson, i Barudy i Dantagnan) són coneguts, però no s'han comprovat a l'original. De les **revisions** només se n'ha llegit el resum. De la **LOPIVI** i de l'art. 45 de la **Llei 18/2003** no se n'ha llegit el text oficial. Les dades de **PISA 2025** i dels **pilots** venen de premsa. De l'**acord marc** falten les fitxes del SIS i del SOAF.
+**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Merton, Rosenthal, Bourdieu, Bruner, Coll i Solé, Doise i Mugny, Aronson, els Johnson, i Barudy i Dantagnan) són coneguts, però no s'han comprovat a l'original. De les **revisions** només se n'ha llegit el resum. De l'art. 45 de la **Llei 18/2003** no se n'ha llegit el text oficial. Les dades de **PISA 2025** i dels **pilots** venen de premsa. De l'**acord marc** falten les fitxes del SIS i del SOAF.
 :::

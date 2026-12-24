@@ -72,7 +72,7 @@ No demano el trasllat el primer dia. Si no parla, reviso si té el comunicador a
 **▶ Escolto la por, la concreto i proposo una prova petita.**
 :::
 
-La persona decideix amb suports (Llei 8/2021), i la família n'és un. Ensenyo la línia de base i pacto un primer tram curt, amb data de revisió. Un vídeo del progrés convenç més que un discurs.
+La persona decideix amb suports (Llei 13/2026), i la família n'és un. Ensenyo la línia de base i pacto un primer tram curt, amb data de revisió. Un vídeo del progrés convenç més que un discurs.
 
 ### 9 · Un adult pot perdre una sortida per mal comportament?
 

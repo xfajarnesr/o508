@@ -298,7 +298,8 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 | **Codi civil, art. 240-1 a 240-5** | Convivència d'ajuda mútua: majors d'edat, parents col·laterals o amics, no parella. Fins a **quatre** persones si no són parents. Amb escriptura o al cap de **dos anys** |
 | **Llei 18/2003**, de suport a les famílies | Marc català de suport en tota la diversitat familiar |
 | **Llei 12/2007** i **Cartera** (Decret 142/2010) | Serveis socials bàsics i SAD |
-| **Llei 39/2006** i **Decret llei 4/2026** | Dependència: grau, PIA i suport a qui cuida. El decret llei uneix valoració i PIA en un sol pas |
+| **Llei 39/2006** i **Decret llei 4/2026** | Dependència: grau, PIA i suport a qui cuida. El decret llei uneix valoració i PIA en un sol pas. Des del 23/10/2026, la **Llei 4/2026** reconeix drets a la **persona cuidadora principal**, com informació, formació i conciliació (art. 4 bis), i ella ha de constar al PIA (art. 2.6) |
+| **Llei 13/2026**, de 3 d'agost, vigent des del **4/02/2027** | Suports per decidir, al Codi civil. L'ajuda de cada dia d'un fill o una germana és un **suport no formalitzat** (art. 222-11). No val per a bancs, jutjats, registres ni notaris |
 | **LDOIA** (Llei 14/2010) | **Art. 102:** risc. **Art. 103.2:** professional de referència. **Art. 104:** orientació i ajuts perquè l'infant es quedi a casa, programes per als progenitors, acompanyament, **ajuda a domicili**, centre obert i, des de la **Llei 15/2026**, nova redacció de l'assistència personal per a progenitors o infants amb discapacitat |
 | **Llei 15/2009**, de mediació | **Art. 2:** àmbit. **Art. 5:** voluntària. **Art. 6:** imparcial, igualtat de poder i cap mediació amb violència masclista. **Art. 7:** confidencial. **Art. 17:** 60 dies hàbils, prorrogables 30 més |
 | **Llei 5/2008** i **LO 1/2004** | Dret de les dones a erradicar la violència masclista i protecció integral |
@@ -428,7 +429,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibuixant-la amb qui hi viu i preguntant qui hi falta. D'aquí surt un projecte petit, amb noms i dates, que reparteix la càrrega i s'acaba. Perquè l'objectiu de la intervenció no és entrar a casa de la gent: és **poder-ne sortir**, i que la casa s'aguanti.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 63 (serveis socials), 57 (recollida d'informació), 19 (avaluació), 9 (mapa de xarxa i conflictes) i 8 (estils educatius).
+**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes) i 8 (estils educatius).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -444,12 +445,12 @@ Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibu
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 7. LDOIA, text consolidat del BOE (art. 100 i 102 a 105) · Llei 15/2026, de 6 de novembre (DOGC 9790) · Codi civil de Catalunya, llibre segon, text del DOGC del 2010 · Llei 15/2009, text del BOE anterior al 2020.
+**Normativa:** la de l'apartat 7. LDOIA, text consolidat del BOE (art. 100 i 102 a 105) · Llei 15/2026, de 6 de novembre (DOGC 9790) · Codi civil de Catalunya, llibre segon, art. 231-1, 234-1, 236-14 i 240-1 a 240-3, text consolidat del BOE (la Llei 13/2026 no els canvia) · Llei 15/2009, text del BOE anterior al 2020.
 
 **Dades:** Idescat, *Llars per tipus segons nuclis* (2021) i projeccions de llars 2024-2034 (a través del Col·legi d'API de Girona) · Centre d'Estudis Demogràfics, treball de Karen Ortega, a través de 3CatInfo (desembre de 2026) · Acord marc 2027-2030: Govern.cat i gencat.cat (setembre de 2026) · XTEC, mòduls d'Integració Social (04/07/2024), d'Educació Infantil (16/05/2024) i d'Atenció a Persones en Situació de Dependència (15/05/2024).
 
 **Llibres i referents:** Bowen, *Family Therapy in Clinical Practice* (1978) · Carter i McGoldrick, *The Family Life Cycle* (1980) · Du Ranquet, *Los modelos en trabajo social* (Siglo XXI, 1996) · Hartman, «Diagrammatic assessment of family relationships» (1978) · McGoldrick i Gerson, *Genograms in Family Assessment* (1985) · Minuchin, *Familias y terapia familiar* (Gedisa) · Smilkstein, «The family APGAR», *Journal of Family Practice*, 6 (1978).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** El **Codi civil** s'ha llegit en la versió del 2010 i la **Llei 15/2009**, en una d'anterior a la **Llei 9/2020**: cal repassar-los al text vigent. De la **Llei 18/2003**, la **5/2008**, la **LO 1/2004** i l'art. 6 de la **Llei 14/2017** no se n'ha llegit l'articulat. No consta que s'hagi aprovat la nova llei de renda garantida (consulta del desembre de 2026). La dada de **llars compartides** ve de premsa. El termini de **4 a 8 setmanes** ve del temari rebut. Les formulacions de **Minuchin, Bowen i Carter i McGoldrick** són conegudes, però no s'han comprovat a l'original.
+**⚠ Pendent de contrastar.** La **Llei 15/2009** s'ha llegit en una versió anterior a la **Llei 9/2020**: cal repassar-la al text vigent. De la **Llei 13/2026** s'ha fet servir un extracte per articles. De la **Llei 18/2003**, la **5/2008**, la **LO 1/2004** i l'art. 6 de la **Llei 14/2017** no se n'ha llegit l'articulat. No consta que s'hagi aprovat la nova llei de renda garantida (consulta del desembre de 2026). La dada de **llars compartides** ve de premsa. El termini de **4 a 8 setmanes** ve del temari rebut. Les formulacions de **Minuchin, Bowen i Carter i McGoldrick** són conegudes, però no s'han comprovat a l'original.
 :::

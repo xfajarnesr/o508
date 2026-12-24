@@ -34,7 +34,7 @@ La nit del 10 de desembre de 2026, **2.355 persones** dormien als carrers de Bar
 
 I el carrer només n'és l'extrem. A Catalunya, **1.351.000 persones**, el **17 %** de la població, estan en situació d'exclusió social (FOESSA i Càritas Catalunya, 2025). Més de la meitat viu en llars on **la persona que aporta més ingressos treballa**. Això desmenteix la idea més repetida, que qui és pobre ho és perquè no treballa.
 
-El tema segueix el títol oficial. El **tema 1** ja explica la història general de la intervenció social, els principis i els règims de benestar, i el **63** tractarà el sistema de serveis socials. Aquí el pes és en el que és propi: els **conceptes** de marginació, exclusió i integració, les **teories** que els expliquen, **qui té la competència** i els **models** per respondre-hi.
+El tema segueix el títol oficial. El **tema 1** ja explica la història general de la intervenció social, els principis i els règims de benestar, i el **63**, el sistema de serveis socials. Aquí el pes és en el que és propi: els **conceptes** de marginació, exclusió i integració, les **teories** que els expliquen, **qui té la competència** i els **models** per respondre-hi.
 
 # 2 · La intervenció social ★
 
@@ -391,7 +391,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi. La intervenció social li dona la volta a la pregunta: **què hem fet nosaltres perquè no pugui entrar?** De vegades la resposta és un curs. Però moltes vegades és un autobús, un full de padró o una trucada sense adreça. Formem professionals que sàpiguen veure la diferència.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats) i 69 (models d'aculturació).
+**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats) i 69 (models d'aculturació).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

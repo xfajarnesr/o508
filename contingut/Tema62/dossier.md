@@ -145,6 +145,8 @@ L'**avaluació** acompanya tot el cicle. El model **CIPP** de Stufflebeam ajuda 
 | **Procés** | Fem el que vam dir? Hi arriba qui hi ha d'arribar? | Durant |
 | **Producte** | Què ha canviat per a les persones? | Al final i al cap d'uns mesos |
 
+L'avaluació a fons, amb les cinc preguntes, la comparació i la regla de decisió, és al **tema 19**.
+
 La **reprogramació** tanca el cercle: amb els resultats es decideix què es manté, què es canvia i què es deixa de fer. Deixar de fer també és planificar.
 
 ::: {custom-style="Alerta"}
@@ -315,7 +317,7 @@ Un projecte genera dades personals, i algunes són sensibles. Es recullen només
 | **Llei 12/2007**, de serveis socials | Art. 31: els municipis elaboren els plans d'actuació local. Art. 36: criteris de planificació (necessitats, cobertura i terminis, equilibri territorial, seguiment i avaluació). Art. 37: pla estratègic. Art. 38: plans sectorials |
 | **Decret 142/2010**, Cartera de serveis socials | Diu quines prestacions hi ha, amb perfils i ràtios. És la de 2010-2011 i encara s'aplica: el Decret llei 7/2026, d'1 de desembre, n'acaba de modificar una fitxa |
 | **Llei 19/2014**, de transparència | Art. 12: els plans han de dir actuacions, mitjans, terminis i memòria econòmica, i cal publicar com s'avaluen i amb quin resultat |
-| **Llei 17/2015**, d'igualtat efectiva de dones i homes | Perspectiva de gènere a totes les polítiques i estadístiques adequades per mesurar-la (art. 56) |
+| **Llei 17/2015**, d'igualtat efectiva de dones i homes | La variable **sexe**, a totes les enquestes i recollides de dades, i indicadors de discriminació múltiple (art. 56) |
 | **Decret 69/2020** | Acreditació, concert social i gestió delegada: com les entitats entren a la xarxa pública |
 | **Llei 25/2015**, del voluntariat i l'associacionisme | Drets i deures de les persones voluntàries i de les entitats |
 | **RD 1074/2012**, modificat pel **RD 500/2024**, i **Ordre ENS/162/2017** | Títol i currículum del CFGS d'Integració Social. Elaborar projectes és la primera competència professional del títol |
@@ -361,6 +363,10 @@ La participació no és opcional: hi ha un Consell General, consells territorial
 :::
 
 ![Cada verb de l'enunciat demana una peça diferent del tema.](img/suposit_D.png){width=16.6cm}
+
+::: {custom-style="Alerta"}
+**⚠ El cas de debò sol ser més senzill que aquests.** Els casos resolts dels dossiers van carregats a posta: hi ha dades, un pressupost, un encàrrec mal enfocat i una urgència amagada. Serveixen per entrenar. Els quatre enunciats reals que tenim, del **2021** i del **2023**, no anaven així: descrivien una situació, sense pressupost, sense dades per calcular i sense cap urgència amagada. **Si l'enunciat no dona dades, no te les inventis.** Digues quina dada demanaries i amb què decidiries. **Si no hi ha cap urgència, no la busquis:** una línia per dir que l'has comprovat i passa al programa. El 2021, a més, hi havia preguntes de teoria: el col·lectiu, les causes o els professionals. I el 2023, la situació d'aprenentatge es demanava per a **una sola sessió**, no per a dotze hores.
+:::
 
 ## 9.1 Un cas resolt en esquema: les cases tancades de Riudalba
 
@@ -458,7 +464,7 @@ El mateix mòdul és al CFGS d'Animació Sociocultural i Turística. El tema tam
 Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb criteri i acceptar que ens podem equivocar, i per això deixar escrit com ho sabrem. Les tècniques canvien, però la pregunta és sempre la mateixa: **què serà diferent per a aquestes persones quan acabem?** Si l'alumnat del cicle surt sabent fer-se-la, sabrà fer projectes en qualsevol servei.
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció) i 69 (pla de treball del TIS).
+**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes) i 69 (pla de treball del TIS).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -482,5 +488,5 @@ Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb crit
 **Llibres i referents:** Ander-Egg i Aguilar, *Cómo elaborar un proyecto* · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea) · Bradshaw, «The concept of social need» (1972) · Doran, regla SMART (1981) · Hanlon, mètode de priorització · Kaplan i Norton, quadre de comandament (1992) · Matus, planificació estratègica situacional · Stufflebeam, model CIPP · Weiss, teoria del canvi (1995).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** De la **Llei 17/2015** (art. 56) només s'ha vist el títol de l'article al BOE. De la **Llei 25/2015** i el **Decret 69/2020**, només el títol i l'objecte. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. De l'**acord marc 2027-2030** se n'han llegit les notes oficials, no el text. I convé mirar abans de la prova si s'ha aprovat un nou pla estratègic.
+**⚠ Pendent de contrastar.** De la **Llei 25/2015** i el **Decret 69/2020**, només el títol i l'objecte. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. De l'**acord marc 2027-2030** se n'han llegit les notes oficials, no el text. I convé mirar abans de la prova si s'ha aprovat un nou pla estratègic.
 :::

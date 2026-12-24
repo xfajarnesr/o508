@@ -34,7 +34,7 @@
 
 S'acaba un taller, es reparteix un full amb cinc cares i gairebé tothom marca la que riu. Nota mitjana: 9,2. La memòria diu que «el projecte ha estat un èxit» i l'any següent es repeteix igual. Però ningú no ha preguntat a qui va plegar a mig camí. I ningú no sap si la vida de qui va acabar és gaire diferent.
 
-Les intervencions socials gasten diners públics i, sobretot, temps i confiança de persones que no en van sobrades. Voler ajudar no garanteix que s'ajudi. Al tema 1 hi ha el cas del programa de Cambridge-Somerville (McCord, 1978): els nois n'estaven contents i, trenta anys després, els havia anat pitjor que als qui no hi havien participat.
+Les intervencions socials gasten diners públics i, sobretot, temps i confiança de persones que no en van sobrades. Voler ajudar no garanteix que s'ajudi. Al tema 1 hi ha el cas del programa de Cambridge-Somerville (McCord, 1978): molts en guardaven bon record, però trenta anys després no els havia anat millor que als qui no hi havien participat i, en alguns indicadors, els havia anat pitjor.
 
 El tema segueix l'ordre d'una avaluació real: què és, com es dissenya, quins passos té, amb quines eines es fa, qui se n'ocupa i què es fa amb les dades. Acaba amb la investigació-acció, que hi posa una pregunta incòmoda: **per què només avaluen els professionals?**
 

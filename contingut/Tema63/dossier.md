@@ -268,9 +268,9 @@ Inclouen l'edifici, el mobiliari, els productes de suport, els vehicles i la tec
 
 L'espai parla abans que ningú. Una sala d'espera amb les cadires clavades mirant una mampara diu «desconfiem de tu». Una taula rodona diu una altra cosa. En l'anàlisi d'un servei val la pena fixar-se en cinc detalls: si s'hi arriba en autobús i en cadira de rodes, si se sent des de fora el que es parla a dins, si hi ha on deixar un nen, si els rètols s'entenen i **si els lavabos dels usuaris i els dels professionals són els mateixos**.
 
-## 6.5 Radiografia d'un servei en deu minuts ★
+## 6.5 Radiografia d'un servei en set passos ★
 
-Aquesta eina ajunta les dues sigles i serveix per a qualsevol cas on l'enunciat descrigui un centre o un servei:
+Els sis primers passos es miren en una estona, i el setè demana un dia. L'eina ajunta les dues sigles i serveix per a qualsevol cas on l'enunciat descrigui un centre o un servei:
 
 | Pas | Què es mira | Senyal d'alarma |
 |----------------------|----------------------------------------|-----------------------------------|
@@ -298,13 +298,13 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 | **Llei 12/2007**, de serveis socials | Sistema (2), nivells (15-19), prestacions (20-23), Cartera (24-25), competències (27-32), finançament (59-67), iniciativa privada (68-78) |
 | **Decret 142/2010**, Cartera | Prestacions garantides i no garantides, amb ràtios. Encara s'aplica |
 | **Decret 69/2020** | Acreditació, concert social i gestió delegada |
-| **Llei 39/2006**, de dependència | Grau, programa individual d'atenció (PIA) i catàleg |
+| **Llei 39/2006**, de dependència | Grau, programa individual d'atenció (PIA) i catàleg. Molt canviada per la **Llei 4/2026** (tema 65) |
 | **Llei 9/2017**, de contractes | Permet prestar serveis socials **sense** contracte públic (art. 11.6) |
 | **Llei 6/2026**, del tercer sector social | Prefereix l'acció concertada i la gestió delegada (art. 8) |
 | **Llei 10/2025** | Crea l'agència social i sanitària |
 
 ::: {custom-style="Memoria"}
-**◆ Què ha canviat el 2026, en quatre línies.** **1.** El **Decret llei 1/2026** (març) permet que el programa individual d'atenció a la dependència el faci directament el Departament, i no només els serveis bàsics (art. 17.d i 29.h). **2.** El **Decret llei 4/2026** (abril) permet resoldre'l alhora que es reconeix el grau. **3.** La **Llei 11/2026** (juliol) refà el sistema d'informació. **4.** La **Llei 15/2026** (novembre) posa al dia les paraules: *discapacitat intel·lectual* i *discapacitat psicosocial*.
+**◆ Què ha canviat el 2026, en cinc línies.** **1.** El **Decret llei 1/2026** (març) permet que el programa individual d'atenció a la dependència el faci directament el Departament, i no només els serveis bàsics (art. 17.d i 29.h). **2.** El **Decret llei 4/2026** (abril) permet resoldre'l alhora que es reconeix el grau. **3.** La **Llei 11/2026** (juliol) refà el sistema d'informació. **4.** La **Llei 15/2026** (novembre) posa al dia les paraules: *discapacitat intel·lectual* i *discapacitat psicosocial*. **5.** I a tot l'Estat, la **Llei 4/2026** (octubre) refà la dependència: teleassistència en qualsevol grau, atenció **sense subjeccions** i un servei o una prestació **transitoris** per als graus II i III mentre no hi ha plaça (art. 14.5 i 14.6).
 :::
 
 ::: {custom-style="Alerta"}
@@ -459,5 +459,5 @@ Parlem de places, de concerts i de ràtios, i és fàcil oblidar per què existe
 **Per ampliar:** Generalitat de Catalunya, *Pla estratègic de serveis socials 2021-2024* (2020) i *Mapa de serveis socials de Catalunya*.
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Del **Decret 69/2020** s'ha llegit el text original: té un text consolidat posterior. De la **Cartera**, només una part de l'annex: comprova si un servei concret és garantit abans de dir-ho. L'articulat de les lleis **10/2025**, **9/2017** i **39/2006** i del **Decret llei 4/2026**. L'estat del **projecte de llei d'instruments de provisió**. Les xifres de la **llista d'espera** i del pla de places, de premsa. La població de 2023 del càlcul de ràtios (uns 7,9 milions). El tràmit per **aturar un tall de llum** (Llei 24/2015). Les **1.700 hores** anuals són un supòsit per fer el càlcul, no la dada de cap conveni.
+**⚠ Pendent de contrastar.** Del **Decret 69/2020** s'ha llegit el text original: té un text consolidat posterior. De la **Cartera**, només una part de l'annex: comprova si un servei concret és garantit abans de dir-ho. L'articulat de les lleis **10/2025** i **9/2017** i del **Decret llei 4/2026**. L'estat del **projecte de llei d'instruments de provisió**. Les xifres de la **llista d'espera** i del pla de places, de premsa. La població de 2023 del càlcul de ràtios (uns 7,9 milions). El tràmit per **aturar un tall de llum** (Llei 24/2015). Les **1.700 hores** anuals són un supòsit per fer el càlcul, no la dada de cap conveni.
 :::

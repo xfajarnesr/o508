@@ -15,11 +15,11 @@
 | 3 Pubertat i conseqüències | Seqüència, imatge corporal i ritme: anar abans o després que el grup | 5 |
 | 4 Cultura i família | Ritus, gènere i pantalles. Estils educatius i confiança | 7 |
 | 5 Implicacions | Sis criteris, tècniques i a qui es deriva | 8 |
-| 6 Marc normatiu | LDOIA i LOPIVI. Les edats que compten: 12, 14, 16 i 18 | 9 |
-| 7 Cas pràctic | La Noa, 11 anys en un cos que en sembla quinze | 10 |
+| 6 Marc normatiu | LDOIA i LOPIVI. Les edats que compten: 12, 14, 16 i 18 | 10 |
+| 7 Cas pràctic | La Noa, 11 anys en un cos que en sembla quinze | 11 |
 | 8 Del tema al supòsit | El Replà: un cas resolt en esquema | 11 |
 | 9 Aplicació a l'aula de cicle | 1130 Intervenció socioeducativa amb joves, RA2 i RA4 | 13 |
-| 10 Conclusió i bibliografia | Frase de tancament i fonts | 13 |
+| 10 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: del canvi biològic a la intervenció.](img/mapa_D.png){width=16.6cm}
 
@@ -368,7 +368,7 @@ El **Programa Salut i Escola** és el recurs que més sovint s'oblida. Una infer
 La pubertat arriba sense demanar permís i a cadascú quan li toca. No podem triar el moment, però sí què s'hi troben: informació abans d'hora o silenci, cabines o vergonya, una pregunta o un «ja et passarà». Hall hi va veure una tempesta. Nosaltres podem fer una altra cosa: **no podem parar la pluja, però sí ser el lloc on aixoplugar-se**.
 :::
 
-**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar, risc i desemparament), 12 (educació per a la salut), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
+**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar), 31 (risc, violència i com es rep una revelació), 12 (educació per a la salut), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -390,5 +390,5 @@ La pubertat arriba sense demanar permís i a cadascú quan li toca. No podem tri
 **Llibres i referents:** Arnett, «Adolescent storm and stress, reconsidered» (1999) · Bronfenbrenner, *L'ecologia del desenvolupament humà* (1979) · Delval, *El desarrollo humano* (Siglo XXI) · Elkind, «Egocentrism in adolescence» (1967) · Erikson, *Identity: Youth and Crisis* (1968) · Mead, *Coming of Age in Samoa* (1928) · Papalia i altres, *Desarrollo humano* (McGraw-Hill) · Stattin i Kerr, «Parental monitoring: a reinterpretation» (2000) · Steinberg (2008) · Ullsperger i Nikolas, *Psychological Bulletin*, 143 (2017).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Hall, Mead, Elkind, Baumrind, Maccoby i Martin, Stattin i Kerr, Arnett, Steinberg, Lerner) són coneguts, però no s'han comprovat a l'original. Els marges de la **infografia de la seqüència** són orientatius i no surten d'un sol estudi. De la metaanàlisi del 2017 només se n'ha llegit el **resum**. Els articles de la **LOPIVI**, la **LO 3/2018** i la **LO 5/2000** no s'han llegit al BOE, que no era accessible. La regla dels **16 anys** en salut (Llei 21/2000 i Llei 41/2002) i en el treball s'explica en general. La franja de **10 a 19 anys** de l'OMS ve del temari rebut. L'ESTUDES 2025 de Catalunya ve de premsa, i l'any del 39 % de cànnabis no consta. La caducitat del **projecte de llei digital** ve de dues webs no oficials. Falta comprovar el telèfon **024** i si la **Consulta Oberta** funciona a tots els instituts.
+**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Hall, Mead, Elkind, Baumrind, Maccoby i Martin, Stattin i Kerr, Arnett, Steinberg, Lerner) són coneguts, però no s'han comprovat a l'original. Els marges de la **infografia de la seqüència** són orientatius i no surten d'un sol estudi. De la metaanàlisi del 2017 només se n'ha llegit el **resum**. L'articulat de la **LO 5/2000** no s'ha llegit al BOE. La regla dels **16 anys** en salut (Llei 21/2000 i Llei 41/2002) i en el treball s'explica en general. La franja de **10 a 19 anys** de l'OMS ve del temari rebut. L'ESTUDES 2025 de Catalunya ve de premsa, i l'any del 39 % de cànnabis no consta. La caducitat del **projecte de llei digital** ve de dues webs no oficials. Falta comprovar el telèfon **024** i si la **Consulta Oberta** funciona a tots els instituts.
 :::
