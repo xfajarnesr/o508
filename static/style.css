@@ -574,4 +574,4 @@ a.f-t:hover { color: var(--dossier); }
 .fam ul { margin: 0 0 .6rem; padding-left: 1.1rem; font-size: .92rem; } .fam .s-temes { margin: auto 0 0; }
 .hero-pag a.btn { text-decoration: none; display: inline-block; }
 @media (max-width: 640px) { .fases-p { flex-direction: column; } .fase { display: flex; gap: .7rem; align-items: baseline; padding: .5rem .8rem; } .fase b { min-width: 4rem; } }
-@media (prefers-color-scheme: dark) { :root { --accent: #c9aef0; } mark { background: #ffe08a; color: #2b1d3a; } }
+@media (prefers-color-scheme: dark) { :root { --accent: #c9aef0; } .resultats mark { background: #ffe08a; color: #2b1d3a; } }
