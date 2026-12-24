@@ -22,5 +22,9 @@
   "9": {
     "facil": {"general": 7, "ajust": 0.5, "nota": 7.5, "per": "El fil és clar i l'orientació hi ajuda molt en identitat, família i amistats. Costa més que el 8 perquè hi ha molts autors i esquemes per no barrejar: Piaget, Marcia, Kohlberg, Turiel i Dunphy."},
     "practic": {"nota": 8.5, "fam": ["A", "B"], "per": "Resol sencer un programa amb joves extutelats: urgència, eixos, pressupost i avaluació. Dona tècniques que es poden simular pas a pas, com el cercle i el dilema. L'esquelet del programa és al 62, i no serveix per a infància 0-6 ni per a gent gran."}
+  },
+  "13": {
+    "facil": {"general": 7, "ajust": 0.5, "nota": 7.5, "per": "El contingut és terreny conegut per a una orientadora: famílies, expectatives i cooperació. Costa perquè el títol ajunta quatre temes i cal no perdre el fil ni barrejar risc, risc greu i els dos compromisos."},
+    "practic": {"nota": 8.5, "fam": ["A", "C"], "per": "Resol sencer un programa amb infants, famílies i voluntariat: urgència, eixos, pressupost i avaluació. Dona la trobada de famílies i el trencaclosques pas a pas. L'esquelet del programa és al 62, i no serveix per a dependència ni per a turisme."}
   }
 }

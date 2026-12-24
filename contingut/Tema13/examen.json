@@ -1,0 +1,390 @@
+[
+ {
+  "id": "13.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quines tres relacions ensenyen, segons la idea vertebradora del tema?",
+  "o": [
+   "La família, l'educador i els iguals",
+   "El centre, l'ajuntament i la xarxa",
+   "L'aula, el pati i les extraescolars",
+   "El tutor, l'orientadora i la direcció"
+  ],
+  "per": "Ningú no aprèn sol. La intervenció repara i reforça aquestes tres relacions.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "13.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Programes familiars",
+   "Factors",
+   "Família i expectatives",
+   "Iguals",
+   "Norma",
+   "Cas i aula de cicle"
+  ],
+  "per": "Segueix l'ordre del títol oficial i acaba amb la pràctica.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "13.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge d'infants i adolescents de nivell socioeconòmic baix fa alguna activitat extraescolar?",
+  "r": 66,
+  "tol": 1,
+  "u": "%",
+  "per": "Aliança Educació 360, 2022. Entre els de nivell alt és el 92 %.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "13.4",
+  "part": "Programes familiars",
+  "t": "tria",
+  "q": "Què defineix un programa d'intervenció familiar?",
+  "o": [
+   "És planificat, es pacta amb la família i s'avalua",
+   "És una xerrada oberta amb un expert convidat per l'escola",
+   "És una mesura que decideix i imposa el jutge",
+   "És un ajut econòmic mensual per a la criança"
+  ],
+  "per": "La xerrada informa. El programa parteix d'una valoració i té seguiment.",
+  "on": "dossier-programes-dintervencio-familiar"
+ },
+ {
+  "id": "13.5",
+  "part": "Programes familiars",
+  "t": "tria",
+  "q": "Una família no pot pagar el menjador. Què necessita primer?",
+  "o": [
+   "La beca o l'ajut",
+   "Un taller de nutrició",
+   "Un grup de famílies",
+   "Un compromís socioeducatiu"
+  ],
+  "per": "Pobresa no és negligència. Primer es mira què depèn de la família i què no.",
+  "on": "de-corregir-la-família-a-enfortir-la"
+ },
+ {
+  "id": "13.6",
+  "part": "Programes familiars",
+  "t": "tria",
+  "q": "Quin servei és preventiu, gratuït i obert a totes les famílies?",
+  "o": [
+   "SOAF",
+   "EAIA",
+   "DGPPIA",
+   "CRAE"
+  ],
+  "per": "És el Servei d'Orientació i Acompanyament a les Famílies, del nivell universal.",
+  "on": "tres-nivells-i-un-retorn"
+ },
+ {
+  "id": "13.7",
+  "part": "Programes familiars",
+  "t": "ordre",
+  "q": "Ordena de menys a més intensitat.",
+  "o": [
+   "SOAF i espais familiars",
+   "Pla de treball amb el SIS",
+   "Compromís socioeducatiu amb l'EAIA",
+   "Separació amb mesura de protecció"
+  ],
+  "per": "Universal, risc, risc greu i separació. Després hi ha d'haver un retorn.",
+  "on": "tres-nivells-i-un-retorn"
+ },
+ {
+  "id": "13.8",
+  "part": "Programes familiars",
+  "t": "ordre",
+  "q": "Ordena els primers passos del procés amb una família.",
+  "o": [
+   "Rebre la demanda",
+   "Fer vincle",
+   "Valorar junts",
+   "Pactar objectius",
+   "Intervenir"
+  ],
+  "per": "Després venen revisar i tancar. Sense vincle, el pacte és un full.",
+  "on": "el-procés-en-set-passos"
+ },
+ {
+  "id": "13.9",
+  "part": "Programes familiars",
+  "t": "tria",
+  "q": "Quin objectiu compleix la regla «U-P-A»?",
+  "o": [
+   "Sopar tres dies sense pantalles",
+   "Millorar la comunicació familiar",
+   "Ser uns pares més responsables",
+   "Reforçar els vincles afectius a casa"
+  ],
+  "per": "Urgent per a la família, petit i anomenable: es veu si s'ha fet o no.",
+  "on": "el-procés-en-set-passos"
+ },
+ {
+  "id": "13.10",
+  "part": "Programes familiars",
+  "t": "tria",
+  "q": "Què va trobar la revisió Cochrane de 2012 sobre els programes grupals?",
+  "o": [
+   "Millores a curt termini i cap dada a llarg termini",
+   "Millores que duren fins a l'edat adulta",
+   "Cap efecte sobre la conducta dels infants",
+   "Efectes només en famílies amb estudis superiors i bons ingressos"
+  ],
+  "per": "Eren 13 estudis amb infants de 3 a 12 anys. Milloren conducta, criança i salut mental dels pares.",
+  "on": "en-grup-a-casa-o-combinat"
+ },
+ {
+  "id": "13.11",
+  "part": "Factors de l'aprenentatge",
+  "t": "tria",
+  "q": "Què és el capital cultural de Bourdieu?",
+  "o": [
+   "Les maneres de fer que uns infants ja porten de casa",
+   "Els diners que cada família gasta en activitats de cultura",
+   "El nombre d'equipaments culturals que té un barri",
+   "El nivell de lectura que s'assoleix a final de primària"
+  ],
+  "per": "Si ningú no les ensenya, a l'escola es prenen per intel·ligència o interès.",
+  "on": "per-què-lorigen-pesa"
+ },
+ {
+  "id": "13.12",
+  "part": "Factors de l'aprenentatge",
+  "t": "tria",
+  "q": "Què es pot dir dels resultats de Catalunya a PISA 2025?",
+  "o": [
+   "Que no són vàlids, per l'exclusió del 23,2 % de la mostra",
+   "Que han millorat 23,2 punts des de l'edició anterior",
+   "Que són els pitjors de la sèrie, per la caiguda en ciències i lectura",
+   "Que la bretxa social ja ha desaparegut"
+  ],
+  "per": "No es poden comparar. La dada de 85 punts en ciències és de la mitjana de l'OCDE.",
+  "on": "per-què-lorigen-pesa"
+ },
+ {
+  "id": "13.13",
+  "part": "Factors de l'aprenentatge",
+  "t": "tria",
+  "q": "Quin factor depèn més de l'equip educatiu?",
+  "o": [
+   "El tracte i les expectatives",
+   "La renda de la família",
+   "El transport del barri",
+   "Els estudis dels pares"
+  ],
+  "per": "Els factors interpersonals són els que tenim més a mà.",
+  "on": "els-dos-grups-de-factors"
+ },
+ {
+  "id": "13.14",
+  "part": "Família i expectatives",
+  "t": "tria",
+  "q": "Segons Fan i Chen (2001), què es relaciona més amb el rendiment?",
+  "o": [
+   "Les aspiracions dels pares per als fills",
+   "El control diari dels deures a casa",
+   "El nombre de reunions a l'escola",
+   "Les hores d'estudi del cap de setmana"
+  ],
+  "per": "La supervisió a casa era el factor amb menys relació.",
+  "on": "què-ajuda-de-debò-des-de-casa"
+ },
+ {
+  "id": "13.15",
+  "part": "Família i expectatives",
+  "t": "num",
+  "q": "Quants mesos de progrés afegit estima l'EEF quan s'implica les famílies?",
+  "r": 4,
+  "tol": 0,
+  "u": "mesos",
+  "per": "De mitjana, en un curs. Si només venen les de sempre, la distància augmenta.",
+  "on": "què-ajuda-de-debò-des-de-casa"
+ },
+ {
+  "id": "13.16",
+  "part": "Família i expectatives",
+  "t": "ordre",
+  "q": "Ordena el cicle de l'expectativa.",
+  "o": [
+   "Una etiqueta",
+   "Una expectativa",
+   "Un tracte diferent",
+   "Una resposta de l'infant",
+   "Una confirmació"
+  ],
+  "per": "Es pot trencar al tercer pas: comptar i repartir la paraula.",
+  "on": "les-expectatives-de-leducador-el-cicle"
+ },
+ {
+  "id": "13.17",
+  "part": "Família i expectatives",
+  "t": "tria",
+  "q": "Com es diu l'efecte d'una expectativa baixa que enfonsa?",
+  "o": [
+   "Golem",
+   "Pigmalió",
+   "Placebo",
+   "Halo"
+  ],
+  "per": "Pigmalió és el nom de l'efecte positiu, a partir de Rosenthal i Jacobson (1968).",
+  "on": "les-expectatives-de-leducador-el-cicle"
+ },
+ {
+  "id": "13.18",
+  "part": "Família i expectatives",
+  "t": "tria",
+  "q": "Què van concloure Jussim i Harber (2005)?",
+  "o": [
+   "L'efecte sol ser petit, i més gran si hi ha estigma",
+   "L'efecte és enorme i igual en tots els alumnes, a totes les edats",
+   "L'efecte no existeix fora del laboratori",
+   "L'efecte només es dona a l'educació infantil"
+  ],
+  "per": "Per això importa tant en intervenció social, sense exagerar-lo.",
+  "on": "les-expectatives-de-leducador-el-cicle"
+ },
+ {
+  "id": "13.19",
+  "part": "Família i expectatives",
+  "t": "tria",
+  "q": "Preguntem menys a un alumne i esperem menys la resposta. Quina via de Rosenthal és?",
+  "o": [
+   "Oportunitat",
+   "Clima",
+   "Contingut",
+   "Retorn"
+  ],
+  "per": "Les quatre vies són clima, contingut, oportunitat i retorn.",
+  "on": "les-expectatives-de-leducador-el-cicle"
+ },
+ {
+  "id": "13.20",
+  "part": "Iguals",
+  "t": "tria",
+  "q": "Quina pregunta comprova si una tasca és cooperativa?",
+  "o": [
+   "Es podria fer igual de bé sol a casa?",
+   "Hi ha quatre persones a cada taula?",
+   "Tothom ha tret la mateixa nota?",
+   "Han acabat dins del temps previst?"
+  ],
+  "per": "Si es pot fer sol, no hi ha interdependència positiva.",
+  "on": "cinc-condicions-perquè-un-grup-sigui-un-equip"
+ },
+ {
+  "id": "13.21",
+  "part": "Iguals",
+  "t": "ordre",
+  "q": "Ordena els passos del trencaclosques.",
+  "o": [
+   "Equips base, amb una part per membre",
+   "Trobada d'experts de cada part",
+   "Tornada a l'equip i explicació",
+   "Producte que necessita totes les peces",
+   "Presentació per algú triat a l'atzar"
+  ],
+  "per": "L'atzar del final assegura la responsabilitat individual.",
+  "on": "tècniques-que-es-poden-explicar-al-tribunal"
+ },
+ {
+  "id": "13.22",
+  "part": "Iguals",
+  "t": "tria",
+  "q": "Un membre de l'equip ho fa tot. Quina n'és la causa més probable?",
+  "o": [
+   "La tasca es pot fer sola",
+   "El grup és massa divers",
+   "Falta un adult a la taula",
+   "Hi ha massa rols repartits"
+  ],
+  "per": "La solució és repartir informació, no feina.",
+  "on": "quan-no-funciona"
+ },
+ {
+  "id": "13.23",
+  "part": "Norma",
+  "t": "num",
+  "q": "Quin article de la LDOIA fa la llista de mesures en situació de risc?",
+  "r": 104,
+  "tol": 0,
+  "u": "(article)",
+  "per": "El 102 defineix el risc, el 103 diu qui hi intervé i el 105 és el desemparament.",
+  "on": "risc-risc-greu-i-desemparament"
+ },
+ {
+  "id": "13.24",
+  "part": "Norma",
+  "t": "tria",
+  "q": "Què distingeix el desemparament del risc?",
+  "o": [
+   "Que cal una mesura que separi l'infant de la família",
+   "Que la família té pocs ingressos i viu de lloguer",
+   "Que l'infant ha deixat d'anar a l'escola",
+   "Que els pares no han volgut signar la carta de compromís educatiu"
+  ],
+  "per": "En el risc no cal separar-lo (art. 102). En el desemparament, sí (art. 105).",
+  "on": "risc-risc-greu-i-desemparament"
+ },
+ {
+  "id": "13.25",
+  "part": "Norma",
+  "t": "tria",
+  "q": "Quin document és propi del risc greu i el treballa l'EAIA?",
+  "o": [
+   "El compromís socioeducatiu",
+   "La carta de compromís educatiu",
+   "El pla de suport individualitzat",
+   "El projecte educatiu de centre"
+  ],
+  "per": "És a l'art. 103.4 de la LDOIA. La carta és de la LEC, art. 20, i és per a tothom.",
+  "on": "risc-risc-greu-i-desemparament"
+ },
+ {
+  "id": "13.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Al cas d'en Nil, per què la mare no anava a les xerrades?",
+  "o": [
+   "Es feien a l'hora que dorm, perquè treballa de nit",
+   "No li interessava com li anava l'escola al fill",
+   "No entenia la llengua de les convocatòries",
+   "Tenia por que hi hagués algú de serveis socials"
+  ],
+  "per": "«No ve» no vol dir «no li importa». Es comença per canviar la primera trucada.",
+  "on": "dossier-cas-practic-breu-en-nil"
+ },
+ {
+  "id": "13.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A La Passera, què s'ha de fer el mateix dia, abans del programa?",
+  "o": [
+   "Comunicar la situació de la Kadi a serveis socials",
+   "Convocar una altra xerrada per a les famílies",
+   "Canviar els tres colors per noms d'animals",
+   "Preguntar a la Kadi, a soles, tots els detalls de casa"
+  ],
+  "per": "Té 11 anys i es queda sola als vespres amb dos germans petits: cal valorar-ho.",
+  "on": "un-cas-resolt-en-esquema-la-passera"
+ },
+ {
+  "id": "13.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "On encaixa la situació d'aprenentatge «Tres trobades»?",
+  "o": [
+   "0018 Intervenció amb famílies, RA2 i RA4",
+   "0339 Atenció a les unitats de convivència",
+   "0017 Habilitats socials, RA4 i RA5",
+   "0344 Metodologia de la intervenció, RA1"
+  ],
+  "per": "És del cicle d'Educació Infantil. El 0339 és de l'especialitat 625.",
+  "on": "dossier-aplicacio-a-laula-de-cicle"
+ }
+]
