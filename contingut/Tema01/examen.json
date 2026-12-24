@@ -1,0 +1,385 @@
+[
+ {
+  "id": "1.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Segons la idea vertebradora, què ha canviat sobretot en la intervenció social?",
+  "o": [
+   "Qui decideix què necessita la persona",
+   "La quantitat de diners que s'hi destina cada any",
+   "Que ara l'Estat ho fa tot",
+   "El nombre de professionals que hi treballen"
+  ],
+  "per": "És el pas del favor al dret. Es pregunta què li correspon i què en vol fer.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "1.2",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge de llars amb dret a l'ingrés mínim vital no el demana?",
+  "r": 52,
+  "tol": 1,
+  "u": "%",
+  "per": "AIReF, cinquena opinió, juliol de 2026, a través de premsa.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "1.3",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Un projecte funciona bé, però desapareix quan s'acaba la subvenció. Quina de les quatre preguntes falla?",
+  "o": [
+   "Continuïtat",
+   "Dret",
+   "Decisió",
+   "Causa"
+  ],
+  "per": "Què en queda quan marxem? Les altres tres poden estar ben resoltes.",
+  "on": "la-prova-de-les-quatre-preguntes"
+ },
+ {
+  "id": "1.4",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Què ensenya l'estudi de McCord amb 506 nois?",
+  "o": [
+   "Que una ajuda ben intencionada pot no servir o fer mal",
+   "Que és millor no intervenir mai amb menors en barris obrers",
+   "Que el reforç escolar evita la delinqüència al cap de trenta anys",
+   "Que cal triar només voluntaris amb estudis superiors"
+  ],
+  "per": "La bona intenció no és una avaluació. Per això cal un mètode.",
+  "on": "ajudar-també-pot-fer-mal"
+ },
+ {
+  "id": "1.5",
+  "part": "Història",
+  "t": "ordre",
+  "q": "Ordena les etapes, de la més antiga a la més recent.",
+  "o": [
+   "Caritat",
+   "Beneficència",
+   "Previsió i assistència",
+   "Serveis socials",
+   "Drets amb participació"
+  ],
+  "per": "No se substitueixen, s'acumulen: en un barri se'n poden trobar rastres de totes.",
+  "on": "dossier-evolucio-historica"
+ },
+ {
+  "id": "1.6",
+  "part": "Història",
+  "t": "tria",
+  "q": "Què defensa Joan Lluís Vives el 1526?",
+  "o": [
+   "Que la pobresa és un afer de la ciutat",
+   "Que només l'Església pot ajudar els pobres",
+   "Que tothom té dret a una renda sense condicions",
+   "Que cal una assegurança pagada pels obrers"
+  ],
+  "per": "També hi ha l'ombra: controlar qui demana i obligar-lo a treballar.",
+  "on": "de-la-caritat-a-la-beneficència"
+ },
+ {
+  "id": "1.7",
+  "part": "Història",
+  "t": "tria",
+  "q": "En què es diferencien la lògica de Bismarck i la de Beveridge?",
+  "o": [
+   "La primera protegeix qui cotitza i la segona, tothom",
+   "La primera és privada i la segona és de l'Església",
+   "La primera és britànica i la segona, alemanya",
+   "La primera només cobreix la salut i la segona només les pensions"
+  ],
+  "per": "Assegurança per la feina o protecció pel fet de ser ciutadà.",
+  "on": "de-la-previsió-a-lestat-del-benestar"
+ },
+ {
+  "id": "1.8",
+  "part": "Història",
+  "t": "num",
+  "q": "En quin any es va obrir a Barcelona l'Escola d'Assistència Social per a la Dona?",
+  "r": 1932,
+  "tol": 0,
+  "u": "any",
+  "per": "L'octubre. Va ser la primera de Catalunya i de l'Estat.",
+  "on": "neix-una-professió-dues-dones-i-dues-mirades"
+ },
+ {
+  "id": "1.9",
+  "part": "Història",
+  "t": "tria",
+  "q": "Què aporta Jane Addams que complementa Mary Richmond?",
+  "o": [
+   "El treball al barri, amb els veïns",
+   "El diagnòstic del cas",
+   "La primera assegurança social",
+   "La llei de beneficència"
+  ],
+  "per": "Richmond mira el cas i Addams, el barri. Calen totes dues mirades.",
+  "on": "neix-una-professió-dues-dones-i-dues-mirades"
+ },
+ {
+  "id": "1.10",
+  "part": "Història",
+  "t": "tria",
+  "q": "Què vol dir que l'accés als serveis socials sigui un dret subjectiu?",
+  "o": [
+   "Que si no te'l donen, el pots reclamar",
+   "Que cada professional decideix segons el seu criteri",
+   "Que depèn de la situació de cada ajuntament",
+   "Que tots els serveis han de ser sempre gratuïts per a tothom"
+  ],
+  "per": "És el salt de la Llei 12/2007 respecte del dret genèric d'abans.",
+  "on": "els-serveis-socials-un-dret"
+ },
+ {
+  "id": "1.11",
+  "part": "Principis i drets",
+  "t": "num",
+  "q": "Quants principis recull l'article 5 de la Llei 12/2007?",
+  "r": 17,
+  "tol": 0,
+  "u": "principis",
+  "per": "De la universalitat (lletra a) a la continuïtat dels serveis (lletra q).",
+  "on": "dossier-principis-basics-de-la-intervencio"
+ },
+ {
+  "id": "1.12",
+  "part": "Principis i drets",
+  "t": "tria",
+  "q": "Un menjador només per a pobres al costat del menjador municipal. Quin principi trenca?",
+  "o": [
+   "Normalització",
+   "Solidaritat",
+   "Subsidiarietat",
+   "Responsabilitat pública"
+  ],
+  "per": "S'han de fer servir els recursos de tothom sempre que es pugui.",
+  "on": "dossier-principis-basics-de-la-intervencio"
+ },
+ {
+  "id": "1.13",
+  "part": "Principis i drets",
+  "t": "tria",
+  "q": "Un home gran que hi entén vol seguir vivint sol i ha caigut dos cops. Què es fa?",
+  "o": [
+   "S'informa, es redueix el risc i es respecta la decisió",
+   "S'ingressa en una residència pel seu bé",
+   "Es deixa que decideixin els fills, que en són responsables",
+   "No s'hi fa res, perquè és la seva vida i ja s'espavilarà sol"
+  ],
+  "per": "Protegir contra la voluntat és l'excepció i té garanties legals.",
+  "on": "quan-dos-principis-xoquen"
+ },
+ {
+  "id": "1.14",
+  "part": "Principis i drets",
+  "t": "tria",
+  "q": "Quin d'aquests drets és a l'article 9 de la Llei 12/2007?",
+  "o": [
+   "Tenir un professional de referència",
+   "Cobrar un ajut en menys d'un mes",
+   "Triar l'entitat que gestiona el servei",
+   "Tenir advocat gratuït en qualsevol tràmit amb l'Administració"
+  ],
+  "per": "Article 9.2.e. També es pot demanar de canviar-lo.",
+  "on": "el-que-la-persona-pot-exigir"
+ },
+ {
+  "id": "1.15",
+  "part": "Benestar i tercer sector",
+  "t": "tria",
+  "q": "Quin règim de benestar carrega més sobre la família?",
+  "o": [
+   "El mediterrani",
+   "El socialdemòcrata",
+   "El liberal",
+   "El conservador"
+  ],
+  "per": "L'hi va afegir Ferrera el 1996. A la pràctica, el pes cau en les dones.",
+  "on": "els-estats-del-benestar"
+ },
+ {
+  "id": "1.16",
+  "part": "Benestar i tercer sector",
+  "t": "tria",
+  "q": "Quin criteri fa servir sobretot Esping-Andersen per distingir els règims?",
+  "o": [
+   "Si es pot viure dignament sense dependre del mercat",
+   "Quin partit governa cada país des de la postguerra",
+   "Quants habitants té el país",
+   "Quin percentatge del PIB es gasta en pensions i en sanitat"
+  ],
+  "per": "Com més protegeixen els drets socials, menys depèn la persona de vendre la seva feina.",
+  "on": "els-estats-del-benestar"
+ },
+ {
+  "id": "1.17",
+  "part": "Benestar i tercer sector",
+  "t": "tria",
+  "q": "Segons la Llei 6/2026, quin requisit ha de complir una entitat del tercer sector social?",
+  "o": [
+   "No tenir ànim de lucre, per estatuts",
+   "Tenir almenys cinc anys d'activitat provada",
+   "Rebre diners de la Generalitat",
+   "Treballar només amb voluntariat"
+  ],
+  "per": "Article 2. També ha de ser privada i nascuda de la iniciativa ciutadana.",
+  "on": "el-tercer-sector-social-té-llei-pròpia"
+ },
+ {
+  "id": "1.18",
+  "part": "Benestar i tercer sector",
+  "t": "tria",
+  "q": "Què diu la Llei 6/2026 sobre el voluntariat?",
+  "o": [
+   "Que complementa el personal remunerat, sense substituir-lo",
+   "Que pot cobrir baixes si té formació",
+   "Que només és possible en entitats religioses",
+   "Que ha de ser almenys la meitat de l'equip de cada servei concertat"
+  ],
+  "per": "Article 5.4.",
+  "on": "el-tercer-sector-social-té-llei-pròpia"
+ },
+ {
+  "id": "1.19",
+  "part": "Benestar i tercer sector",
+  "t": "tria",
+  "q": "En el model català, qui respon d'un servei concertat amb una entitat?",
+  "o": [
+   "L'Administració",
+   "L'entitat, i només ella",
+   "La Taula del Tercer Sector",
+   "Les famílies que el fan servir"
+  ],
+  "per": "Provisió mixta, però responsabilitat pública: planifica, finança i inspecciona.",
+  "on": "el-benestar-mixt-i-el-model-català"
+ },
+ {
+  "id": "1.20",
+  "part": "Acció humanitària",
+  "t": "tria",
+  "q": "Què vol dir imparcialitat en l'acció humanitària?",
+  "o": [
+   "Que només compta la necessitat, i no qui ets",
+   "Que no es pren partit en cap conflicte armat",
+   "Que no s'accepten diners públics",
+   "Que tothom rep exactament el mateix"
+  ],
+  "per": "No prendre partit és la neutralitat. Són dos principis diferents.",
+  "on": "les-organitzacions-humanitàries"
+ },
+ {
+  "id": "1.21",
+  "part": "Acció humanitària",
+  "t": "tria",
+  "q": "Quina relació hi ha entre les catàstrofes i la Llei 12/2007?",
+  "o": [
+   "Les preveu com a situació que cal atendre",
+   "Les deixa en mans de la Creu Roja i dels bombers",
+   "No en diu res",
+   "Les exclou perquè són de protecció civil"
+  ],
+  "per": "Article 7.o: emergències socials per catàstrofes.",
+  "on": "les-organitzacions-humanitàries"
+ },
+ {
+  "id": "1.22",
+  "part": "Metodologia",
+  "t": "ordre",
+  "q": "Ordena els passos del procés d'intervenció.",
+  "o": [
+   "Conèixer",
+   "Interpretar",
+   "Acordar",
+   "Planificar",
+   "Actuar i seguir",
+   "Avaluar i tancar"
+  ],
+  "per": "Acordar és el que més se salta. I avaluar obliga a tornar a conèixer.",
+  "on": "el-procés-pas-a-pas"
+ },
+ {
+  "id": "1.23",
+  "part": "Metodologia",
+  "t": "tria",
+  "q": "En Bilal falta a la formació. Què miraria primer un model sistèmic i ecològic?",
+  "o": [
+   "Com encaixen casa, centre i feina",
+   "Quins pensaments té abans de faltar",
+   "Quins drets laborals li neguen",
+   "Quin reforç rep els dies que hi va"
+  ],
+  "per": "Busca la causa en les relacions entre entorns. En el cas, una feina de nits.",
+  "on": "des-don-mirem-els-models-teòrics"
+ },
+ {
+  "id": "1.24",
+  "part": "Metodologia",
+  "t": "tria",
+  "q": "Què es fa a la primera trobada abans d'omplir cap formulari?",
+  "o": [
+   "Una pregunta oberta, i escoltar",
+   "Explicar totes les prestacions del servei",
+   "Demanar la documentació que falta",
+   "Fer signar el pla d'atenció i la protecció de dades"
+  ],
+  "per": "«Què és el que més et preocupa avui?» I el que és urgent es resol primer.",
+  "on": "la-primera-trobada"
+ },
+ {
+  "id": "1.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què en Quim se'n va sense l'abric?",
+  "o": [
+   "Per la manera de donar-l'hi",
+   "Perquè no el necessitava prou",
+   "Perquè no li anava bé la talla",
+   "Perquè no volia ensenyar que ja cobrava una ajuda"
+  ],
+  "per": "No rebutja l'ajuda: rebutja explicar-se davant de la cua i sortir a la foto.",
+  "on": "dossier-cas-practic-breu-en-quim-i-labric"
+ },
+ {
+  "id": "1.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què és el primer a La Gualdella?",
+  "o": [
+   "Anar avui mateix a casa l'Eulàlia i valorar el perill",
+   "Unir les cinc llistes en una de sola",
+   "Triar i classificar les onze tones de roba del pavelló",
+   "Convocar la taula d'entitats"
+  ],
+  "per": "Estufa de butà, baix tancat i mal de cap cada matí: possible intoxicació per monòxid.",
+  "on": "un-cas-resolt-en-esquema-la-gualdella"
+ },
+ {
+  "id": "1.27",
+  "part": "Pràctic i aula",
+  "t": "num",
+  "q": "De les 120 peticions de La Gualdella, quantes eren de roba?",
+  "r": 13,
+  "tol": 0,
+  "u": "peticions",
+  "per": "L'11 %. El programa ha d'escoltar les altres 107.",
+  "on": "un-cas-resolt-en-esquema-la-gualdella"
+ },
+ {
+  "id": "1.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A quin mòdul s'ubica la SA «Cinc taulells per a la Caterina»?",
+  "o": [
+   "0337, RA3",
+   "0340, RA2",
+   "0338, RA1",
+   "0344, RA5"
+  ],
+  "per": "Context de la intervenció social. El 0338 i el 0340 són de la 625.",
+  "on": "situació-daprenentatge-cinc-taulells-per-a-la-caterina"
+ }
+]
