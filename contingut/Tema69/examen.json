@@ -1,0 +1,390 @@
+[
+ {
+  "id": "69.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quina és la idea vertebradora del tema?",
+  "o": [
+   "El TIS treballa als espais entre alumne, centre, casa i entorn",
+   "El TIS ajuda l'alumne a complir les normes que té el centre",
+   "El TIS resol els casos que el professorat no pot atendre a l'aula",
+   "El TIS porta els serveis socials a dins de l'escola i de l'institut"
+  ],
+  "per": "L'adaptació no és feina només de l'alumne: es construeix entre tots quatre.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "69.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "El TIS i els centres",
+   "Adaptació",
+   "Intervenció i seguiment",
+   "Unitats de convivència",
+   "Serveis de suport",
+   "Normativa"
+  ],
+  "per": "Qui és, què mira, què fa i amb qui. La norma va just abans del cas.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "69.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge de joves catalans va abandonar els estudis abans d'hora el 2025?",
+  "r": 13.5,
+  "tol": 0.3,
+  "u": "%",
+  "per": "És el mínim històric, però l'objectiu europeu per al 2030 és el 9 %.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "69.4",
+  "part": "El TIS al centre",
+  "t": "tria",
+  "q": "Què és un TIS dins d'un centre públic?",
+  "o": [
+   "Un professional d'atenció educativa",
+   "Un docent de suport de l'equip d'orientació",
+   "Un tècnic de serveis socials cedit al centre",
+   "Un monitor amb funcions de vigilància"
+  ],
+  "per": "Ho preveu l'article 108 de la LEC. Complementa la feina docent, però no fa docència.",
+  "on": "dossier-la-relacio-del-tis-amb-els-centres-educa"
+ },
+ {
+  "id": "69.5",
+  "part": "El TIS al centre",
+  "t": "tria",
+  "q": "Quin és el risc principal del TIS que treballa des de dins?",
+  "o": [
+   "Que acabi fent de tot i no el seu",
+   "Que conegui massa poc el dia a dia",
+   "Que arribi tard a la informació del centre",
+   "Que depengui de l'ajuntament i no de la direcció"
+  ],
+  "per": "El de fora té el risc contrari: arribar tard i amb poca informació.",
+  "on": "dos-llocs-des-don-shi-treballa-dins-i-fora"
+ },
+ {
+  "id": "69.6",
+  "part": "El TIS al centre",
+  "t": "num",
+  "q": "Quantes hores setmanals d'atenció directa a alumnes i famílies té el TIS?",
+  "r": 30,
+  "tol": 0,
+  "u": "hores",
+  "per": "Més 5 de coordinació i 2 i mitja de preparació: 37 hores i 30 minuts.",
+  "on": "jornada-pla-de-treball-i-límits"
+ },
+ {
+  "id": "69.7",
+  "part": "El TIS al centre",
+  "t": "tria",
+  "q": "Falta un professor i la direcció demana a la TIS que cobreixi la classe. Què diuen els documents d'organització?",
+  "o": [
+   "Que no pot substituir el professorat en cap cas",
+   "Que ho pot fer si la classe és de tutoria",
+   "Que ho pot fer si queda recollit al seu pla de treball",
+   "Que ho ha de fer quan no hi ha cap més docent lliure"
+  ],
+  "per": "Tampoc no pot substituir el servei de monitoratge.",
+  "on": "jornada-pla-de-treball-i-límits"
+ },
+ {
+  "id": "69.8",
+  "part": "El TIS al centre",
+  "t": "tria",
+  "q": "Per on han d'entrar les demandes d'intervenció del TIS?",
+  "o": [
+   "Per un full que es valora a la CAEI",
+   "Pel tutor, que li ho diu quan es troben",
+   "Per la família, que demana hora directament",
+   "Per l'EAP, que li assigna els alumnes"
+  ],
+  "per": "Sense porta d'entrada, guanya qui insisteix més.",
+  "on": "com-sentra-bé-en-un-centre"
+ },
+ {
+  "id": "69.9",
+  "part": "Adaptació i risc",
+  "t": "tria",
+  "q": "Quines tres preguntes et diuen si un alumne està adaptat?",
+  "o": [
+   "Hi és?, hi pertany? i hi aprèn?",
+   "Compleix?, aprova? i calla?",
+   "Què té?, qui el tracta? i què pren?",
+   "Ve?, promociona? i es gradua?"
+  ],
+  "per": "També serveixen per avaluar el programa al supòsit.",
+  "on": "dossier-ladaptacio-escolar-i-social-que-es-i-de-"
+ },
+ {
+  "id": "69.10",
+  "part": "Adaptació i risc",
+  "t": "tria",
+  "q": "Quins components té la vinculació escolar, segons Fredricks?",
+  "o": [
+   "Conductual, emocional i cognitiu",
+   "Personal, familiar i comunitari",
+   "Acadèmic, social i econòmic",
+   "Universal, addicional i intensiu"
+  ],
+  "per": "El TIS treballa sobretot els dos primers.",
+  "on": "dues-cares-i-un-equilibri"
+ },
+ {
+  "id": "69.11",
+  "part": "Adaptació i risc",
+  "t": "tria",
+  "q": "Una alumna manté la cultura de casa i participa en la nova. Com en diu Berry?",
+  "o": [
+   "Integració",
+   "Assimilació",
+   "Separació",
+   "Marginació"
+  ],
+  "per": "L'escola no ha de demanar que ningú triï.",
+  "on": "els-collectius-amb-més-risc"
+ },
+ {
+  "id": "69.12",
+  "part": "Adaptació i risc",
+  "t": "tria",
+  "q": "Què demana el Decret 150/2017 per al pas de 6è a 1r d'ESO?",
+  "o": [
+   "Un protocol de transició entre etapes",
+   "Un pla individualitzat per a cada alumne",
+   "Una entrevista del TIS amb cada família",
+   "Un informe de l'EAP per a tothom que canvia"
+  ],
+  "per": "És l'article 16. La resta es pot fer, però no és obligatori per a tothom.",
+  "on": "els-moments-fràgils"
+ },
+ {
+  "id": "69.13",
+  "part": "Intervenció i absentisme",
+  "t": "ordre",
+  "q": "Ordena el cicle d'intervenció del TIS.",
+  "o": [
+   "Detectar",
+   "Acordar",
+   "Intervenir",
+   "Seguir",
+   "Tancar o derivar"
+  ],
+  "per": "S'acorda amb la CAEI, l'alumne i la família abans d'intervenir.",
+  "on": "el-cicle-en-cinc-passos"
+ },
+ {
+  "id": "69.14",
+  "part": "Intervenció i absentisme",
+  "t": "tria",
+  "q": "Quina tècnica tries amb un alumne que no veu cap problema?",
+  "o": [
+   "L'entrevista motivacional",
+   "El contracte conductual",
+   "L'entrenament en habilitats socials",
+   "El cercle restauratiu"
+  ],
+  "per": "El contracte demana voluntat de canvi. L'entrevista motivacional ajuda que aparegui.",
+  "on": "tècniques-que-es-poden-explicar-al-tribunal"
+ },
+ {
+  "id": "69.15",
+  "part": "Intervenció i absentisme",
+  "t": "tria",
+  "q": "Hi ha indicis d'assetjament. Què fas?",
+  "o": [
+   "Comunicar-ho i activar el protocol",
+   "Asseure'ls junts perquè en parlin",
+   "Esperar que es repeteixi per estar-ne segur",
+   "Proposar una mediació voluntària entre iguals"
+  ],
+  "per": "La mediació demana dues parts en igualtat, i aquí hi ha desequilibri de poder.",
+  "on": "tècniques-que-es-poden-explicar-al-tribunal"
+ },
+ {
+  "id": "69.16",
+  "part": "Intervenció i absentisme",
+  "t": "tria",
+  "q": "Un alumne falta només els dies d'exposició oral. Quina funció és la més probable?",
+  "o": [
+   "Escapar d'una situació social o d'avaluació",
+   "Aconseguir una cosa millor a fora",
+   "Estar amb algú de casa que el necessita a prop",
+   "Provocar el professorat per cridar l'atenció"
+  ],
+  "per": "Primer es descarta un assetjament i després es treballa la situació.",
+  "on": "labsentisme-pas-a-pas"
+ },
+ {
+  "id": "69.17",
+  "part": "Intervenció i absentisme",
+  "t": "tria",
+  "q": "Què dius si et demanen a partir de quin percentatge l'absentisme és greu?",
+  "o": [
+   "Que els trams els fixa el protocol local",
+   "Que ho és a partir del 25 %, segons el Decret 150/2017",
+   "Que ho és a partir del 10 %, segons la LEC",
+   "Que ho decideix l'EAP en cada cas"
+  ],
+  "per": "Els documents del Departament parlen de lleu, moderat i greu, però no hi posen cap xifra.",
+  "on": "labsentisme-pas-a-pas"
+ },
+ {
+  "id": "69.18",
+  "part": "Intervenció i absentisme",
+  "t": "ordre",
+  "q": "Ordena el circuit d'absentisme.",
+  "o": [
+   "Registre diari",
+   "Trucada a casa",
+   "Entrevista de tutoria",
+   "Valoració a la CAEI",
+   "Comunicació a serveis socials",
+   "Informe als serveis territorials"
+  ],
+  "per": "Es va del més proper al més formal.",
+  "on": "labsentisme-pas-a-pas"
+ },
+ {
+  "id": "69.19",
+  "part": "Convivència i xarxa",
+  "t": "tria",
+  "q": "Per què parlem d'unitat de convivència?",
+  "o": [
+   "Perquè inclou totes les persones amb qui es viu",
+   "Perquè és el nom legal de la família nombrosa",
+   "Perquè només compta qui està empadronat a casa",
+   "Perquè exclou els centres residencials de protecció"
+  ],
+  "per": "Avis, parelles noves, acollidors o l'equip d'un CRAE.",
+  "on": "per-què-no-diem-només-família"
+ },
+ {
+  "id": "69.20",
+  "part": "Convivència i xarxa",
+  "t": "num",
+  "q": "Quants tipus de col·laboració entre família i escola descriu Epstein?",
+  "r": 6,
+  "tol": 0,
+  "u": "tipus",
+  "per": "Criança, comunicació, voluntariat, aprenentatge a casa, decisions i comunitat.",
+  "on": "sis-maneres-de-collaborar"
+ },
+ {
+  "id": "69.21",
+  "part": "Convivència i xarxa",
+  "t": "tria",
+  "q": "Com comences amb una família que no respon mai?",
+  "o": [
+   "Trucant per dir alguna cosa bona",
+   "Citant-la per carta certificada",
+   "Explicant-li les conseqüències legals",
+   "Demanant al fill que els convenci"
+  ],
+  "per": "El primer contacte no demana res. Després s'ofereixen dues hores i dos llocs.",
+  "on": "per-què-una-família-no-ve"
+ },
+ {
+  "id": "69.22",
+  "part": "Convivència i xarxa",
+  "t": "tria",
+  "q": "Quines són les quatre erres de la xarxa?",
+  "o": [
+   "Referent, repartiment, registre i revisió",
+   "Reunió, recursos, resposta i retorn",
+   "Risc, recerca, reforç i resultat",
+   "Relació, respecte, rol i responsabilitat"
+  ],
+  "per": "Si en falta una, és una reunió, no una xarxa.",
+  "on": "compartir-informació-sense-trencar-la-confiança"
+ },
+ {
+  "id": "69.23",
+  "part": "Convivència i xarxa",
+  "t": "tria",
+  "q": "Quin nom té ara la direcció general de protecció a la infància?",
+  "o": [
+   "DGPPIA",
+   "DGAIA",
+   "EAIA",
+   "COCOBE"
+  ],
+  "per": "Canvia amb el Decret 110/2025. La DGAIA n'és el nom anterior i l'EAIA és un equip.",
+  "on": "qui-fa-què"
+ },
+ {
+  "id": "69.24",
+  "part": "Norma",
+  "t": "tria",
+  "q": "On trobes les funcions concretes del TIS en un centre públic?",
+  "o": [
+   "Als documents d'organització dels centres",
+   "A l'article 108 de la Llei d'educació de Catalunya",
+   "Al Decret 150/2017, amb la resta de mesures",
+   "A l'Ordre ENS/162/2017, que regula el cicle"
+  ],
+  "per": "La LEC preveu la figura i el decret la implica en les mesures, però el detall és als DOIGC.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "69.25",
+  "part": "Norma",
+  "t": "tria",
+  "q": "Quina norma obliga els centres a tenir una persona coordinadora de benestar?",
+  "o": [
+   "La LOPIVI, article 35",
+   "La LEC, article 108",
+   "El Decret 279/2006",
+   "La Llei 12/2007"
+  ],
+  "per": "A Catalunya és la coordinació de coeducació, convivència i benestar (COCOBE).",
+  "on": "compartir-informació-sense-trencar-la-confiança"
+ },
+ {
+  "id": "69.26",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "L'Iker falta dilluns i dijous amb justificant. Què conclous?",
+  "o": [
+   "No és absentisme estricte, però el patró s'ha de mirar",
+   "Si està justificat, el centre no hi pot intervenir",
+   "És un cas d'assetjament i cal obrir expedient",
+   "La mare l'encobreix i cal avisar serveis socials"
+  ],
+  "per": "Aquells dies té educació física. L'absència és el senyal, no el problema.",
+  "on": "dossier-cas-practic-breu-liker"
+ },
+ {
+  "id": "69.27",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "A l'institut La Sínia, quina és la primera mesura del programa?",
+  "o": [
+   "Donar a la TIS un pla de treball sense substitucions",
+   "Citar les 16 famílies que no van venir a la reunió",
+   "Fer un grup d'habilitats socials amb els 23 alumnes",
+   "Derivar els 17 alumnes absentistes al centre obert"
+  ],
+  "per": "Sense hores no hi ha programa, i alliberar-les no costa diners.",
+  "on": "un-cas-resolt-en-esquema-linstitut-la-sínia"
+ },
+ {
+  "id": "69.28",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "El cas passa dins d'un institut i gira al voltant del TIS. On ubiques la SA?",
+  "o": [
+   "Al 0341",
+   "Al 0339",
+   "Al 0340",
+   "Al 0011"
+  ],
+  "per": "El 0339 i el 0340 són de l'especialitat 625, i el 0011 és d'Educació Infantil.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]

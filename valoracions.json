@@ -2,5 +2,9 @@
   "40": {
     "facil": {"general": 7.5, "ajust": 0.5, "nota": 8, "per": "Molt sentit comú i un fil clar: barreres, tres nivells de mesures i xarxa. Costa fixar els articles dels dos decrets i què canvia entre el 0-3 i el 3-6."},
     "practic": {"nota": 8.5, "fam": ["C", "A"], "per": "Porta un cas d'escola bressol resolt en esquema, amb programa i indicadors, i els guions de detecció i d'entrevista. La diversitat a l'FP s'ha d'estudiar a part."}
+  },
+  "69": {
+    "facil": {"general": 7.5, "ajust": 0.5, "nota": 8, "per": "El fil és molt clar i és terreny conegut per a una orientadora: CAEI, famílies i xarxa. Costa retenir les set funcions, la jornada i qui fa què a cada servei."},
+    "practic": {"nota": 9, "fam": ["A", "D"], "per": "Resol sencer un supòsit en un institut: pla de treball del TIS, programa per eixos, indicadors i absentisme. També dona guions de família i de xarxa. Els casos 0-6 i de dependència en queden fora."}
   }
 }
