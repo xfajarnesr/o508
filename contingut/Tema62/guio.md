@@ -16,7 +16,7 @@
 | 7:30-10:00 | **4. Elements** | Nou preguntes i una desena. Objectius: verb + qui + quant + quan |
 | 10:00-12:30 | **5. Tècniques** | Marc lògic, Gantt, PERT i camí crític, quadre de comandament |
 | 12:30-14:30 | **6. Recursos** | RACI, voluntariat, base zero, cost per persona i cobertura |
-| 14:30-16:00 | **7. Normativa** | Llei 12/2007, art. 36-38 i 62. Llei 19/2014, art. 12. Pla 2021-2024 sense relleu |
+| 14:30-16:00 | **7. Normativa** | Llei 12/2007, art. 36-38 i 62. Llei 19/2014, art. 12. Pla 2021-2024 sense relleu. Acord marc 2027-2030 |
 | 16:00-19:00 | **8. Cas i aula de cicle** | La Samira en un minut. SA «Hospital de projectes» (0344) |
 | 19:00-20:00 | **Conclusió** | Què serà diferent quan acabem? Frase de tancament |
 
@@ -49,6 +49,7 @@
 | Pla estratègic | L'aprova el Govern, 4 anys, amb participació i informe de gènere | Llei 12/2007, art. 37 |
 | Criteris i plans sectorials | Necessitats, cobertura, terminis, equilibri, avaluació | Art. 36 i 38 |
 | Finançament | Generalitat: mínim 66 % dels equips bàsics, SAD i teleassistència | Art. 62 |
+| Acord marc 2027-2030 | 2.318 M€ (+66,4 %) i més de 1.000 professionals | Govern i ACM, 23/09/2026 |
 | Ràtio | 3 treball social + 2 educació social / 15.000 habitants | DA segona |
 | Transparència | Publicar actuacions, mitjans, terminis i avaluació | Llei 19/2014, art. 12 |
 | Pobresa | AROPE 24,8 % · menors de 16 anys, 36,1 % | Idescat, 2026 |

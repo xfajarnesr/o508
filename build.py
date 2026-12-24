@@ -160,6 +160,32 @@ def llegeix_examen(fitxer: Path, html_tema: str):
     return banc
 
 
+def enllaca_temes(cos: str, num: int, publicats: set) -> str:
+    """Converteix en enllaços les remissions a temes ja publicats («tema 62», i els números de «Enllaços amb altres temes»)."""
+    def a(n, text):
+        n = int(n)
+        return f'<a class="ref-tema" href="../{n:02d}/#dossier">{text}</a>' if n in publicats and n != num else text
+
+    def paragraf(m):
+        fora, res = 0, []
+        for tros in re.split(r"(<[^>]+>|[()]|\d+)", m.group(2)):
+            fora += (tros == "(") - (tros == ")")
+            res.append(a(tros, tros) if tros.isdigit() and not fora else tros)
+        return m.group(1) + "".join(res) + "</p>"
+
+    cos = re.sub(r"(<p><strong>Enllaços amb altres\s+temes:</strong>)(.*?)</p>", paragraf, cos, flags=re.S)
+    dins, res = 0, []
+    for tros in re.split(r"(<[^>]+>)", cos):
+        if re.match(r"<(h\d|a|summary)[\s>]", tros):
+            dins += 1
+        elif re.match(r"</(h\d|a|summary)>", tros):
+            dins -= 1
+        elif not dins and not tros.startswith("<"):
+            tros = re.sub(r"\b([Tt]ema\s+)(\d+)\b", lambda m: a(m.group(2), m.group(0)), tros)
+        res.append(tros)
+    return "".join(res)
+
+
 def html_toc(toc, titol_seccio):
     if len(toc) < 2:
         return ""
@@ -225,6 +251,7 @@ def main():
     fets = {}
     totes_preguntes, cerca, examens = [], [], {}
 
+    publicats = {int(c.name[4:]) for c in CONTINGUT.glob("Tema*")}
     for carpeta in sorted(CONTINGUT.glob("Tema*")):
         num = int(carpeta.name[4:])
         primera = (carpeta / "guio.md").read_text(encoding="utf-8").splitlines()[0]
@@ -246,6 +273,7 @@ def main():
             cos = pandoc(md, 0 if clau == "fitxa" else 1)
             cos = sense_pagines(cos)
             cos, toc = capitols(cos, clau)
+            cos = enllaca_temes(cos, num, publicats)
             if clau == "dossier":
                 stats["paraules"] = len(text_pla(cos).split())
                 stats["apartats"] = sum(1 for t in toc if t["num"].isdigit())

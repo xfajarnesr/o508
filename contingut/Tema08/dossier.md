@@ -235,7 +235,7 @@ El **Programa Salut i Escola** és el recurs que més sovint s'oblida. Una infer
 | **LDOIA** (Llei 14/2010) | Infant, menys de 12 anys; adolescent, de 12 a la majoria d'edat (art. 2). Interès superior (art. 5), ser escoltat (art. 7), exercir els propis drets (art. 17), participació (art. 34), intimitat i imatge (art. 36), salut i salut sexual (art. 44), salut mental (art. 45), lleure (art. 57), joc i esport (art. 58), alcohol i tabac (art. 67) |
 | **LOPIVI** (LO 8/2021) | Prevenció i detecció de tota violència, també la digital. Deure de comunicar, reforçat en els professionals. Coordinació de benestar als centres |
 | **Llei 33/2010**, de polítiques de joventut | Marc de les polítiques per a joves de 16 a 29 anys. Es concreta al Pla nacional de joventut 2030 |
-| **LO 5/2000** | Responsabilitat penal de 14 a 18 anys, amb mesures educatives |
+| **LO 5/2000** | Responsabilitat penal de 14 a 17 anys, amb mesures educatives. Les mesures són al tema 65 |
 | **Llei 13/2025**, dels drets de les persones LGBTI | Substitueix la Llei 11/2014. Drets i deures davant la discriminació per orientació o identitat |
 | **Llei 17/2015**, d'igualtat | Coeducació i perspectiva de gènere |
 | **Decret 150/2017** i **Decret 267/2016** | Inclusió a l'institut. Activitats de lleure amb més de quatre menors |
@@ -368,7 +368,7 @@ El **Programa Salut i Escola** és el recurs que més sovint s'oblida. Una infer
 La pubertat arriba sense demanar permís i a cadascú quan li toca. No podem triar el moment, però sí què s'hi troben: informació abans d'hora o silenci, cabines o vergonya, una pregunta o un «ja et passarà». Hall hi va veure una tempesta. Nosaltres podem fer una altra cosa: **no podem parar la pluja, però sí ser el lloc on aixoplugar-se**.
 :::
 
-**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar), 12 (educació per a la salut), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
+**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar, risc i desemparament), 12 (educació per a la salut), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -383,7 +383,7 @@ La pubertat arriba sense demanar permís i a cadascú quan li toca. No podem tri
 
 ## 10.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 6. LDOIA llegida en el text consolidat vigent des del 18/03/2023 (DOGC 5641). Ordre ENS/73/2017, currículum del CFGS d'Animació Sociocultural i Turística.
+**Normativa:** la de l'apartat 6. LDOIA llegida en el text consolidat del 18/03/2023 (DOGC 5641). Els canvis posteriors (2024 i 2026) no toquen cap article dels que se citen aquí. Ordre ENS/73/2017, currículum del CFGS d'Animació Sociocultural i Turística.
 
 **Dades:** Moreno i altres, *Estudi HBSC 2022 a Catalunya* (Ministeri de Sanitat, 2025; 2.115 adolescents d'11 a 18 anys) · Agència de Salut Pública de Barcelona, *Enquesta FRESC 2025* (27/01/2026; 3.690 estudiants) · Departament de Salut, *ESTUDES 2025* (més de 2.500 alumnes), a través de 3CatInfo i VilaWeb (12/03/2026) · Observatori Català de la Joventut, *Situació laboral de la joventut, 1r trimestre de 2026* · AEP i SEEP, *Pubertat precoç i variants de la normalitat* (2019) · *Anales de Pediatría*, 69(2), 2008, i estudi de Leganés (acceptat el 2010) · XTEC, mòduls professionals d'Animació Sociocultural i Turística (20/04/2024) i d'Integració Social (04/07/2024).
 

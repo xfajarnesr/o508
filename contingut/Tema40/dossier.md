@@ -414,13 +414,13 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (intervenció familiar) i 69 (el TIS als centres educatius).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa) i 69 (el TIS i la CAEI a primària i secundària).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
 | El temari antic diu | Ara |
 |----------------------------------------|---------------------------------------------------|
-| «Retard mental», «minusvalidesa», «deficient» | Discapacitat intel·lectual, discapacitat, persona amb discapacitat |
+| «Retard mental», «minusvalidesa», «deficient» | Discapacitat intel·lectual, discapacitat, persona amb discapacitat (Llei 15/2026, tema 65) |
 | «Nens normals» i «nens amb trastorns» | Tots els infants, alguns amb necessitats de suport |
 | Integració escolar com a model | Educació inclusiva |
 | Equips d'Atenció Primerenca i d'orientació d'altres comunitats | CDIAP i EAP |

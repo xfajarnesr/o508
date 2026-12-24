@@ -88,6 +88,8 @@ La xerrada informativa és el format més habitual i el més feble: arriba a qui
 
 ## 2.4 El procés en set passos ★
 
+És el mateix camí que els sis passos del **tema 64**, mirat des d'un programa. Aquí *fer vincle* i *tancar* són passos propis, i allà *valorar* es parteix en dos: conèixer la casa i entendre-ho junts. Al tribunal, tria'n un i no els barregis.
+
 1. **Rebre la demanda.** Qui la fa? Si és l'escola o un jutge, la família encara no ha demanat res.
 2. **Fer vincle.** Una ajuda concreta i ràpida obre més portes que tres entrevistes.
 3. **Valorar junts.** Necessitats de l'infant, capacitats dels adults i pes de l'entorn. Fortaleses primer.
@@ -284,7 +286,7 @@ L'adult no desapareix. Prepara la tasca, forma els equips, observa i intervé po
 | Norma o document | Què n'has de dir |
 |---------------------------------|-----------------------------------------------------------------|
 | **Rec(2006)19** del Consell d'Europa | Parentalitat positiva i deure dels poders públics de donar-hi suport |
-| **LDOIA** (Llei 14/2010) | **Art. 78:** programes de suport a la família. **Art. 100:** deure de comunicar el risc. **Art. 102:** què és risc. **Art. 103:** serveis socials bàsics, professional de referència i **compromís socioeducatiu**. **Art. 104:** mesures. **Art. 105:** desemparament |
+| **LDOIA** (Llei 14/2010) | **Art. 78:** programes de suport a la família. **Art. 100:** deure de comunicar el risc. **Art. 102:** què és risc. **Art. 103:** serveis socials bàsics, professional de referència i **compromís socioeducatiu**. **Art. 104:** mesures, amb les lletres *h* i *i* (assistència personal) redactades de nou per la **Llei 15/2026**. **Art. 105:** desemparament |
 | **Decret 63/2022** | Procediment i mesures de protecció. Incomplir el compromís socioeducatiu pot portar a declarar el risc greu |
 | **LOPIVI** (LO 8/2021) | Prevenir, detectar i comunicar la violència contra la infància |
 | **Llei 18/2003**, de suport a les famílies | **Art. 45:** programes per potenciar el paper educador de la família. És la base del SOAF |
@@ -443,12 +445,12 @@ Una família que se sent capaç, un educador que pregunta i s'espera cinc segons
 
 ## 10.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 6. LDOIA (art. 78 i 100 a 107) i LEC (art. 19 a 27), en còpies municipals.
+**Normativa:** la de l'apartat 6. LDOIA, art. 102 a 105 en el text consolidat del BOE, i art. 78 i 100 en còpia municipal. LEC (art. 19 a 27), en còpia municipal. Llei 15/2026, de 6 de novembre (DOGC 9790).
 
 **Dades:** Idescat, *Enquesta de condicions de vida 2025* · Aliança Educació 360, enquesta d'extraescolars (2022) · Acord marc 2027-2030: gencat.cat, Govern.cat i ACM (23/09/2026) · Pilots Famílies Resilients i Llars Segures: Social.cat (15/04/2026) i Intress · OCDE, PISA 2025, a través d'Equitat.org i La Marina (setembre i octubre de 2026) · Education Endowment Foundation, *Teaching and Learning Toolkit* (consultat el desembre de 2026) · XTEC, mòduls d'Educació Infantil (16/05/2024) i d'Integració Social (04/07/2024).
 
 **Llibres i referents:** Aronson, *The Jigsaw Classroom* (1978) · Barudy i Dantagnan, *Los buenos tratos a la infancia* (Gedisa) · Castro i altres, *Educational Research Review* (2015) · Fan i Chen, *Educational Psychology Review* (2001) · Furlong i altres, revisió Cochrane (2012) · Johnson i Johnson, *Aprender juntos y solos* · Jussim i Harber, *Personality and Social Psychology Review*, 9 (2005) · Merton, «The self-fulfilling prophecy» (1948) · Pinquart i Ebeling, *Educational Psychology Review* (2020) · Pujolàs, *9 idees clau. L'aprenentatge cooperatiu* (Graó) · Rosenthal i Jacobson, *Pygmalion in the Classroom* (1968).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Merton, Rosenthal, Bourdieu, Bruner, Coll i Solé, Doise i Mugny, Aronson, els Johnson, i Barudy i Dantagnan) són coneguts, però no s'han comprovat a l'original. De les **revisions** només se n'ha llegit el resum. La còpia de la **LDOIA** és anterior al 2023: cal repassar-hi els art. 102 a 105. De la **LOPIVI** i de l'art. 45 de la **Llei 18/2003** no se n'ha llegit el text oficial. Les dades de **PISA 2025** i dels **pilots** venen de premsa. De l'**acord marc** falten les fitxes del SIS i del SOAF.
+**⚠ Pendent de contrastar.** Els **anys i les formulacions** dels autors clàssics (Merton, Rosenthal, Bourdieu, Bruner, Coll i Solé, Doise i Mugny, Aronson, els Johnson, i Barudy i Dantagnan) són coneguts, però no s'han comprovat a l'original. De les **revisions** només se n'ha llegit el resum. De la **LOPIVI** i de l'art. 45 de la **Llei 18/2003** no se n'ha llegit el text oficial. Les dades de **PISA 2025** i dels **pilots** venen de premsa. De l'**acord marc** falten les fitxes del SIS i del SOAF.
 :::

@@ -136,7 +136,7 @@ Quatre principis el sostenen: partir de les **fortaleses**, treballar amb **tots
 | **5 Acompanyar** | Sessions, suport a domicili, gestions i derivacions | Què funciona i què pesa massa? |
 | **6 Revisar i tancar** | Valoració amb tothom i pla per a les recaigudes | Ens necessiten encara? |
 
-L'ajuda no espera el diagnòstic. Si al primer dia no hi ha llum o hi ha por, s'actua aquell dia. La resta de passos continuen després.
+Són els mateixos passos que el **tema 13** ordena en set per als programes familiars: només canvia on es fa el tall. L'ajuda no espera el diagnòstic. Si al primer dia no hi ha llum o hi ha por, s'actua aquell dia. La resta de passos continuen després.
 
 ## 3.3 De la demanda a la necessitat
 
@@ -176,7 +176,7 @@ Els elements són els de qualsevol projecte: naturalesa, fonamentació, destinat
 |------------------|-------------------------------|------------------------------|------------------------|
 | **Domèstica** | Sopar asseguts quatre dies per setmana, a partir del març | Menú setmanal i compra acompanyada, tres vegades | Sopars marcats a la nevera |
 | **Econòmica i legal** | Tenir pagada la llum i sol·licitada la prestació abans del dia 30 | Carpeta de rebuts, cita i acompanyament | Rebuts al dia, resguard |
-| **Salut i cures** | Que l'avi es dutxi assegut amb supervisió, sense que l'aguantin | Entrenament amb la treballadora del SAD, barra i cadira | Ajuda que necessita, de 0 a 4 |
+| **Salut i cures** | Que l'avi es dutxi assegut amb supervisió, sense que l'aguantin | Entrenament amb la treballadora del SAD, barra i cadira | Ajuda que necessita, de 4 a 0 (escala del tema 65) |
 | **Relacional** | Una estona sense crits a l'hora d'anar a dormir | Pacte de tres frases, modelatge a casa | Nits tranquil·les per setmana |
 | **Entorn** | Que la mare tingui dues tardes lliures al mes | Xarxa de canguratge amb l'AFA, casal | Tardes que surt i amb qui |
 
@@ -299,7 +299,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 | **Llei 18/2003**, de suport a les famílies | Marc català de suport en tota la diversitat familiar |
 | **Llei 12/2007** i **Cartera** (Decret 142/2010) | Serveis socials bàsics i SAD |
 | **Llei 39/2006** i **Decret llei 4/2026** | Dependència: grau, PIA i suport a qui cuida. El decret llei uneix valoració i PIA en un sol pas |
-| **LDOIA** (Llei 14/2010) | **Art. 102:** risc. **Art. 103.2:** professional de referència. **Art. 104:** orientació i ajuts perquè l'infant es quedi a casa, programes per als progenitors, acompanyament, **ajuda a domicili** i centre obert |
+| **LDOIA** (Llei 14/2010) | **Art. 102:** risc. **Art. 103.2:** professional de referència. **Art. 104:** orientació i ajuts perquè l'infant es quedi a casa, programes per als progenitors, acompanyament, **ajuda a domicili**, centre obert i, des de la **Llei 15/2026**, nova redacció de l'assistència personal per a progenitors o infants amb discapacitat |
 | **Llei 15/2009**, de mediació | **Art. 2:** àmbit. **Art. 5:** voluntària. **Art. 6:** imparcial, igualtat de poder i cap mediació amb violència masclista. **Art. 7:** confidencial. **Art. 17:** 60 dies hàbils, prorrogables 30 més |
 | **Llei 5/2008** i **LO 1/2004** | Dret de les dones a erradicar la violència masclista i protecció integral |
 | **Llei 14/2017**, de renda garantida | La prestació es calcula per **unitat familiar** (art. 6). Hi ha una proposició de llei al Parlament que passa a parlar d'**unitat de convivència** |
@@ -444,7 +444,7 @@ Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibu
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 7. LDOIA, text consolidat del BOE (art. 100 i 102 a 105) · Codi civil de Catalunya, llibre segon, text del DOGC del 2010 · Llei 15/2009, text del BOE anterior al 2020.
+**Normativa:** la de l'apartat 7. LDOIA, text consolidat del BOE (art. 100 i 102 a 105) · Llei 15/2026, de 6 de novembre (DOGC 9790) · Codi civil de Catalunya, llibre segon, text del DOGC del 2010 · Llei 15/2009, text del BOE anterior al 2020.
 
 **Dades:** Idescat, *Llars per tipus segons nuclis* (2021) i projeccions de llars 2024-2034 (a través del Col·legi d'API de Girona) · Centre d'Estudis Demogràfics, treball de Karen Ortega, a través de 3CatInfo (desembre de 2026) · Acord marc 2027-2030: Govern.cat i gencat.cat (setembre de 2026) · XTEC, mòduls d'Integració Social (04/07/2024), d'Educació Infantil (16/05/2024) i d'Atenció a Persones en Situació de Dependència (15/05/2024).
 

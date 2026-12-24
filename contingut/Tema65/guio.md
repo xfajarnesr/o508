@@ -59,7 +59,7 @@
 :::
 
 ::: {custom-style="Alerta"}
-**⚠ No dir:** «minusvàlid» · «incapacitat judicialment» · que el Barthel és un objectiu · que l'estimulació cura la demència · que el TIS diagnostica · que el 0343 és de la 508 · treure punts com a economia de fitxes.
+**⚠ No dir:** «minusvàlid» · «discapacitat psíquica» · «incapacitat judicialment» · que el Barthel és un objectiu · que l'estimulació cura la demència · que el TIS diagnostica · que el 0343 és de la 508 · treure punts com a economia de fitxes.
 :::
 
 ::: {custom-style="Banda"}

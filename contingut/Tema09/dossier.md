@@ -20,7 +20,7 @@
 | 8 Cas pràctic | La Jana, 16 anys, vol deixar el batxillerat | 10 |
 | 9 Del tema al supòsit | La Riera: vuit joves extutelats, resolt en esquema | 11 |
 | 10 Aplicació a l'aula de cicle | 0017 Habilitats socials, RA4 | 13 |
-| 11 Conclusió i bibliografia | Frase de tancament i fonts | 13 |
+| 11 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: de pensar d'una altra manera a viure pel propi compte.](img/mapa_D.png){width=16.6cm}
 
@@ -227,6 +227,8 @@ Per això l'amistat no es pot donar per feta. Un servei no fabrica amics, però 
 | **Assemblea** | Ordre del dia obert, moderació rotativa, acords amb responsable i data | Normes i vida quotidiana |
 | **Mentoria** | Una persona adulta voluntària i formada, dues trobades al mes, un any | Xarxa fora del servei |
 
+El mapa de la xarxa mira **una persona**. Si el cas és d'una casa sencera, l'eina és l'**ecomapa** (tema 64).
+
 ## 6.1 Un dilema moral en sis passos
 
 *«A la caixa comuna del pis falten diners. Tu saps qui ha estat. T'ha demanat que callis. Mentrestant, tothom en paga les conseqüències. Què fas?»*
@@ -397,7 +399,7 @@ Un adolescent aprèn a pensar en el que podria ser, a decidir què és just i a 
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 7. LDOIA, art. 146, 151 i 152, consultats en el text consolidat vigent des del 18/03/2023. Decret 279/2006 (DOGC 4670, 06/07/2006). DOIGC, *Convivència i clima escolar* (12/11/2025).
+**Normativa:** la de l'apartat 7. LDOIA, art. 146, 151 i 152, consultats en el text consolidat del 18/03/2023. Els canvis posteriors (2024 i 2026) no toquen cap article dels que se citen aquí. Decret 279/2006 (DOGC 4670, 06/07/2006). DOIGC, *Convivència i clima escolar* (12/11/2025).
 
 **Dades:** Moreno i altres, *Estudi HBSC 2022 a Catalunya* (Ministeri de Sanitat, 2025): soledat, p. 137; amistats, p. 161-182; assetjament. Els percentatges agrupats són sumes pròpies · Observatori Català de la Joventut, *Situació laboral de la joventut, 1r trimestre de 2026* · Consell de la Joventut d'Espanya, *Observatori d'Emancipació* (2025), a través de Nació Digital i VilaWeb (maig de 2026) · Síndica de Greuges, informe sobre joves extutelats, a través de betevé (26/09/2025) · Generalitat de Catalunya, *Pressupostos 2026*, memòria del programa 317 · XTEC, mòduls d'Integració Social (04/07/2024) i d'ASCT (20/04/2024).
 

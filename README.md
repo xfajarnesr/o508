@@ -23,6 +23,7 @@ El repositori és públic: només hi va contingut redactat de nou. No s'hi puja 
    - `facil`: `general` (1-10), `ajust` (-0.5, 0 o 0.5, segons el perfil d'orientació educativa), `nota` (la suma) i `per` (el perquè, en dues frases).
    - `practic`: `nota` (1-10), `fam` (famílies A-E de `practic.json`, la principal primer) i `per`.
      - 8 o més: resol una part sencera del supòsit. 6-7,5: dona models, tècniques o normes que s'han de citar. 4-5,5: alguna definició o dada. Per sota de 4: només serveix per a l'oral.
+   Escriu «tema N» tal qual quan remetis a un altre tema: si ja és publicat, `build.py` hi posa l'enllaç sol. També enllaça els números del paràgraf «Enllaços amb altres temes».
 5. Commit i push a `main`. GitHub Actions la publica en un parell de minuts.
 
 `python3 comprova_examen.py` sense arguments diu què falta a cada tema publicat.

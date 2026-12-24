@@ -181,6 +181,8 @@ L'article 9.4 diu que les mesures addicionals les apliquen els docents i el **pe
 **⚠ Mediació i assetjament no lliguen.** La mediació demana dues parts en igualtat i voluntàries. En un assetjament hi ha desequilibri de poder: s'activa el protocol, es protegeix qui el pateix i no se'ls asseu junts a «parlar-ho».
 :::
 
+Tres d'aquestes tècniques es desenvolupen en altres temes: l'entrenament en habilitats socials (sis passos) i l'anàlisi funcional, al **tema 65**; el cercle restauratiu (cinc preguntes), al **tema 9**.
+
 ## 4.4 L'absentisme, pas a pas ★
 
 En sentit estricte, l'absentisme és la falta d'assistència **no justificada** d'un alumne en edat d'escolarització obligatòria. Però l'escola ha de mirar totes les absències. Un justificant cada dilluns també és un senyal.
@@ -298,7 +300,7 @@ Hi ha una excepció, i és important: davant d'indicis de violència o desprotec
 | **Decret 150/2017** | Xarxa amb serveis i ajuntaments (art. 4.5), CAD (art. 6.c), treball amb l'entorn (art. 6.h), personal d'atenció educativa (art. 9.4 i 10.3), UEC (art. 11.3), transicions (art. 16) |
 | **DOIGC 2026-2027** | *Personal d'administració i serveis i professionals d'atenció educativa*, apartat 3.4: funcions, jornada i pla de treball |
 | **Resolució ENS/585/2017**, modificada per l'EDU/1753/2020 | Projecte de convivència del centre |
-| **Decret 279/2006** | Drets i deures de l'alumnat, comissió de convivència i mediació. Derogat en part pel Decret 102/2010 |
+| **Decret 279/2006** | Només la **mediació escolar** (art. 23 a 28). El règim disciplinari està derogat: per a faltes i sancions, LEC (art. 37) i Decret 102/2010 (vegeu el tema 9) |
 | **LDOIA** (Llei 14/2010) i **LOPIVI** (LO 8/2021) | Interès superior, protecció, deure de comunicar, coordinació de benestar i protocols |
 | **Llei 12/2007**, de serveis socials | Serveis bàsics i especialitzats. És el marc del centre obert i de l'EAIA |
 | **RD 1074/2012**, modificat pel **RD 500/2024**, i **Ordre ENS/162/2017** | Títol i currículum del CFGS d'Integració Social. La competència professional j) és la intervenció socioeducativa amb alumnat amb necessitats específiques |
@@ -414,7 +416,7 @@ El tema és gairebé el mòdul sencer. També es relaciona amb **0017** Habilita
 L'escola compta faltes, notes i incidències. El TIS mira què hi ha entre una dada i l'altra. La seva feina funciona quan té un **pla de treball** i no una llista d'urgències, quan intervé en el **context** i no només en l'alumne, i quan **casa, escola i barri** comparteixen un acord petit amb una data. L'acord de 2026 obre la porta a tenir aquesta mirada a més centres. Formar tècnics que sàpiguen el que els toca, el que no i a qui trucar és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 i 13 (unitats de convivència i famílies), 65 (habilitats socials), 63 (serveis socials), 31 (risc i maltractament), 8 i 9 (adolescència).
+**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 63 (serveis socials), 31 (risc i maltractament), 8 i 9 (adolescència).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

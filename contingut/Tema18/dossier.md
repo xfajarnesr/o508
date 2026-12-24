@@ -132,6 +132,8 @@ L'avaluació d'un projecte d'animació mira tres coses. El **resultat** (qui ha 
 
 ## 4.1 Les deu preguntes
 
+Són les del tema 62 amb dos retocs: el *quant* va dins dels objectius, i el *qui* es parteix en dos, **amb qui** i **qui ho porta**. Les altres són les mateixes. Si et surt el 62, digues-ne nou i l'avaluació; si et surt aquest, deu.
+
 | Pregunta | Element | A l'ASC, vigila que… |
 |----------------|---------------------|--------------------------------------------------------|
 | **Què?** | Nom i idea central | El nom l'hagi triat el grup i s'entengui sense explicar-lo |

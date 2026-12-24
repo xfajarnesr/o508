@@ -79,7 +79,7 @@ Són conductes que ens permeten expressar el que sentim, volem o pensem de maner
 | **Observació amb registre** | Veure què fa a casa, al menjador, al carrer | El primer dia ningú no es comporta igual |
 | **Assaig de conducta** | Observar una habilitat social en una situació simulada | Al simulacre surt millor que a la vida |
 | **Barthel i Lawton** | Comparar abans i després, parlar amb salut | El Lawton antic valora tasques «de dona»: cal preguntar si mai ho havia fet |
-| **Escala d'intensitat de suports (SIS)** | Discapacitat intel·lectual: quin suport, quan i quanta estona | L'aplica personal format |
+| **Escala d'intensitat de suports (SIS)** | Discapacitat intel·lectual: quin suport, quan i quanta estona | L'aplica personal format. No és el SIS del tema 13, que és un servei |
 | **Entrevista a la persona** | Què vol aprendre i per a què | Sovint es pregunta només a la família |
 
 ::: {custom-style="Memoria"}
@@ -215,7 +215,7 @@ El títol fa servir «asocial» per a tot. Convé dir-ho al tribunal i seguir am
 
 ## 5.2 Analitzar: per a què li serveix? ★
 
-L'**anàlisi funcional** fa servir el registre ABC: **A**ntecedent (què passa just abans), **B** conducta (què fa, amb verbs) i **C**onseqüència (què obté o què evita). Hi ha quatre funcions habituals: aconseguir **atenció**, aconseguir una **cosa**, **escapar** d'una situació i **regular-se** (dolor, soroll, avorriment). Abans de tot es descarta el **dolor** i el malestar físic, sobretot en qui no ho pot explicar.
+L'**anàlisi funcional** fa servir el registre ABC: **A**ntecedent (què passa just abans), **B** conducta (què fa, amb verbs) i **C**onseqüència (què obté o què evita). Hi ha quatre funcions habituals: aconseguir **atenció**, aconseguir una **cosa**, **escapar** d'una situació i **regular-se** (dolor, soroll, avorriment). Abans de tot es descarta el **dolor** i el malestar físic, sobretot en qui no ho pot explicar. Per a l'**absentisme**, el tema 69 fa servir quatre funcions semblants, les de Kearney i Silverman: no les barregis.
 
 Els factors de risc (violència a casa, fracàs escolar, consum, amistats que delinqueixen, pobresa) **sumen probabilitats, no destins**. I n'hi ha de protectors: un adult que no falla, èxits en alguna cosa, un grup on encaixar. La família i les expectatives són al tema 13, i el conflicte entre adolescents, al 9.
 
@@ -255,8 +255,9 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 | **RDLeg 1/2013**, amb la **Llei 6/2022** | Drets de les persones amb discapacitat, ajustos raonables i accessibilitat cognitiva |
 | **Llei 39/2006** | **Art. 2:** definicions. **Art. 15:** catàleg de serveis, amb la promoció de l'autonomia al davant. **Art. 19:** assistència personal, en qualsevol grau. **Art. 26:** graus. **DA 3a:** ajuts per a ajudes tècniques i adaptació de la llar |
 | **Llei 8/2021** | Fi de la incapacitació. Suports segons la voluntat i les preferències. A Catalunya, la figura és l'**assistència** (Decret llei 19/2021) |
-| **Decret llei 4/2026** (Pla CURA) | Mesures urgents per reduir l'espera en dependència |
+| **Decret llei 4/2026** (Pla CURA) | Mesures urgents per reduir l'espera en dependència. Uneix la valoració i el PIA en un sol pas |
 | **Decret llei 7/2026**, d'1 de desembre | **Art. 11:** la resolució de dependència fa constar també el grau de discapacitat que hi correspon. En vigor des del 3/12/2026 |
+| **Llei 15/2026**, de 6 de novembre | Actualitza les paraules de 24 normes catalanes, com la LDOIA, la LEC o la Llei 12/2007: **discapacitat intel·lectual** (no «psíquica») i **discapacitat psicosocial** (no «mental») |
 | **Llei 12/2007** i **Decret 142/2010** | Sistema de serveis socials i Cartera: centres de dia, STO, SOI, residències, SAD |
 | **Llei 13/2014** i **Decret 209/2023** | Accessibilitat a Catalunya i el seu codi |
 | **Llei 17/2010** | Llengua de signes catalana |
@@ -265,7 +266,7 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 L'equivalència automàtica del Decret llei 7/2026 és d'actualitat: grau I de dependència, **33 %** de discapacitat; graus II i III, **65 %**. Vol alleugerir una llista d'espera de més de **170.000 persones**, amb una demora mitjana de **495 dies** (premsa, desembre de 2026).
 
 ::: {custom-style="Alerta"}
-**⚠ Paraules que resten punts:** «minusvàlid», «retardat», «els avis» (si no són els teus), «incapacitat judicialment», «ajudes tècniques» com si fos el terme vigent. Si has de repetir el títol, fes-ho **un cop** i corregeix-lo.
+**⚠ Paraules que resten punts:** «minusvàlid», «retardat», «discapacitat psíquica», «els avis» (si no són els teus), «incapacitat judicialment», «ajudes tècniques» com si fos el terme vigent. Si has de repetir el títol, fes-ho **un cop** i corregeix-lo.
 :::
 
 # 7 · Cas pràctic breu: la Neus ★
@@ -406,7 +407,7 @@ Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: pregunta
 
 ## 10.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 6. Llei 39/2006, text consolidat del BOE amb última modificació del 22/10/2025 · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
+**Normativa:** la de l'apartat 6. Llei 39/2006, text consolidat del BOE amb última modificació del 22/10/2025 · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Llei 15/2026 (DOGC 9790, 09/11/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
 
 **Dades:** Idescat, *Mercat de treball de les persones amb discapacitat 2024* (22/01/2026) i cens de 2021 · Departament de Justícia i CEJFE, *La reincidència en la justícia de menors* · Govern.cat, nota sobre El Segre (2025) · CatSalut, *Catàleg de prestacions ortoprotètiques* · ACAPPS, ajuts 2026 · premsa de l'1/12/2026 sobre la llista d'espera · XTEC, mòduls d'Integració Social (04/07/2024) i d'Atenció a Persones en Situació de Dependència (15/05/2024).
 

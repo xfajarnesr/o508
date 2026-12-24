@@ -575,3 +575,6 @@ a.f-t:hover { color: var(--dossier); }
 .hero-pag a.btn { text-decoration: none; display: inline-block; }
 @media (max-width: 640px) { .fases-p { flex-direction: column; } .fase { display: flex; gap: .7rem; align-items: baseline; padding: .5rem .8rem; } .fase b { min-width: 4rem; } }
 @media (prefers-color-scheme: dark) { :root { --accent: #c9aef0; } .resultats mark { background: #ffe08a; color: #2b1d3a; } }
+
+/* Remissions a altres temes publicats */
+.contingut a.ref-tema { color: inherit; text-decoration: underline; text-decoration-color: var(--b); text-decoration-thickness: 2px; text-underline-offset: 3px; }

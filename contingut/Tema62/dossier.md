@@ -317,19 +317,19 @@ Un projecte genera dades personals, i algunes són sensibles. Es recullen només
 | **Llei 19/2014**, de transparència | Art. 12: els plans han de dir actuacions, mitjans, terminis i memòria econòmica, i cal publicar com s'avaluen i amb quin resultat |
 | **Llei 17/2015**, d'igualtat efectiva de dones i homes | Perspectiva de gènere a totes les polítiques i estadístiques adequades per mesurar-la (art. 56) |
 | **Decret 69/2020** | Acreditació, concert social i gestió delegada: com les entitats entren a la xarxa pública |
-| **Llei 25/2015**, del voluntariat | Drets i deures de les persones voluntàries i de les entitats |
+| **Llei 25/2015**, del voluntariat i l'associacionisme | Drets i deures de les persones voluntàries i de les entitats |
 | **RD 1074/2012**, modificat pel **RD 500/2024**, i **Ordre ENS/162/2017** | Títol i currículum del CFGS d'Integració Social. Elaborar projectes és la primera competència professional del títol |
 
 ## 7.1 Com es planifica el sistema català ★
 
 El **Pla estratègic de serveis socials** l'aprova el Govern per a **quatre anys**, amb un procés de participació i després de trametre'l al Parlament. Ha d'incloure una memòria econòmica i un informe d'impacte de gènere, i el **pla de qualitat** en forma part (art. 85). Es desplega amb **plans sectorials**, també de quatre anys com a màxim.
 
-Al territori, la peça que ho connecta tot és el conveni entre la Generalitat i els ens locals, conegut com a **contracte programa**. Per llei, la Generalitat ha de pagar **com a mínim el 66 %** del cost dels equips bàsics, els programes, l'ajuda a domicili i la teleassistència (art. 62). La ràtio de referència és de **3 treballadors socials i 2 educadors socials per cada 15.000 habitants** (disposició addicional segona).
+Al territori, la peça que ho connecta tot és el conveni entre la Generalitat i els ens locals, conegut com a **contracte programa**. El vigent des del gener de 2027 surt de l'**acord marc 2027-2030**, signat el 23 de setembre de 2026: **2.318 milions d'euros**, un 66,4 % més que en el període anterior, i més de **1.000 professionals** nous. Per llei, la Generalitat ha de pagar **com a mínim el 66 %** del cost dels equips bàsics, els programes, l'ajuda a domicili i la teleassistència (art. 62). La ràtio de referència és de **3 treballadors socials i 2 educadors socials per cada 15.000 habitants** (disposició addicional segona).
 
 La participació no és opcional: hi ha un Consell General, consells territorials i consells locals (art. 49 i següents), i tot procés ha de tenir **informació, debat i retorn** (art. 56).
 
 ::: {custom-style="Alerta"}
-**⚠ Dues dades per estar al dia (desembre de 2026).** El darrer pla estratègic publicat és el de **2021-2024** i no consta que se n'hagi aprovat un de nou. I el contracte programa **2022-2025 s'ha prorrogat** per al 2026 mentre es negocia el del 2026-2029. És una bona crítica per a l'oral: la llei demana planificar, però el sistema treballa amb l'últim pla vençut.
+**⚠ Dues dades per estar al dia (desembre de 2026).** El darrer pla estratègic publicat és el de **2021-2024** i no consta que se n'hagi aprovat un de nou. En canvi, els diners sí que tenen relleu: el contracte programa 2022-2025, prorrogat per al 2026, deixa pas al de **2027-2030**. És una bona crítica per a l'oral: hi ha pressupost per a quatre anys, però el pla que n'hauria de fixar les prioritats està vençut.
 :::
 
 # 8 · Cas pràctic breu: la Samira i els tallers buits ★
@@ -458,7 +458,7 @@ El mateix mòdul és al CFGS d'Animació Sociocultural i Turística. El tema tam
 Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb criteri i acceptar que ens podem equivocar, i per això deixar escrit com ho sabrem. Les tècniques canvien, però la pregunta és sempre la mateixa: **què serà diferent per a aquestes persones quan acabem?** Si l'alumnat del cicle surt sabent fer-se-la, sabrà fer projectes en qualsevol servei.
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció) i 69 (pla de treball del TIS).
+**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció) i 69 (pla de treball del TIS).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -475,12 +475,12 @@ Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb crit
 
 **Normativa:** la de l'apartat 7. Llei 12/2007, text consolidat (BOE, actualització del 04/07/2024) · Llei 19/2014 (DOGC 6780) · Decret llei 7/2026 (DOGC 9807, 02/12/2026).
 
-**Documents:** *Pla estratègic de serveis socials 2021-2024* (Generalitat, 2020) · FMC, annex de modificació de l'acord marc del contracte programa 2022-2025 · Departament de Drets Socials i Inclusió, *Projectes integrals amb perspectiva comunitària: guia per a una acció local transformadora* (2024) · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
+**Documents:** *Pla estratègic de serveis socials 2021-2024* (Generalitat, 2020) · Acord marc 2027-2030: ACM i Govern.cat (23/09/2026) · Departament de Drets Socials i Inclusió, *Projectes integrals amb perspectiva comunitària: guia per a una acció local transformadora* (2024) · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
 
 **Dades:** Idescat, *Enquesta de condicions de vida 2025* (05/02/2026) · Idescat, població que viu sola (cens de 2021) · Fundació ONCE i Fundació AXA, *Baròmetre de la soledat no desitjada a Catalunya 2024* (a través de betevé).
 
 **Llibres i referents:** Ander-Egg i Aguilar, *Cómo elaborar un proyecto* · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea) · Bradshaw, «The concept of social need» (1972) · Doran, regla SMART (1981) · Hanlon, mètode de priorització · Kaplan i Norton, quadre de comandament (1992) · Matus, planificació estratègica situacional · Stufflebeam, model CIPP · Weiss, teoria del canvi (1995).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** De la **Llei 17/2015** (art. 56) només s'ha vist el títol de l'article al BOE. De la **Llei 25/2015** i el **Decret 69/2020**, només el títol i l'objecte. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. I convé mirar abans de la prova si s'ha signat el nou conveni amb els ens locals o s'ha aprovat un nou pla estratègic.
+**⚠ Pendent de contrastar.** De la **Llei 17/2015** (art. 56) només s'ha vist el títol de l'article al BOE. De la **Llei 25/2015** i el **Decret 69/2020**, només el títol i l'objecte. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. De l'**acord marc 2027-2030** se n'han llegit les notes oficials, no el text. I convé mirar abans de la prova si s'ha aprovat un nou pla estratègic.
 :::
