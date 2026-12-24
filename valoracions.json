@@ -6,5 +6,9 @@
   "69": {
     "facil": {"general": 7.5, "ajust": 0.5, "nota": 8, "per": "El fil és molt clar i és terreny conegut per a una orientadora: CAEI, famílies i xarxa. Costa retenir les set funcions, la jornada i qui fa què a cada servei."},
     "practic": {"nota": 9, "fam": ["A", "D"], "per": "Resol sencer un supòsit en un institut: pla de treball del TIS, programa per eixos, indicadors i absentisme. També dona guions de família i de xarxa. Els casos 0-6 i de dependència en queden fora."}
+  },
+  "62": {
+    "facil": {"general": 7.5, "ajust": 0, "nota": 7.5, "per": "L'ordre és el d'un projecte real i s'explica sol: fases, nou preguntes i recursos. Costa fixar la part tècnica (PERT, marc lògic, Hanlon) i els articles de la Llei 12/2007, i el perfil d'orientació hi ajuda poc."},
+    "practic": {"nota": 9.5, "fam": ["A", "D", "B", "C", "E"], "per": "Dona l'esquelet de qualsevol programa: justificació, objectius, eixos, calendari, pressupost i avaluació. Serveix a les cinc famílies. Cal omplir-lo amb el col·lectiu de cada cas, que surt d'altres temes."}
   }
 }

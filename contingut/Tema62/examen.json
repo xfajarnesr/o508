@@ -1,0 +1,386 @@
+[
+ {
+  "id": "62.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quina és la idea vertebradora del tema?",
+  "o": [
+   "Decidir abans d'actuar i deixar escrit com sabrem si funciona",
+   "Omplir bé la plantilla que demana cada convocatòria pública",
+   "Fer moltes activitats perquè la gent s'hi trobi a gust",
+   "Repartir els diners que hi ha entre totes les entitats"
+  ],
+  "per": "Les tècniques són eines al servei d'aquesta idea.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "62.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Planificar i programar",
+   "Fases",
+   "Elements",
+   "Tècniques",
+   "Recursos",
+   "Normativa"
+  ],
+  "per": "Concepte, procés, elements, eines, mitjans i norma. Després ve el cas.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "62.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge de la població catalana estava en risc de pobresa o exclusió social el 2025?",
+  "r": 24.8,
+  "tol": 0.3,
+  "u": "%",
+  "per": "És la taxa AROPE de l'Idescat. Entre els menors de 16 anys era del 36,1 %.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "62.4",
+  "part": "Conceptes i nivells",
+  "t": "tria",
+  "q": "Què fa la programació?",
+  "o": [
+   "Diu qui fa què, quan i amb quins mitjans",
+   "Fixa les línies polítiques per als propers anys",
+   "Decideix quins col·lectius van primer al país",
+   "Avalua els resultats quan s'acaba el projecte"
+  ],
+  "per": "La planificació decideix el rumb i les prioritats.",
+  "on": "dos-conceptes-que-es-confonen"
+ },
+ {
+  "id": "62.5",
+  "part": "Conceptes i nivells",
+  "t": "ordre",
+  "q": "Ordena els nivells, del més general al més concret.",
+  "o": [
+   "Pla",
+   "Programa",
+   "Projecte",
+   "Activitat",
+   "Tasca"
+  ],
+  "per": "El projecte és la unitat bàsica de la intervenció.",
+  "on": "del-pla-a-la-tasca-els-nivells"
+ },
+ {
+  "id": "62.6",
+  "part": "Conceptes i nivells",
+  "t": "tria",
+  "q": "Quaranta persones s'han apuntat a la llista d'espera d'un servei. Quin tipus de necessitat és?",
+  "o": [
+   "Expressada",
+   "Normativa",
+   "Percebuda",
+   "Comparada"
+  ],
+  "per": "Una demanda registrada. Qui més ho necessita potser no hi és.",
+  "on": "don-surten-les-necessitats-bradshaw"
+ },
+ {
+  "id": "62.7",
+  "part": "Conceptes i nivells",
+  "t": "tria",
+  "q": "Quin és el risc del model participatiu?",
+  "o": [
+   "Consultar la gent i no tornar-li cap resultat",
+   "Dependre d'una sola convocatòria anual de diners",
+   "Aplicar el mateix servei a tots els territoris",
+   "Decidir-ho tot des de l'administració central"
+  ],
+  "per": "Sense retorn, la gent no torna a participar.",
+  "on": "models-de-planificació"
+ },
+ {
+  "id": "62.8",
+  "part": "Fases",
+  "t": "ordre",
+  "q": "Ordena les fases del procés de planificació.",
+  "o": [
+   "Diagnosi",
+   "Programació",
+   "Execució",
+   "Avaluació",
+   "Reprogramació"
+  ],
+  "per": "És un cicle: la reprogramació porta a una diagnosi nova.",
+  "on": "dossier-fases-del-proces-de-planificacio"
+ },
+ {
+  "id": "62.9",
+  "part": "Fases",
+  "t": "tria",
+  "q": "En un arbre de problemes, què són les arrels?",
+  "o": [
+   "Les causes",
+   "Els objectius",
+   "Les activitats",
+   "Les conseqüències"
+  ],
+  "per": "El tronc és el problema i les branques són les conseqüències.",
+  "on": "diagnosi-entendre-abans-de-proposar"
+ },
+ {
+  "id": "62.10",
+  "part": "Fases",
+  "t": "num",
+  "q": "Magnitud 7, gravetat 9, eficàcia 1,2 i factibilitat 1. Quina prioritat surt amb Hanlon?",
+  "r": 19.2,
+  "tol": 0.1,
+  "u": "punts",
+  "per": "(7 + 9) per 1,2 per 1.",
+  "on": "prioritzar-el-pas-que-sovint-se-salta"
+ },
+ {
+  "id": "62.11",
+  "part": "Fases",
+  "t": "tria",
+  "q": "Al model CIPP, què pregunta l'avaluació de procés?",
+  "o": [
+   "Si fem el que vam dir i hi arriba qui hi ha d'arribar",
+   "Si el problema és realment el que ens pensàvem",
+   "Si els recursos i el disseny són els adequats",
+   "Si la vida de les persones ha canviat al cap d'uns mesos"
+  ],
+  "per": "Context mira el problema, entrada mira el disseny i producte mira els canvis.",
+  "on": "programació-execució-i-avaluació"
+ },
+ {
+  "id": "62.12",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Quin d'aquests és un objectiu operatiu ben escrit?",
+  "o": [
+   "Que 40 veïns facin la formació abans del juny",
+   "Fer deu tallers de cuina durant tot el curs escolar",
+   "Millorar la vida de les persones que viuen al barri",
+   "Conscienciar la població sobre la soledat no desitjada"
+  ],
+  "per": "Té verb, qui, quant i quan. Els altres són una activitat, una finalitat i un desig.",
+  "on": "objectius-que-es-poden-comprovar"
+ },
+ {
+  "id": "62.13",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Un objectiu comença per «organitzar un taller». Quin problema té?",
+  "o": [
+   "Que és una activitat",
+   "Que és una finalitat",
+   "Que és massa ambiciós",
+   "Que és un indicador"
+  ],
+  "per": "L'objectiu diu què canviarà per a les persones, no què farem nosaltres.",
+  "on": "objectius-que-es-poden-comprovar"
+ },
+ {
+  "id": "62.14",
+  "part": "Elements",
+  "t": "tria",
+  "q": "A quina pregunta respon la fonamentació?",
+  "o": [
+   "Per què?",
+   "Per a què?",
+   "Quant?",
+   "Amb què?"
+  ],
+  "per": "Hi van les dades de la diagnosi, el dret i el model teòric.",
+  "on": "les-nou-preguntes"
+ },
+ {
+  "id": "62.15",
+  "part": "Elements",
+  "t": "tria",
+  "q": "Com es nota que un projecte té perspectiva de gènere de debò?",
+  "o": [
+   "Hi ha dades per sexe, horaris compatibles i un indicador",
+   "Hi ha una frase sobre igualtat a la introducció del projecte",
+   "Hi participen només dones, que són les més afectades",
+   "Hi ha una activitat especial al voltant del 8 de març"
+  ],
+  "per": "Ha de ser a totes les fases i s'ha de poder comprovar.",
+  "on": "metodologia-activitats-i-principis"
+ },
+ {
+  "id": "62.16",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Quina columna del marc lògic s'oblida més sovint?",
+  "o": [
+   "Els supòsits externs",
+   "Els indicadors",
+   "Les fonts",
+   "Els resultats"
+  ],
+  "per": "Recull el que ha de passar i no depèn de nosaltres.",
+  "on": "el-marc-lògic-la-taula-que-ho-lliga-tot"
+ },
+ {
+  "id": "62.17",
+  "part": "Tècniques",
+  "t": "num",
+  "q": "Optimista 4, més probable 5 i pessimista 12. Quin és el temps esperat segons el PERT?",
+  "r": 6,
+  "tol": 0,
+  "u": "setmanes",
+  "per": "(4 + 20 + 12) / 6. El cas pessimista allarga la previsió.",
+  "on": "el-temps-gantt-precedències-i-pert"
+ },
+ {
+  "id": "62.18",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Què és el camí crític?",
+  "o": [
+   "La seqüència més llarga de tasques",
+   "La tasca més cara de tot el projecte",
+   "El temps pessimista de cada tasca",
+   "El risc més greu que pot aparèixer"
+  ],
+  "per": "Si una d'aquestes tasques s'endarrereix, el projecte també.",
+  "on": "el-temps-gantt-precedències-i-pert"
+ },
+ {
+  "id": "62.19",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Al supòsit tens dos minuts per al calendari. Què dibuixes?",
+  "o": [
+   "Un Gantt de tres fases",
+   "Una xarxa PERT completa",
+   "Un quadre de comandament",
+   "Un pressupost PPBS"
+  ],
+  "per": "És ràpid i s'entén. El PERT es pot citar sense calcular-lo.",
+  "on": "quina-tècnica-tries"
+ },
+ {
+  "id": "62.20",
+  "part": "Recursos i norma",
+  "t": "tria",
+  "q": "Què vol dir la A en una matriu RACI?",
+  "o": [
+   "Qui en respon",
+   "Qui ho executa",
+   "Qui s'ha d'informar",
+   "Qui dona consell"
+  ],
+  "per": "Només n'hi pot haver una per fila.",
+  "on": "les-persones"
+ },
+ {
+  "id": "62.21",
+  "part": "Recursos i norma",
+  "t": "tria",
+  "q": "Com es fa un pressupost de base zero?",
+  "o": [
+   "Justificant cada despesa segons les prioritats",
+   "Afegint un percentatge al de l'any anterior",
+   "Comptant només els recursos que són gratuïts",
+   "Repartint el total a parts iguals entre els eixos"
+  ],
+  "per": "L'incremental parteix de l'any passat i arrossega despeses velles.",
+  "on": "els-diners"
+ },
+ {
+  "id": "62.22",
+  "part": "Recursos i norma",
+  "t": "tria",
+  "q": "Quins articles de la Llei 12/2007 regulen la planificació?",
+  "o": [
+   "Del 36 al 38",
+   "Del 9 al 13",
+   "Del 82 al 86",
+   "Del 59 al 62"
+  ],
+  "per": "Criteris, pla estratègic i plans sectorials.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "62.23",
+  "part": "Recursos i norma",
+  "t": "num",
+  "q": "Quin percentatge mínim del cost dels equips bàsics ha de pagar la Generalitat?",
+  "r": 66,
+  "tol": 0,
+  "u": "%",
+  "per": "Article 62 de la Llei 12/2007. Inclou l'ajuda a domicili i la teleassistència.",
+  "on": "com-es-planifica-el-sistema-català"
+ },
+ {
+  "id": "62.24",
+  "part": "Recursos i norma",
+  "t": "tria",
+  "q": "Què obliga a fer l'article 12 de la Llei 19/2014?",
+  "o": [
+   "Publicar els plans i el resultat de l'avaluació",
+   "Sotmetre a votació popular cada pla nou",
+   "Aprovar un pla estratègic cada dos anys",
+   "Encarregar l'avaluació a una empresa externa"
+  ],
+  "per": "També cal publicar actuacions, mitjans, terminis i memòria econòmica.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "62.25",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "Per què es buidava el taller de la Samira?",
+  "o": [
+   "Coincidia amb l'hora de les dutxes",
+   "No se n'havia fet prou difusió",
+   "Era massa car per a les persones",
+   "La gent ja sabia cuinar prou bé"
+  ],
+  "per": "Ho va saber preguntant. Amb més difusió no s'hauria arreglat.",
+  "on": "dossier-cas-practic-breu-la-samira-i-els-tallers"
+ },
+ {
+  "id": "62.26",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "A Riudalba, per on comença el programa?",
+  "o": [
+   "Per contactar amb qui ningú no coneix",
+   "Per obrir un casal nou a cada nucli",
+   "Per eliminar l'excursió i els dinars",
+   "Per demanar més diners a l'ajuntament"
+  ],
+  "per": "De 138 persones que viuen soles, el casal només en coneix 31.",
+  "on": "un-cas-resolt-en-esquema-les-cases-tancades-de-riudalba"
+ },
+ {
+  "id": "62.27",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "La parròquia demana la llista de persones grans que viuen soles. Què fas?",
+  "o": [
+   "No la dono i comparteixo només qui hi consent",
+   "La dono, perquè la parròquia ja fa visites",
+   "La dono sense els telèfons, per prudència",
+   "No la dono i deixo la parròquia fora del programa"
+  ],
+  "per": "El primer contacte el fa el servei públic.",
+  "on": "un-cas-resolt-en-esquema-les-cases-tancades-de-riudalba"
+ },
+ {
+  "id": "62.28",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "El cas demana dissenyar un programa. On ubiques la SA?",
+  "o": [
+   "Al 0344",
+   "Al 0339",
+   "Al 0345",
+   "Al 0011"
+  ],
+  "per": "El 0339 és de l'especialitat 625. El 0345 dura tot el curs i el 0011 és d'Educació Infantil.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
