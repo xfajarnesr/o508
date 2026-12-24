@@ -55,7 +55,7 @@
 | Criteris de l'OCDE | Sis. El nou és la coherència | OCDE, 2019 |
 
 ::: {custom-style="Clau"}
-**El cas de la Mariona en quatre frases.** Un club de feina té un 9,2 i un 39 % d'inserció, però només compta els 18 que acaben de 40. Truca als altres: sis van marxar perquè havien trobat feina. La xifra bona és el 32,5 %, gairebé la mateixa que la llista d'espera. El club no fa trobar feina, i ara se sap com millorar-lo.
+**El cas de la Mariona en quatre frases.** Un club de feina té un 9,2 i un 39 % d'inserció, però només compta els 18 que acaben de 40. Truca als altres: sis van marxar perquè havien trobat feina. La xifra bona és el 32,5 %, gairebé la mateixa que la llista d'espera. No es pot dir que el club faci trobar feina, però ara se sap com millorar-lo.
 :::
 
 ::: {custom-style="Alerta"}
