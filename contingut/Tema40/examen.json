@@ -1,0 +1,386 @@
+[
+ {
+  "id": "40.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quina és la idea vertebradora del tema?",
+  "o": [
+   "Atendre la diversitat és ajustar el context a l'infant",
+   "Atendre la diversitat és ajustar l'infant al ritme del grup",
+   "Atendre la diversitat és trobar aviat el diagnòstic de cada infant",
+   "Atendre la diversitat és feina dels especialistes, amb suport del tutor"
+  ],
+  "per": "L'escola infantil és el primer lloc on la diferència es pot convertir en oportunitat o en desigualtat.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "40.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Atenció a la diversitat",
+   "Factors",
+   "Necessitats",
+   "Integració i inclusió",
+   "Normativa",
+   "Famílies i xarxa"
+  ],
+  "per": "Primer què és atendre la diversitat, després per què som diversos i què necessitem, i al final norma, xarxa i aula.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "40.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge dels infants de 0 a 5 anys va atendre el CDIAP el 2025?",
+  "r": 16,
+  "tol": 0.5,
+  "u": "%",
+  "per": "Van ser 56.724 infants, el 16,06 %: aproximadament un de cada sis.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "40.4",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Què vol dir P-F-S-E?",
+  "o": [
+   "Personals, familiars, socioculturals i educatius",
+   "Personals, funcionals, sensorials i emocionals",
+   "Psicològics, físics, socials i econòmics",
+   "Prevenció, família, suport i escolarització"
+  ],
+  "per": "L'últim factor, l'educatiu, és l'únic que depèn del tot de l'equip, i és per on s'ha de començar.",
+  "on": "dossier-factors-de-diversitat-en-la-infancia"
+ },
+ {
+  "id": "40.5",
+  "part": "Mesures i DUA",
+  "t": "ordre",
+  "q": "Ordena els nivells de mesures, del que és per a tothom al que és per a pocs.",
+  "o": [
+   "Universals",
+   "Addicionals",
+   "Intensives"
+  ],
+  "per": "Els nivells se sumen: qui rep suports intensius continua rebent els universals.",
+  "on": "tres-nivells-de-mesures-i-suports"
+ },
+ {
+  "id": "40.6",
+  "part": "Mesures i DUA",
+  "t": "tria",
+  "q": "Quines mesures demanen l'informe de reconeixement de l'EAP?",
+  "o": [
+   "Les intensives",
+   "Les addicionals",
+   "Les universals",
+   "Totes les que surten de l'aula"
+  ],
+  "per": "Són extraordinàries i sense límit temporal (Decret 150/2017, art. 10).",
+  "on": "tres-nivells-de-mesures-i-suports"
+ },
+ {
+  "id": "40.7",
+  "part": "Mesures i DUA",
+  "t": "tria",
+  "q": "Quina relació hi ha entre NESE i NEE?",
+  "o": [
+   "Les NEE són una part de les NESE",
+   "Les NESE són una part de les NEE",
+   "Són dos noms per al mateix alumnat",
+   "Les NEE són del 0-3 i les NESE, del 3-6 i la primària"
+  ],
+  "per": "Tota NEE és NESE, però no a l'inrevés (Decret 150/2017, art. 3.4).",
+  "on": "del-dèficit-a-les-barreres"
+ },
+ {
+  "id": "40.8",
+  "part": "Mesures i DUA",
+  "t": "tria",
+  "q": "Quin exemple correspon al principi d'acció i expressió del DUA?",
+  "o": [
+   "Respondre assenyalant o construint",
+   "Explicar un conte amb textures i imatges",
+   "Triar entre dues propostes",
+   "Tenir una agenda visual amb la rutina del dia"
+  ],
+  "per": "És com l'infant demostra el que sap. L'agenda visual és representació i triar proposta és implicació.",
+  "on": "el-disseny-universal-per-a-laprenentatge-a-linfantil"
+ },
+ {
+  "id": "40.9",
+  "part": "Mesures i DUA",
+  "t": "tria",
+  "q": "A l'esmorzar, un infant encara no parla. Quin ajust li treu la barrera?",
+  "o": [
+   "Que triï entre dos aliments reals i esperar la resposta",
+   "Que mengi abans que el grup, amb un adult només per a ell",
+   "Que l'educadora li doni el que sap que li agrada, sense preguntar",
+   "Que repeteixi la paraula de l'aliment abans de rebre'l, cada dia"
+  ],
+  "per": "Es manté l'objectiu, participar amb autonomia, i canvia la manera de demanar.",
+  "on": "una-mateixa-rutina-per-a-tothom-lesmorzar"
+ },
+ {
+  "id": "40.10",
+  "part": "Necessitats i observació",
+  "t": "tria",
+  "q": "Un infant mossega. Quin registre t'ajuda a saber per a què li serveix?",
+  "o": [
+   "El registre ABC",
+   "La llista de control",
+   "El sociograma",
+   "El registre anecdòtic"
+  ],
+  "per": "Anota l'antecedent, la conducta i la conseqüència.",
+  "on": "com-sobserva-tècniques-i-instruments"
+ },
+ {
+  "id": "40.11",
+  "part": "Necessitats i observació",
+  "t": "tria",
+  "q": "Quina d'aquestes frases pot sortir en un registre d'observació?",
+  "o": [
+   "Ha plorat set minuts quan el pare ha marxat",
+   "Està massa enganxat al pare i per això plora",
+   "És un infant insegur que necessita atenció constant",
+   "Avui estava de mal humor perquè a casa no dorm gaire"
+  ],
+  "per": "Un registre recull fets que una altra persona podria comprovar.",
+  "on": "com-sobserva-tècniques-i-instruments"
+ },
+ {
+  "id": "40.12",
+  "part": "Necessitats i observació",
+  "t": "tria",
+  "q": "Quin senyal demana consultar a qualsevol edat?",
+  "o": [
+   "Que perdi habilitats que ja tenia",
+   "Que parli menys que els companys",
+   "Que plori els primers dies d'escola",
+   "Que prefereixi jugar sol alguna estona"
+  ],
+  "per": "Perdre habilitats adquirides sempre s'ha de consultar.",
+  "on": "senyals-dalerta"
+ },
+ {
+  "id": "40.13",
+  "part": "Necessitats i observació",
+  "t": "tria",
+  "q": "Què diu l'equip educatiu quan ha vist senyals d'alerta?",
+  "o": [
+   "Hem observat això. Què veieu a casa?",
+   "Creiem que té autisme i cal confirmar-ho",
+   "No patiu, ja madurarà",
+   "Fins que no tinguem un informe no podem dir res"
+  ],
+  "per": "Es descriuen fets i es proposa un pas. El diagnòstic correspon als serveis especialitzats.",
+  "on": "senyals-dalerta"
+ },
+ {
+  "id": "40.14",
+  "part": "Inclusió i circuit",
+  "t": "tria",
+  "q": "El títol del tema diu «integració escolar». Com ho has de tractar?",
+  "o": [
+   "Dir que és un terme antic i que ara el model és la inclusió",
+   "Fer-lo servir com a sinònim d'inclusió al llarg del tema",
+   "Evitar-lo i no comentar que surt al títol oficial",
+   "Reservar-lo per als infants amb NEE i dir inclusió per a la resta"
+  ],
+  "per": "Amb la integració s'adaptava l'infant. Amb la inclusió s'adapta l'escola.",
+  "on": "dossier-de-la-integracio-a-la-inclusio-objectius"
+ },
+ {
+  "id": "40.15",
+  "part": "Inclusió i circuit",
+  "t": "tria",
+  "q": "Amb quines tres paraules comproves si hi ha inclusió?",
+  "o": [
+   "Presència, participació i progrés",
+   "Presència, paciència i prevenció",
+   "Prevenció, detecció i derivació",
+   "Accés, adaptació i avaluació"
+  ],
+  "per": "Ser-hi, participar-hi i avançar. També serveixen per avaluar el programa del supòsit.",
+  "on": "objectius"
+ },
+ {
+  "id": "40.16",
+  "part": "Inclusió i circuit",
+  "t": "ordre",
+  "q": "Ordena el circuit de detecció i resposta.",
+  "o": [
+   "Observar",
+   "Ajustar l'aula",
+   "Parlar amb la família",
+   "Valorar (CDIAP o EAP)",
+   "Planificar",
+   "Revisar"
+  ],
+  "per": "L'aula s'ajusta abans que arribi cap informe, i la família hi és a tots els passos.",
+  "on": "el-circuit-de-lobservació-al-suport"
+ },
+ {
+  "id": "40.17",
+  "part": "Inclusió i circuit",
+  "t": "tria",
+  "q": "Per què el pas del 0-3 a I3 és el més delicat?",
+  "o": [
+   "Perquè poden canviar alhora centre, ràtio, equip i servei",
+   "Perquè el CDIAP deixa d'atendre els infants quan fan 3 anys",
+   "Perquè a I3 ja no s'hi poden aplicar mesures universals",
+   "Perquè la família deixa de participar en les decisions del centre"
+  ],
+  "per": "Per això convé una reunió de traspàs a la primavera amb família, escola, EAP i CDIAP.",
+  "on": "les-transicions-el-moment-més-fràgil"
+ },
+ {
+  "id": "40.18",
+  "part": "Norma: 0-3 i 3-6",
+  "t": "tria",
+  "q": "Quin decret ordena l'educació infantil de 0 a 6 anys?",
+  "o": [
+   "El Decret 21/2023",
+   "El Decret 150/2017",
+   "El Decret 261/2003",
+   "La Llei 12/2009"
+  ],
+  "per": "El Decret 150/2017 és el d'atenció a tot l'alumnat. El 261/2003 és el d'atenció precoç.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "40.19",
+  "part": "Norma: 0-3 i 3-6",
+  "t": "num",
+  "q": "En quants mesos com a màxim s'ha de fer el PI al segon cicle?",
+  "r": 2,
+  "tol": 0,
+  "u": "mesos",
+  "per": "Ho diu l'article 13 del Decret 150/2017. El coordina el tutor o tutora.",
+  "on": "el-0-3-i-el-3-6-no-funcionen-igual"
+ },
+ {
+  "id": "40.20",
+  "part": "Norma: 0-3 i 3-6",
+  "t": "tria",
+  "q": "Què passa amb el PI al 0-3?",
+  "o": [
+   "No és l'ordinari, però n'hi pot haver un o un document anàleg",
+   "És obligatori per a tots els infants amb alguna dificultat",
+   "Està prohibit, perquè el primer cicle no és obligatori",
+   "El fa el CDIAP, i l'escola bressol només hi dona el vistiplau"
+  ],
+  "per": "Decret 150/2017, art. 12.4. Aplicar-ho al 0-3 és una interpretació, i s'ha de dir així.",
+  "on": "el-0-3-i-el-3-6-no-funcionen-igual"
+ },
+ {
+  "id": "40.21",
+  "part": "Norma: 0-3 i 3-6",
+  "t": "num",
+  "q": "Quantes places per grup es reserven a les escoles bressol per al curs 2026-2027?",
+  "r": 1,
+  "tol": 0,
+  "u": "plaça",
+  "per": "A l'entrada al segon cicle n'hi ha una per a NEE i dues per motius socioeconòmics.",
+  "on": "recursos"
+ },
+ {
+  "id": "40.22",
+  "part": "Famílies i xarxa",
+  "t": "tria",
+  "q": "Quina diferència hi ha entre el CDIAP i l'EAP?",
+  "o": [
+   "El CDIAP tracta l'infant; l'EAP avalua i assessora l'escola",
+   "El CDIAP avalua i assessora l'escola; l'EAP tracta l'infant",
+   "El CDIAP és per a la salut mental; l'EAP, per als trastorns motors",
+   "El CDIAP és privat i de pagament; l'EAP és públic i gratuït a tot arreu"
+  ],
+  "per": "El CDIAP és de Drets Socials. L'EAP és un servei educatiu.",
+  "on": "altres-agents-i-treball-en-xarxa"
+ },
+ {
+  "id": "40.23",
+  "part": "Famílies i xarxa",
+  "t": "num",
+  "q": "Fins a quants anys atén el CDIAP?",
+  "r": 6,
+  "tol": 0,
+  "u": "anys",
+  "per": "Des de la concepció fins als 6 anys, i és gratuït.",
+  "on": "altres-agents-i-treball-en-xarxa"
+ },
+ {
+  "id": "40.24",
+  "part": "Famílies i xarxa",
+  "t": "ordre",
+  "q": "Ordena els passos d'una entrevista delicada amb una família.",
+  "o": [
+   "Dir què fa bé l'infant",
+   "Descriure els fets observats",
+   "Preguntar què veuen a casa",
+   "Proposar un pas concret",
+   "Acordar qui fa què i quan"
+  ],
+  "per": "Es comença pel que va bé i s'acaba amb un acord i una data.",
+  "on": "les-famílies"
+ },
+ {
+  "id": "40.25",
+  "part": "Famílies i xarxa",
+  "t": "tria",
+  "q": "Quin document guia l'atenció a un infant en un CRAE?",
+  "o": [
+   "El projecte educatiu individual",
+   "El pla de suport individualitzat",
+   "La carta de compromís educatiu",
+   "La programació general de l'aula"
+  ],
+  "per": "No hi ha PI escolar com a eix, sinó el projecte educatiu individual del centre residencial.",
+  "on": "fora-de-lescola-làmbit-no-formal-i-social"
+ },
+ {
+  "id": "40.26",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "L'Aya, de 27 mesos, no parla ni assenyala i a casa parlen amazic i àrab. Què conclous?",
+  "o": [
+   "La llengua nova no ho explica tot: cal ajustar i consultar",
+   "És el període de silenci: cal esperar fins que faci tres anys",
+   "Té TEA: cal demanar plaça en un centre d'educació especial",
+   "La família li ha de parlar català perquè no es confongui"
+  ],
+  "per": "Assenyalar i respondre al nom no depenen de l'idioma.",
+  "on": "dossier-cas-practic-breu-laya"
+ },
+ {
+  "id": "40.27",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "Quines tres peces té una bona justificació al supòsit?",
+  "o": [
+   "Dret, teoria i dades del cas",
+   "Objectius, activitats i recursos",
+   "Debilitats, amenaces i fortaleses",
+   "Qui, què i quan"
+  ],
+  "per": "I es tanca amb les conseqüències de no intervenir.",
+  "on": "un-cas-resolt-en-esquema-lescola-bressol-la-baldufa"
+ },
+ {
+  "id": "40.28",
+  "part": "Supòsit i aula",
+  "t": "tria",
+  "q": "El cas gira al voltant de les entrevistes amb famílies. On ubiques la SA?",
+  "o": [
+   "Al 0018, RA4",
+   "Al 0011, RA4",
+   "Al 0341, RA2",
+   "Al 0015, RA6"
+  ],
+  "per": "CA 4.3 i 4.10: guions d'entrevista i comunicació adaptada a la família.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]

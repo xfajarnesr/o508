@@ -13,13 +13,14 @@
 | 1 Introducció | La diversitat és la norma. El que canvia és la resposta del centre | 3 |
 | 2 Atenció a la diversitat | Barreres i suports, no dèficits. DUA i tres nivells de mesures | 4 |
 | 3 Factors de diversitat | Personals, familiars, socioculturals i del mateix centre. Interactuen | 5 |
-| 4 Necessitats més freqüents | Què s'observa i què es fa a l'aula. Detectar no és diagnosticar | 5 |
-| 5 De la integració a la inclusió | Objectius, recursos i circuit de detecció | 6 |
-| 6 Marc normatiu | Decret 150/2017 i Decret 21/2023. El 0-3 té regles pròpies | 8 |
-| 7 Famílies i altres agents | Família corresponsable. CDIAP, EAP i serveis socials | 9 |
-| 8 Cas pràctic | Aya, 27 mesos: llengua nova o senyal d'alerta? | 10 |
-| 9 Aplicació a l'aula de cicle | 0011 Didàctica de l'educació infantil, RA3 i RA4 | 10 |
-| 10 Conclusió i bibliografia | Frase de tancament i fonts | 11 |
+| 4 Necessitats més freqüents | Què s'observa, com es registra i què es fa. Detectar no és diagnosticar | 5 |
+| 5 De la integració a la inclusió | Objectius, recursos, circuit de detecció i transicions | 7 |
+| 6 Marc normatiu | Decret 150/2017 i Decret 21/2023. El 0-3 té regles pròpies | 9 |
+| 7 Famílies i altres agents | Família corresponsable. CDIAP, EAP, serveis socials i àmbit no formal | 10 |
+| 8 Cas pràctic | Aya, 27 mesos: llengua nova o senyal d'alerta? | 11 |
+| 9 Del tema al supòsit | Justifica, analitza, proposa i avalua. Un cas resolt en esquema | 12 |
+| 10 Aplicació a l'aula de cicle | 0011 Didàctica de l'educació infantil, RA3 i RA4 | 13 |
+| 11 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: de reconèixer la diversitat a respondre-hi en xarxa.](img/mapa_D.png){width=16.6cm}
 
@@ -142,6 +143,23 @@ Els senyals d'alerta no són un diagnòstic. Diuen que cal mirar millor i parlar
 **⚠ Dos errors oposats.** «Ja madurarà» endarrereix l'atenció. «Té autisme», dit per l'equip educatiu, és un diagnòstic que no ens correspon i pot trencar la confiança. La fórmula correcta: *«Hem observat això, en aquestes situacions. Què veieu a casa? Us proposem consultar-ho.»*
 :::
 
+## 4.4 Com s'observa: tècniques i instruments
+
+Una observació només serveix si es pot comparar. Abans de començar es decideix **què** es mira, **quan** i **qui** ho anota, i se separa el que es veu del que s'interpreta. «Ha plorat set minuts quan el pare ha marxat» és un fet. «Està massa enganxat al pare» és una opinió, i no hauria de sortir en cap registre.
+
+| Instrument | Quan fer-lo servir | Exemple |
+|---------------------|------------------------------------|----------------------------------------|
+| **Registre anecdòtic** | Passa un fet inesperat i significatiu | Primer cop que ofereix una joguina a un altre |
+| **Registre ABC** | Cal entendre per a què serveix una conducta | Què passa abans, què fa i què obté quan mossega |
+| **Llista de control** | Cal saber si una habilitat hi és o no | Assenyala, respon al nom, imita gestos |
+| **Escala d'estimació** | Interessa el grau o la freqüència | Menja sol: mai, amb ajuda, gairebé sempre |
+| **Registre de durada o freqüència** | Es vol comprovar si una mesura funciona | Minuts que triga a calmar-se cada matí |
+| **Entrevista amb la família** | Cal contrastar amb el que passa a casa | Quines paraules diu, com demana les coses |
+
+::: {custom-style="Memoria"}
+**◆ La regla 3-2-1 abans de parlar amb ningú:** **3** moments diferents del dia, **2** adults que hagin observat i **1** full escrit amb fets. Amb això es pot fer una entrevista seriosa i una derivació útil.
+:::
+
 # 5 · De la integració a la inclusió: objectius i recursos ★
 
 ::: {custom-style="Clau"}
@@ -184,6 +202,26 @@ El Departament reserva places a la preinscripció. Per al curs 2026-2027, **una 
 ![Circuit de detecció i resposta. La família hi és des del primer pas, no al final.](img/circuit_D.png){width=16.6cm}
 
 L'article 15.1 del Decret 150/2017 atribueix la detecció precoç a mestres, educadors i **tècnics d'educació infantil**, per mitjà de l'observació, en col·laboració amb l'EAP i en coordinació amb els equips d'atenció primerenca. És la base legal de la feina del nostre alumnat.
+
+## 5.5 Una mateixa rutina per a tothom: l'esmorzar
+
+Atendre la diversitat no vol dir preparar tres activitats diferents. Vol dir mirar una rutina que ja existeix i treure'n les barreres. L'esmorzar d'una aula de 2-3 anys n'és un bon exemple:
+
+| Infant | Barrera | Ajust | A qui més li va bé |
+|------------------------|--------------------------|-----------------------------|----------------------------|
+| **Té hipotonia** | La cadira no li dona estabilitat i el got li cau | Cadira amb suport als peus, got amb dues nanses, estora antilliscant | Als més petits del grup |
+| **Encara no parla** | Només s'ofereix parlant: «Què vols?» | Triar entre dos aliments reals o dues fotos, i esperar la resposta | A qui és tímid o va lent |
+| **Acaba d'arribar i no entén el català** | No sap què ve després ni què se li demana | Seqüència amb quatre fotos, gest i paraula sempre iguals, un aliment conegut | A tot el grup, que s'anticipa |
+
+L'objectiu educatiu és el mateix per a tots tres: participar en l'àpat amb la màxima autonomia. Canvia el suport, no l'expectativa. I l'última columna és la prova del disseny universal: un bon ajust gairebé sempre ajuda algú més.
+
+## 5.6 Les transicions, el moment més fràgil
+
+Un infant que va bé amb suports els pot perdre en un canvi d'aula. El Decret 150/2017 dedica l'article 16 a les transicions, i a l'infantil n'hi ha tres:
+
+- **De casa a l'escola.** Una familiarització gradual, amb la família a dins els primers dies i un adult de referència. Qui té més dificultats de regulació pot necessitar més dies, i això no és cap privilegi.
+- **D'un grup a un altre.** Visites prèvies a l'aula nova, un objecte conegut que l'acompanya i un full amb el que li funciona: com es calma, com demana, què evita.
+- **Del 0-3 a I3.** És la més delicada. Pot canviar tot alhora: centre, ràtio, equip i servei de referència. Convé fer una reunió de traspàs a la primavera amb la família, l'escola nova, l'EAP i el CDIAP.
 
 # 6 · Marc normatiu vigent a Catalunya ★
 
@@ -255,6 +293,18 @@ L'**EAP** assessora el centre, fa l'avaluació psicopedagògica i elabora l'info
 **⚠ No confonguis CDIAP i EAP.** El CDIAP depèn de Drets Socials i **tracta** l'infant. L'EAP és un servei educatiu i **assessora i avalua** per ajustar la resposta escolar.
 :::
 
+## 7.3 Fora de l'escola: l'àmbit no formal i social
+
+El títol parla de «centres d'atenció a la infància», i el tribunal pot preguntar què passa on no hi ha currículum. La mirada és la mateixa, però canvien el document i el marge d'acció:
+
+| Recurs | Què hi aporta | Com s'hi atén la diversitat |
+|-------------------|----------------------------------|---------------------------------------------|
+| **Ludoteca i espai familiar** | Joc, relació entre famílies i detecció informal | Joguines adaptades, estones de menys aforament, acollida en diverses llengües |
+| **Centre obert** | Suport diari fora de l'horari escolar a infants en situació de vulnerabilitat | Pla de treball compartit amb serveis socials i escola |
+| **CRAE i centre d'acolliment** | Protecció de l'infant separat de la família | Projecte educatiu individual, vincle estable amb un referent, atenció al trauma |
+
+En aquests recursos, la figura d'**Integració Social** hi té més pes: treballa hàbits, relació i vincle amb la xarxa, sempre dins d'un equip. El risc és treballar en paral·lel. Si l'escola fa servir fotos per anticipar els canvis i el centre obert no ho sap, l'infant ha d'aprendre dos sistemes.
+
 # 8 · Cas pràctic breu: l'Aya ★
 
 ::: {custom-style="Exemple"}
@@ -278,7 +328,57 @@ L'**EAP** assessora el centre, fa l'avaluació psicopedagògica i elabora l'info
 **★ El que demostra el cas:** la migració i un possible trastorn poden coincidir. No s'ha de fer passar una diferència cultural per un trastorn, ni amagar un senyal d'alerta darrere de la llengua.
 :::
 
-# 9 · Aplicació a l'aula de cicle ★
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+# 9 · Del tema al supòsit pràctic ★
+
+::: {custom-style="Clau"}
+**★ Per què aquest apartat:** al pràctic no es pot consultar res. Això és el que convé dur al cap, perquè serveix per a qualsevol cas de la família **infància 0-6** i per als d'**intervenció educativa** en un centre.
+:::
+
+![Cada verb de l'enunciat demana una peça diferent del tema.](img/suposit_D.png){width=16.6cm}
+
+## 9.1 Un cas resolt en esquema: l'escola bressol La Baldufa
+
+::: {custom-style="Exemple"}
+**Enunciat (inventat, amb el format del 2023).** Escola bressol municipal amb 61 infants, tres dels quals ocupen plaça de reserva. Les educadores diuen que «no donen l'abast». La programació és idèntica per a tothom i no hi ha cap espai tranquil. Amb les famílies només es parla «quan hi ha un problema». El CDIAP visita dos dels infants, però ningú no recull per escrit el que recomana. L'ajuntament demana un programa per millorar l'atenció a la diversitat.
+:::
+
+**Justifica.** *És un dret:* la Convenció de l'ONU (art. 24) i el Decret 150/2017 garanteixen l'atenció a tots els infants, no només als tres de reserva. *La teoria hi dona suport:* des del model ecològic, la dificultat surt de la relació entre l'infant i un context que no s'ajusta. *El cas ho mostra:* una programació «idèntica per a tothom» i converses només «quan hi ha un problema». Si no s'hi intervé, es detectarà tard, les famílies desconfiaran i l'equip es cremarà.
+
+**Analitza.**
+
+| | Negatiu | Positiu |
+|-----------|----------------------------------------|----------------------------------------|
+| **Intern** | Programació única, cap espai de calma, orientacions sense registrar, equip saturat | L'equip reconeix el problema, contacte diari amb les famílies |
+| **Extern** | Famílies que associen l'entrevista amb una mala notícia | El CDIAP ja hi va i l'ajuntament, que n'és titular, vol actuar |
+
+**Proposa.** Programa **«Una escola a mida»**. Objectiu general: *garantir la presència, la participació i el progrés de tots els infants de l'escola bressol.*
+
+| Eix | Objectiu operatiu | Actuacions | Indicador |
+|--------------|-------------------------------|----------------------------------------|-------------------------|
+| **Infants** | Revisar tres rutines amb DUA abans de Nadal | Seqüències visuals, triar entre dues opcions, racó de calma a cada aula | Infants que participen en cada rutina, amb quina ajuda |
+| **Equip** | Que tots els infants tinguin un registre d'observació per trimestre | Formació amb el CDIAP, full comú, mitja hora quinzenal per posar-ho en comú | Registres fets / previstos |
+| **Famílies** | Una entrevista inicial amb totes, no només quan hi ha dificultats | Guió compartit, intèrpret si cal, tarda de joc trimestral | % de famílies entrevistades |
+| **Xarxa** | Acords escrits amb el CDIAP després de cada visita | Referent a l'escola, full d'acords, traspàs a I3 | Acords aplicats a l'aula |
+
+**Avalua.** Inicial, amb una llista de barreres per aula. De procés, amb una revisió trimestral de l'equip. Final, comparant les tres paraules: qui és **present**, qui **participa** i qui **progressa**. Les famílies hi intervenen amb un qüestionari breu i els resultats tornen a l'ajuntament.
+
+## 9.2 On ubicar la situació d'aprenentatge
+
+| Si el cas posa el pes en… | Mòdul de la 508 | Per què |
+|--------------------------------|--------------------------------|--------------------------------------|
+| L'aula, els espais i les activitats | **0011**, RA4 o RA5 | CA 5.3: activitats per atendre la diversitat i compensar desigualtats |
+| Les famílies | **0018**, RA4 | CA 4.3 i 4.10: guions d'entrevista i comunicació adaptada |
+| El tècnic dins d'una escola | **0341**, RA2 (Integració Social) | CA 2.4: activitats de suport amb inclusió i individualització |
+
+::: {custom-style="Alerta"}
+**⚠ No barregis les dues diversitats.** Al cas, els infants de 0 a 6 anys: tres nivells de mesures, CDIAP, EAP. A la SA, el teu alumnat de cicle: DUA, suports i instruments variats. *«Els RA i els criteris d'avaluació es mantenen. Només una modificació curricular autoritzada, amb acreditació de la necessitat, pot alterar-los»* (Decret 284/2011, art. 15).
+:::
+
+# 10 · Aplicació a l'aula de cicle ★
 
 ::: {custom-style="Clau"}
 **★ On encaixa:** CFGS d'Educació Infantil, mòdul **0011 Didàctica de l'educació infantil**, **RA3** (estratègies metodològiques, CA 3.6 i 3.7) i **RA4** (recursos, espais i temps, CA 4.6 i 4.8).
@@ -286,7 +386,7 @@ L'**EAP** assessora el centre, fa l'avaluació psicopedagògica i elabora l'info
 
 El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenció als infants en risc social (RA4, CA 4.3, 4.4 i 4.10: guions, entrevistes i comunicació adaptada), al **0015** (RA6, CA 6.6: saber quan cal un altre professional) i, a Integració Social, al **0341** Suport a la intervenció educativa (RA1, CA 1.3 i 1.7, i RA2, CA 2.2 i 2.6).
 
-## 9.1 Situació d'aprenentatge: «Una aula on hi cap tothom»
+## 10.1 Situació d'aprenentatge: «Una aula on hi cap tothom»
 
 **Repte (12 hores, grup de 28):** una escola bressol de la zona demana que l'alumnat revisi una aula de 2-3 anys i proposi canvis perquè hi puguin participar tres infants amb necessitats diferents (motricitat, comunicació i llengua familiar).
 
@@ -304,7 +404,11 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 
 **Vincle amb l'empresa.** Durant l'estada, l'alumnat pot fer un registre d'observació d'una rutina, amb les dades anonimitzades i el permís de l'entitat.
 
-# 10 · Conclusió ★
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+# 11 · Conclusió ★
 
 ::: {custom-style="Clau"}
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
@@ -312,7 +416,7 @@ La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del p
 
 **Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (intervenció familiar) i 69 (el TIS als centres educatius).
 
-## 10.1 El que diu el temari antic i com s'ha de dir ara
+## 11.1 El que diu el temari antic i com s'ha de dir ara
 
 | El temari antic diu | Ara |
 |----------------------------------------|---------------------------------------------------|
@@ -323,7 +427,7 @@ La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del p
 | Definició de NEE de la LOE del 2006 | Definició amb «barreres» (LOMLOE, 2020) |
 | Adaptació curricular individualitzada | Mesures i suports, i PI |
 
-## 10.2 Bibliografia i fonts
+## 11.2 Bibliografia i fonts
 
 **Normativa:** la de l'apartat 6. Decret 150/2017 (DOGC 7477) i Decret 21/2023 (DOGC 8851). Resolució EDF/293/2026, de 6 de febrer.
 
