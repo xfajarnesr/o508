@@ -14,5 +14,9 @@
   "18": {
     "facil": {"general": 7.5, "ajust": 0, "nota": 7.5, "per": "El fil és molt clar i ple d'exemples quotidians: qui hi falta, qui decideix i qui té les claus. Costa retenir els números del Decret 267/2016 i què demana permís, i el perfil d'orientació hi ajuda poc."},
     "practic": {"nota": 8.5, "fam": ["E", "D", "A"], "per": "Resol sencer un programa d'animació cultural: diagnosi, eixos, calendari, pressupost i tràmits. També serveix per a comunitat i per a casos amb joves. No cobreix autonomia personal ni infància 0-6."}
+  },
+  "8": {
+    "facil": {"general": 7.5, "ajust": 0.5, "nota": 8, "per": "És terreny conegut per a una orientadora i el fil és curt: cos, entorn i què hi fem. Costa no confondre autors i anys, i retenir les edats legals i els articles de la LDOIA."},
+    "practic": {"nota": 8, "fam": ["A", "E"], "per": "Resol sencer un programa amb adolescents en un servei: urgència, eixos, pressupost i avaluació. També dona tècniques de taller i el guió de confidencialitat. L'esquelet del programa és al 62, i no serveix per a infància 0-6 ni per a dependència."}
   }
 }

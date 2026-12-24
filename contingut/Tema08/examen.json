@@ -1,0 +1,380 @@
+[
+ {
+  "id": "8.1",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Quina és la idea vertebradora del tema?",
+  "o": [
+   "La pubertat la fa el cos; l'adolescència, entre tots",
+   "La pubertat i l'adolescència són el mateix procés biològic",
+   "L'adolescència és una crisi que cal deixar passar",
+   "La família decideix sola com es viu la pubertat"
+  ],
+  "per": "El canvi físic és universal. Com es viu depèn del ritme, la cultura, la família i els adults.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "8.2",
+  "part": "Fil del tema",
+  "t": "ordre",
+  "q": "Posa en ordre les parts de l'exposició.",
+  "o": [
+   "Teories",
+   "Pubertat",
+   "Cultura i família",
+   "Implicacions",
+   "Normativa",
+   "Cas i aula de cicle"
+  ],
+  "per": "Primer s'explica l'etapa, després el cos i l'entorn, i al final què s'hi fa.",
+  "on": "el-tema-dun-cop-dull"
+ },
+ {
+  "id": "8.3",
+  "part": "Fil del tema",
+  "t": "num",
+  "q": "Quin percentatge d'adolescents d'11 a 18 anys de Catalunya creu que té el cos més o menys com cal?",
+  "r": 47.3,
+  "tol": 1,
+  "u": "%",
+  "per": "És de l'estudi HBSC 2022. El 30,9 % es veu gras.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "8.4",
+  "part": "Fil del tema",
+  "t": "tria",
+  "q": "Què queda per al tema 9?",
+  "o": [
+   "El pensament formal, la moral i les amistats",
+   "Els estils educatius i la confiança a casa",
+   "La imatge corporal i el ritme de maduració",
+   "Els ritus de pas i la pressió estètica"
+  ],
+  "per": "Aquí només s'apunten la cognició, la moral, la identitat a fons i les amistats.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "8.5",
+  "part": "Teories",
+  "t": "tria",
+  "q": "Quin dels tres termes descriu sobretot una condició social?",
+  "o": [
+   "Joventut",
+   "Pubertat",
+   "Menarquia",
+   "Adolescència primerenca"
+  ],
+  "per": "Depèn de la feina, l'habitatge i l'economia. La pubertat és biològica.",
+  "on": "tres-paraules-que-es-confonen"
+ },
+ {
+  "id": "8.6",
+  "part": "Teories",
+  "t": "num",
+  "q": "Quina era la taxa d'emancipació de 16 a 29 anys a Catalunya el 1r trimestre de 2026?",
+  "r": 18.7,
+  "tol": 0.5,
+  "u": "%",
+  "per": "El cos adult arriba aviat i la vida adulta arriba tard.",
+  "on": "tres-paraules-que-es-confonen"
+ },
+ {
+  "id": "8.7",
+  "part": "Teories",
+  "t": "tria",
+  "q": "Qui va descriure l'adolescència com a «tempesta i estrès»?",
+  "o": [
+   "Stanley Hall",
+   "Albert Bandura",
+   "Margaret Mead",
+   "Urie Bronfenbrenner"
+  ],
+  "per": "Ho atribuïa als canvis biològics (1904).",
+  "on": "quatre-mirades-teòriques"
+ },
+ {
+  "id": "8.8",
+  "part": "Teories",
+  "t": "tria",
+  "q": "Què és la moratòria d'Erikson?",
+  "o": [
+   "Un temps per provar rols abans de decidir",
+   "Un període sense normes ni responsabilitats",
+   "El retard de la pubertat respecte del grup",
+   "La pausa entre la infància i el primer amor"
+  ],
+  "per": "Vol dir oferir espais on provar i equivocar-se sense pagar-ho car.",
+  "on": "quatre-mirades-teòriques"
+ },
+ {
+  "id": "8.9",
+  "part": "Teories",
+  "t": "tria",
+  "q": "Quin autor veu l'adolescència com una continuació de la infància?",
+  "o": [
+   "Bandura",
+   "Hall",
+   "Freud",
+   "Piaget"
+  ],
+  "per": "S'aprèn observant models, i el que s'ha après abans prepara per a aquesta etapa.",
+  "on": "continuïtat-o-ruptura-hi-ha-tempesta"
+ },
+ {
+  "id": "8.10",
+  "part": "Teories",
+  "t": "tria",
+  "q": "Què diu Arnett sobre la tempesta?",
+  "o": [
+   "És més probable en aquesta etapa, però no inevitable",
+   "És universal i passa en totes les cultures",
+   "És un mite: no hi ha més conflicte que abans",
+   "És un efecte directe de les hormones sexuals"
+  ],
+  "per": "Conflictes, canvis d'humor i risc són més freqüents, però no tothom els viu.",
+  "on": "continuïtat-o-ruptura-hi-ha-tempesta"
+ },
+ {
+  "id": "8.11",
+  "part": "Pubertat i ritme",
+  "t": "ordre",
+  "q": "Ordena els canvis habituals en les noies.",
+  "o": [
+   "Inici del desenvolupament dels pits",
+   "Estirada de creixement",
+   "Primera regla"
+  ],
+  "per": "L'ordre és força estable. El moment varia molt.",
+  "on": "què-canvia-i-en-quin-ordre"
+ },
+ {
+  "id": "8.12",
+  "part": "Pubertat i ritme",
+  "t": "num",
+  "q": "Abans de quina edat es parla de pubertat precoç en els nois?",
+  "r": 9,
+  "tol": 0,
+  "u": "anys",
+  "per": "En les noies, abans dels 8 (AEP, 2019). Cal consultar pediatria.",
+  "on": "què-canvia-i-en-quin-ordre"
+ },
+ {
+  "id": "8.13",
+  "part": "Pubertat i ritme",
+  "t": "tria",
+  "q": "Què és l'audiència imaginària d'Elkind?",
+  "o": [
+   "La sensació que tothom et mira",
+   "La idea que a tu no et passarà res",
+   "El grup de seguidors a les xarxes",
+   "La necessitat de tenir intimitat a casa"
+  ],
+  "per": "La idea que a un mateix no li passarà res és la faula personal.",
+  "on": "conseqüències-psicològiques"
+ },
+ {
+  "id": "8.14",
+  "part": "Pubertat i ritme",
+  "t": "tria",
+  "q": "Entre els 15 i els 18 anys, qui està més satisfet amb la seva aparença?",
+  "o": [
+   "Els nois: 58,9 % davant del 34,7 % de les noies",
+   "Les noies: 58,9 % davant del 34,7 % dels nois",
+   "Nois i noies per igual, a l'entorn del 47 %",
+   "Ningú: no arriba al 20 % en cap dels dos sexes"
+  ],
+  "per": "Dades de l'HBSC 2022 a Catalunya.",
+  "on": "conseqüències-psicològiques"
+ },
+ {
+  "id": "8.15",
+  "part": "Pubertat i ritme",
+  "t": "tria",
+  "q": "Què va trobar la metaanàlisi del 2017 sobre la pubertat primerenca?",
+  "o": [
+   "Més dificultats psicològiques en tots dos sexes",
+   "Més dificultats, però només en les noies",
+   "Avantatges clars en els nois més alts",
+   "Cap relació amb el benestar psicològic posterior"
+  ],
+  "per": "Va reunir 101 estudis. Són associacions, no destins.",
+  "on": "el-ritme-anar-abans-o-després-que-el-grup"
+ },
+ {
+  "id": "8.16",
+  "part": "Pubertat i ritme",
+  "t": "tria",
+  "q": "Quines són les tres edats que cal distingir?",
+  "o": [
+   "Document, cos i experiència",
+   "Infància, pubertat i joventut",
+   "Família, institut i barri",
+   "Cronològica, mental i escolar"
+  ],
+  "per": "Els adults s'equivoquen quan en miren una i actuen com si fossin totes tres.",
+  "on": "el-ritme-anar-abans-o-després-que-el-grup"
+ },
+ {
+  "id": "8.17",
+  "part": "Cultura i família",
+  "t": "tria",
+  "q": "A Barcelona, quina és la primera causa de discriminació que declaren nois i noies?",
+  "o": [
+   "L'aspecte físic",
+   "L'origen de la família",
+   "L'orientació sexual",
+   "El barri on viuen"
+  ],
+  "per": "És de l'enquesta FRESC 2025.",
+  "on": "la-cultura-qui-decideix-què-vol-dir-ser-gran"
+ },
+ {
+  "id": "8.18",
+  "part": "Cultura i família",
+  "t": "tria",
+  "q": "Quin estil educatiu combina afecte alt i normes clares?",
+  "o": [
+   "Democràtic",
+   "Permissiu",
+   "Autoritari",
+   "Indiferent"
+  ],
+  "per": "En l'adolescència les normes es pacten, amb un nucli que no es negocia.",
+  "on": "la-família-afecte-normes-i-conversa"
+ },
+ {
+  "id": "8.19",
+  "part": "Cultura i família",
+  "t": "num",
+  "q": "Quin percentatge d'adolescents diu que la mare sap molt què fa a internet?",
+  "r": 34.2,
+  "tol": 1,
+  "u": "%",
+  "per": "En canvi, el 88,1 % diu que sap on és en sortir de classe (HBSC 2022).",
+  "on": "saber-què-fan-controlar-o-que-tho-expliquin"
+ },
+ {
+  "id": "8.20",
+  "part": "Cultura i família",
+  "t": "tria",
+  "q": "Segons Stattin i Kerr, quins pares saben més coses dels fills?",
+  "o": [
+   "Aquells a qui els fills les expliquen",
+   "Els que revisen el mòbil cada dia",
+   "Els que posen més normes i horaris",
+   "Aquells que parlen sovint amb l'institut"
+  ],
+  "per": "La pregunta útil és què passa a casa quan expliquen una cosa que no agrada.",
+  "on": "saber-què-fan-controlar-o-que-tho-expliquin"
+ },
+ {
+  "id": "8.21",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Quan convé començar a parlar de la pubertat amb el grup?",
+  "o": [
+   "A 5è i 6è de primària",
+   "A 3r i 4t d'ESO",
+   "Quan algú ho pregunta",
+   "Després de la primera regla"
+  ],
+  "per": "La informació ha d'arribar abans que el canvi.",
+  "on": "sis-criteris-per-a-qualsevol-programa"
+ },
+ {
+  "id": "8.22",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Quina tècnica serveix per localitzar un vestidor conflictiu?",
+  "o": [
+   "El mapa segur i insegur",
+   "El semàfor del consentiment",
+   "El pacte família-fill",
+   "Desmuntar una imatge"
+  ],
+  "per": "Cadascú marca on està bé i on no, i es discuteix el patró, no els noms.",
+  "on": "tècniques-que-es-poden-explicar-al-tribunal"
+ },
+ {
+  "id": "8.23",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Un adolescent demana secret abans de parlar. Què se li diu?",
+  "o": [
+   "Que queda entre nosaltres, menys si hi ha perill",
+   "Que tot el que digui quedarà entre nosaltres",
+   "Que els pares ho han de saber sempre tot",
+   "Que és millor que ho expliqui a la psicòloga del centre"
+  ],
+  "per": "Es diu al principi, i se li promet que serà el primer a saber-ho.",
+  "on": "confidencialitat-què-es-pot-prometre"
+ },
+ {
+  "id": "8.24",
+  "part": "Norma, casos i aula",
+  "t": "num",
+  "q": "Des de quina edat s'ha d'escoltar l'adolescent en tot cas, segons l'art. 7 de la LDOIA?",
+  "r": 12,
+  "tol": 0,
+  "u": "anys",
+  "per": "Abans també, segons la seva capacitat.",
+  "on": "les-edats-que-compten"
+ },
+ {
+  "id": "8.25",
+  "part": "Norma, casos i aula",
+  "t": "tria",
+  "q": "Què ha passat amb el projecte que pujava a 16 anys l'edat per a les xarxes?",
+  "o": [
+   "Va caducar en dissoldre's les Corts",
+   "És vigent des del maig de 2026",
+   "El va aprovar el Parlament de Catalunya",
+   "El va anul·lar el Tribunal Constitucional"
+  ],
+  "per": "Continua vigent l'edat de 14 anys per al consentiment de dades.",
+  "on": "les-edats-que-compten"
+ },
+ {
+  "id": "8.26",
+  "part": "Norma, casos i aula",
+  "t": "tria",
+  "q": "Què s'ha de demanar a la mare de la Noa?",
+  "o": [
+   "Que no li tregui el mòbil",
+   "Que li tregui el mòbil unes setmanes",
+   "Que parli amb els dos nois de 4t",
+   "Que l'apunti a un altre institut"
+  ],
+  "per": "Treure-l'hi seria castigar-la per haver demanat ajuda.",
+  "on": "dossier-cas-practic-breu-la-noa"
+ },
+ {
+  "id": "8.27",
+  "part": "Norma, casos i aula",
+  "t": "tria",
+  "q": "Al cas del Replà, què va abans del programa?",
+  "o": [
+   "Aturar el rànquing i protegir les sis noies",
+   "Fer una mediació entre els nois i les noies",
+   "Separar nois i noies a totes les activitats",
+   "Convocar una xerrada de sexualitat"
+  ],
+  "per": "És violència digital: es protegeix i es comunica el mateix dia.",
+  "on": "un-cas-resolt-en-esquema-el-replà"
+ },
+ {
+  "id": "8.28",
+  "part": "Norma, casos i aula",
+  "t": "tria",
+  "q": "A quin mòdul va la situació d'aprenentatge del tema?",
+  "o": [
+   "1130 Intervenció socioeducativa amb joves",
+   "1129 Informació juvenil",
+   "0016 Desenvolupament socioafectiu",
+   "0339 Atenció a les unitats de convivència"
+  ],
+  "per": "RA2 i RA4. Informació juvenil i Unitats de convivència no són de la 508, i el 0016 és de 0 a 6 anys.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
