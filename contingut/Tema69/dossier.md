@@ -181,7 +181,7 @@ L'article 9.4 diu que les mesures addicionals les apliquen els docents i el **pe
 **⚠ Mediació i assetjament no lliguen.** La mediació demana dues parts en igualtat i voluntàries. En un assetjament hi ha desequilibri de poder: s'activa el protocol, es protegeix qui el pateix i no se'ls asseu junts a «parlar-ho».
 :::
 
-Quatre d'aquestes tècniques es desenvolupen en altres temes: l'entrenament en habilitats socials (sis passos) i l'anàlisi funcional, al **tema 65**; el cercle restauratiu (cinc preguntes), al **tema 9**. El contracte s'explica al **tema 66**, amb el nom de contracte de contingències.
+Quatre d'aquestes tècniques es desenvolupen en altres temes: l'entrenament en habilitats socials (sis passos) i l'anàlisi funcional, al **tema 65**; el cercle restauratiu (cinc preguntes), al **tema 9**, i el contracte, al **tema 66**.
 
 ## 4.4 L'absentisme, pas a pas ★
 
@@ -299,7 +299,7 @@ Hi ha una excepció, i és important: davant d'indicis de violència o desprotec
 | **LEC** (Llei 12/2009) | Art. 108: els centres poden tenir professionals d'atenció educativa que complementen l'atenció a l'alumnat i donen suport al projecte educatiu |
 | **Decret 150/2017** | Xarxa amb serveis i ajuntaments (art. 4.5), CAD (art. 6.c), treball amb l'entorn (art. 6.h), personal d'atenció educativa (art. 9.4 i 10.3), UEC (art. 11.3), transicions (art. 16) |
 | **DOIGC 2026-2027** | *Personal d'administració i serveis i professionals d'atenció educativa*, apartat 3.4: funcions, jornada i pla de treball |
-| ***Alumnat amb dificultat de regulació de la conducta*** (curs 2026-2027) | Guia del Departament i el CRETDIC: primer, què comunica la conducta. La del 2024, amb Salut, tracta la contenció com un recurs excepcional (tema 66) |
+| ***Alumnat amb dificultat de regulació de la conducta*** (curs 2026-2027) | Guia del Departament: primer, què comunica la conducta (tema 66) |
 | **Resolució ENS/585/2017**, modificada per l'EDU/1753/2020 | Projecte de convivència del centre |
 | **Decret 279/2006** | Només la **mediació escolar** (art. 23 a 28). El règim disciplinari està derogat: per a faltes i sancions, LEC (art. 37) i Decret 102/2010 (vegeu el tema 9) |
 | **LDOIA** (Llei 14/2010) i **LOPIVI** (LO 8/2021) | Interès superior, protecció, deure de comunicar, coordinació de benestar i protocols |
@@ -436,7 +436,7 @@ L'escola compta faltes, notes i incidències. El TIS mira què hi ha entre una d
 
 **Normativa:** la de l'apartat 7, més el Decret 110/2025, de 3 de juny, de reestructuració del Departament de Drets Socials i Inclusió.
 
-**Documents del Departament:** *Personal d'administració i serveis i professionals d'atenció educativa* (10/06/2026) · *Convivència i clima escolar* (12/11/2025) · *Actuacions del centre* (10/06/2025) · *Alumnat amb dificultat de regulació de la conducta* (2026-2027), a través d'una ressenya · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
+**Documents del Departament:** *Personal d'administració i serveis i professionals d'atenció educativa* (10/06/2026) · *Convivència i clima escolar* (12/11/2025) · *Actuacions del centre* (10/06/2025) · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
 
 **Dades:** Equitat.org, *L'abandonament escolar prematur s'estanca a Catalunya el 2025* (28/01/2026, amb dades de l'EPA) i *Absentisme escolar: una fractura pendent a Catalunya* (29/09/2026) · Govern de la Generalitat, notes de premsa sobre l'acord del 9 de març de 2026 i sobre les dotacions d'escola inclusiva 2026-2027.
 
