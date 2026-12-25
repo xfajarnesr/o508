@@ -1,0 +1,387 @@
+[
+ {
+  "id": "66.1",
+  "part": "Fonaments",
+  "t": "tria",
+  "q": "Què pregunta la «validesa social» (Wolf, 1978)?",
+  "o": [
+   "Si l'objectiu i el procediment convencen la persona",
+   "Si la tècnica s'ha provat abans amb una mostra prou gran",
+   "Si la conducta canvia almenys un 50 % respecte de l'inici",
+   "Si els observadors compten el mateix nombre de conductes"
+  ],
+  "per": "No n'hi ha prou que la conducta canviï: ha de valer la pena per a la persona i el seu entorn.",
+  "on": "què-és-i-què-no-és"
+ },
+ {
+  "id": "66.2",
+  "part": "Fonaments",
+  "t": "tria",
+  "q": "Qui és el referent del condicionament operant?",
+  "o": [
+   "Skinner",
+   "Pavlov",
+   "Bandura",
+   "Meichenbaum"
+  ],
+  "per": "Aprenem per les conseqüències. Thorndike en va posar la base el 1898 i Skinner el va desenvolupar el 1938.",
+  "on": "quatre-maneres-daprendre-quatre-orientacions"
+ },
+ {
+  "id": "66.3",
+  "part": "Fonaments",
+  "t": "tria",
+  "q": "Et poses el cinturó, el xiulet calla i demà te'l poses abans. Què és?",
+  "o": [
+   "Reforç negatiu",
+   "Càstig negatiu",
+   "Reforç positiu",
+   "Càstig positiu"
+  ],
+  "per": "Es treu una molèstia i la conducta puja. Negatiu vol dir treure, i no pas dolent.",
+  "on": "reforç-i-càstig-el-quadre-que-més-es-confon"
+ },
+ {
+  "id": "66.4",
+  "part": "Fonaments",
+  "t": "tria",
+  "q": "Com se sap si un elogi és un reforç per a una persona?",
+  "o": [
+   "Mirant si després la conducta puja",
+   "Preguntant a l'equip si li agrada",
+   "Comprovant que somriu quan el rep",
+   "Consultant una llista de reforços"
+  ],
+  "per": "El reforç es defineix pel resultat. Un elogi en públic anima una persona i en fa fondre una altra.",
+  "on": "reforç-i-càstig-el-quadre-que-més-es-confon"
+ },
+ {
+  "id": "66.5",
+  "part": "Fonaments",
+  "t": "tria",
+  "q": "Què diu la Llei 4/2023 sobre les teràpies per canviar l'orientació sexual?",
+  "o": [
+   "Són prohibides, també amb consentiment",
+   "Són legals si la persona les demana",
+   "Només es prohibeixen en menors d'edat",
+   "Cal una autorització del jutge"
+  ],
+  "per": "Article 17. Que una tècnica funcioni no vol dir que s'hagi de fer.",
+  "on": "una-història-que-cal-conèixer"
+ },
+ {
+  "id": "66.6",
+  "part": "Mirar i mesurar",
+  "t": "tria",
+  "q": "Quina d'aquestes conductes està ben descrita?",
+  "o": [
+   "Deixa la roba a terra quan es canvia",
+   "És força desordenat i poc curós",
+   "Té una actitud negativa a casa",
+   "No es responsabilitza de les coses"
+  ],
+  "per": "Està ben descrita si dues persones que no s'han parlat compten el mateix.",
+  "on": "descriure-i-comptar"
+ },
+ {
+  "id": "66.7",
+  "part": "Mirar i mesurar",
+  "t": "tria",
+  "q": "Vols saber quant triga en Pau a llevar-se des que sona l'alarma. Què mesures?",
+  "o": [
+   "La latència",
+   "La freqüència",
+   "La intensitat",
+   "El nivell d'ajuda"
+  ],
+  "per": "La latència és el temps que passa fins que la conducta comença.",
+  "on": "descriure-i-comptar"
+ },
+ {
+  "id": "66.8",
+  "part": "Mirar i mesurar",
+  "t": "num",
+  "q": "Quin percentatge d'autolesions servia per escapar d'una demanda (Iwata i altres, 1994)?",
+  "r": 38,
+  "tol": 2,
+  "u": "%",
+  "per": "Era el motiu més freqüent dels 152 casos. Atenció o objectes i sensació, un 26 % cadascun.",
+  "on": "saber-per-a-què-serveix"
+ },
+ {
+  "id": "66.9",
+  "part": "Mirar i mesurar",
+  "t": "tria",
+  "q": "Una noia llança el full per no fer l'exercici i l'envien al passadís. Què passarà?",
+  "o": [
+   "El llançarà més, perquè ha aconseguit escapar",
+   "El llançarà menys, perquè ha perdut l'atenció",
+   "Res, perquè el passadís no és cap conseqüència",
+   "Demanarà ajuda, perquè ha entès la norma"
+  ],
+  "per": "Si la funció és escapar, treure-la de classe és reforçar-la.",
+  "on": "saber-per-a-què-serveix"
+ },
+ {
+  "id": "66.10",
+  "part": "Ensenyar i mantenir",
+  "t": "ordre",
+  "q": "Una dona fa mesos que no surt. Ordena les aproximacions successives.",
+  "o": [
+   "Obrir la finestra i quedar-s'hi una estona",
+   "Obrir la porta del pis",
+   "Baixar a buscar el correu amb algú",
+   "Baixar-hi sola"
+  ],
+  "per": "Es reforça cada pas que s'acosta a la meta, i se'n demana un més quan l'anterior és segur.",
+  "on": "fer-aparèixer-una-conducta-que-encara-no-hi-és"
+ },
+ {
+  "id": "66.11",
+  "part": "Ensenyar i mantenir",
+  "t": "tria",
+  "q": "Quina diferència hi ha entre desvaniment i extinció?",
+  "o": [
+   "Un retira l'ajuda i l'altra, el reforç",
+   "Un retira el reforç i l'altra, l'ajuda",
+   "Un és per a infants i l'altra, per a adults",
+   "Cap: són dos noms de la mateixa tècnica"
+  ],
+  "per": "El temari antic ho barreja. Desvanir serveix per ensenyar i extingir, per reduir.",
+  "on": "fer-aparèixer-una-conducta-que-encara-no-hi-és"
+ },
+ {
+  "id": "66.12",
+  "part": "Ensenyar i mantenir",
+  "t": "tria",
+  "q": "Què vol dir la L de reforç «CLAR»?",
+  "o": [
+   "Lligat a la conducta i immediat",
+   "Llarg, perquè duri tot el dia",
+   "Limitat a un cop per setmana",
+   "Lliure, per a tot el grup igual"
+  ],
+  "per": "Concret, lligat, adequat i retirable. Arriba de seguida, i només si ho ha fet.",
+  "on": "el-reforç-ben-donat"
+ },
+ {
+  "id": "66.13",
+  "part": "Ensenyar i mantenir",
+  "t": "tria",
+  "q": "Quan una conducta ja és estable, com convé reforçar-la?",
+  "o": [
+   "De tant en tant",
+   "Cada vegada",
+   "Mai més",
+   "Amb un premi més gran"
+  ],
+  "per": "El reforç intermitent la fa més resistent. Cada vegada, només al principi.",
+  "on": "el-reforç-ben-donat"
+ },
+ {
+  "id": "66.14",
+  "part": "Ensenyar i mantenir",
+  "t": "num",
+  "q": "Quants estudis reuneix la metaanàlisi de Deci, Koestner i Ryan sobre premis i motivació?",
+  "r": 128,
+  "tol": 0,
+  "u": "estudis",
+  "per": "Els premis materials i esperats redueixen l'interès pel que ja agradava. El comentari positiu l'augmenta.",
+  "on": "el-reforç-ben-donat"
+ },
+ {
+  "id": "66.15",
+  "part": "Ensenyar i mantenir",
+  "t": "tria",
+  "q": "Segons Soares i altres (2016), què aporta treure punts en una economia de fitxes?",
+  "o": [
+   "Cap avantatge",
+   "El doble d'efecte",
+   "Millora només en adults",
+   "Més durada del canvi"
+  ],
+  "per": "Les fitxes van tenir efectes grans en 28 estudis, i treure punts no hi afegia res.",
+  "on": "contracte-de-contingències-i-economia-de-fitxes"
+ },
+ {
+  "id": "66.16",
+  "part": "Ensenyar i mantenir",
+  "t": "num",
+  "q": "Quants dies de mitjana va costar convertir una acció diària en hàbit (Lally, 2010)?",
+  "r": 66,
+  "tol": 0,
+  "u": "dies",
+  "per": "El marge és molt ample: de 18 a 254 dies. Coincideix amb el número del tema.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "66.17",
+  "part": "Ensenyar i mantenir",
+  "t": "tria",
+  "q": "Quin d'aquests és un bon pla «si…, llavors…»?",
+  "o": [
+   "Si no ho entenc, llavors aixeco la mà i ho dic",
+   "Si m'esforço una mica més, llavors tot anirà millor",
+   "Si no ho fas, llavors et quedes sense pati",
+   "Si tinc un bon dia, llavors ho provaré"
+  ],
+  "per": "Lliga una situació concreta amb una acció concreta de la mateixa persona.",
+  "on": "autocontrol-quan-la-tècnica-passa-a-mans-de-la-persona"
+ },
+ {
+  "id": "66.18",
+  "part": "Reduir conductes",
+  "t": "ordre",
+  "q": "Ordena l'escala de menys a més restrictiu.",
+  "o": [
+   "Canviar el que passa abans",
+   "Reforçar una alternativa",
+   "Extinció",
+   "Perdre una cosa guanyada"
+  ],
+  "per": "Es comença per baix. Dolor, por, privació i subjeccions queden fora del nostre abast.",
+  "on": "dossier-tecniques-per-reduir-conductes"
+ },
+ {
+  "id": "66.19",
+  "part": "Reduir conductes",
+  "t": "tria",
+  "q": "Què és l'esclat d'extinció?",
+  "o": [
+   "La conducta puja de cop abans de baixar",
+   "La conducta torna al cap d'uns mesos",
+   "La persona perd l'interès pel reforç",
+   "L'equip deixa d'aplicar el pla pactat"
+  ],
+  "per": "Va passar, o va augmentar l'agressivitat, en gairebé la meitat dels 41 casos de Lerman (1999).",
+  "on": "dossier-tecniques-per-reduir-conductes"
+ },
+ {
+  "id": "66.20",
+  "part": "Reduir conductes",
+  "t": "tria",
+  "q": "En quin cas no s'ha de fer mai una extinció?",
+  "o": [
+   "Quan la conducta és perillosa",
+   "Quan busca l'atenció de l'equip",
+   "Quan fa temps que dura",
+   "Quan ja s'ensenya una alternativa"
+  ],
+  "per": "Ni amb conductes de risc ni amb qui demana ajuda de debò. S'ignora la conducta, i no la persona.",
+  "on": "dossier-tecniques-per-reduir-conductes"
+ },
+ {
+  "id": "66.21",
+  "part": "Pautes i normes",
+  "t": "ordre",
+  "q": "Ordena aquests passos del pla.",
+  "o": [
+   "Triar la conducta amb la persona",
+   "Descriure-la amb un verb",
+   "Comptar-la sense tocar res",
+   "Entendre per a què serveix",
+   "Ensenyar i reforçar",
+   "Retirar i estendre"
+  ],
+  "per": "Els que més s'obliden són el primer i l'últim.",
+  "on": "el-pla-en-vuit-passos"
+ },
+ {
+  "id": "66.22",
+  "part": "Pautes i normes",
+  "t": "tria",
+  "q": "Quin error van criticar Stokes i Baer (1977)?",
+  "o": [
+   "Entrenar i esperar que surti sol a tot arreu",
+   "Reforçar cada resposta des del primer dia",
+   "Fer servir models massa semblants a la persona",
+   "Mesurar la conducta abans de començar el pla"
+  ],
+  "per": "La generalització s'ha de preparar: lloc real, persones diferents i suports que viatgin.",
+  "on": "que-duri-i-que-serveixi-a-fora"
+ },
+ {
+  "id": "66.23",
+  "part": "Pautes i normes",
+  "t": "tria",
+  "q": "Quina d'aquestes coses es pot fer servir com a reforç extra?",
+  "o": [
+   "Triar la música del taller",
+   "Trucar a la família",
+   "Sortir el cap de setmana",
+   "Repetir plat a l'hora de dinar"
+  ],
+  "per": "Menjar, sortir, trucar, dormir i relacionar-se són drets, i no es guanyen amb punts.",
+  "on": "la-prova-del-vidre"
+ },
+ {
+  "id": "66.24",
+  "part": "Pautes i normes",
+  "t": "tria",
+  "q": "Quan admet una subjecció l'article 14.6 de la Llei 39/2006?",
+  "o": [
+   "En una urgència vital, sense cap alternativa",
+   "Quan la família signa un consentiment general",
+   "Si falta personal en un torn de nit",
+   "Sempre que consti al reglament del centre"
+  ],
+  "per": "Mínim temps i intensitat, prescripció i consentiment cas per cas. Els genèrics no valen.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "66.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "En el cas d'en Ferran, quin era el reforç de debò?",
+  "o": [
+   "La conversa amb l'educadora",
+   "L'estrella daurada",
+   "El sopar triat del divendres",
+   "L'habitació endreçada"
+  ],
+  "per": "Les estrelles van continuar i ell va parar. L'equip no sabia què estava reforçant.",
+  "on": "dossier-cas-practic-breu-en-ferran-i-les-estrell"
+ },
+ {
+  "id": "66.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A Les Moreres, qui es manté en verd amb més facilitat?",
+  "o": [
+   "Qui no fa res",
+   "Qui demana ajuda",
+   "Qui ajuda els altres",
+   "Qui prova coses noves"
+  ],
+  "per": "El semàfor només marca errors. Per això ensenya a quedar-se quiet i a esperar la indicació.",
+  "on": "un-cas-resolt-en-esquema-el-semàfor-de-les-moreres"
+ },
+ {
+  "id": "66.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin RA dels mòduls 508 anomena la modificació de conducta?",
+  "o": [
+   "0016, RA5 (Educació Infantil)",
+   "0342, RA1 (Integració Social)",
+   "0337, RA1 (Integració Social)",
+   "0212, RA3 (Dependència)"
+  ],
+  "per": "El 0213 també en parla, però és de la 625. Per a l'autonomia, el lloc és el 0342.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ },
+ {
+  "id": "66.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què no s'avalua a la SA «Quatre setmanes amb mi»?",
+  "o": [
+   "Si l'hàbit s'ha aconseguit",
+   "Si el full de registre és clar",
+   "Si la tècnica està justificada",
+   "Si els passos estan ordenats"
+  ],
+  "per": "Un pla ben fet pot sortir malament. S'avalua el disseny, el registre i la justificació.",
+  "on": "situació-daprenentatge-quatre-setmanes-amb-mi"
+ }
+]
