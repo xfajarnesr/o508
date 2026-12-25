@@ -1,0 +1,388 @@
+[
+ {
+  "id": "6.1",
+  "part": "Què és un grup",
+  "t": "tria",
+  "q": "En un taller, dotze persones parlen només amb la monitora. Què tenim?",
+  "o": [
+   "Dotze parelles amb una persona en comú",
+   "Un grup petit amb un lideratge molt clar",
+   "Un grup secundari en fase de rendiment",
+   "Un grup de referència amb molta cohesió"
+  ],
+  "per": "Falta el tracte entre ells. Si la monitora falta, no queda res.",
+  "on": "què-fa-que-siguin-un-grup"
+ },
+ {
+  "id": "6.2",
+  "part": "Què és un grup",
+  "t": "tria",
+  "q": "Quina de les quatre portes d'entrada a un grup es pot construir més fàcilment des de la feina professional?",
+  "o": [
+   "Els interessos, amb un encàrrec real",
+   "L'afinitat, ajuntant qui ja s'assembla",
+   "L'entorn, perquè cadascú triï on seu",
+   "La simpatia, amb jocs de presentació"
+  ],
+  "per": "Afinitat i entorn són automàtiques. Una meta comuna es pot crear.",
+  "on": "les-quatre-portes"
+ },
+ {
+  "id": "6.3",
+  "part": "Què és un grup",
+  "t": "tria",
+  "q": "Què va trobar la metaanàlisi de Hartgerink (2015) sobre quedar exclòs d'un joc?",
+  "o": [
+   "Un efecte gran i semblant en edats i països",
+   "Un efecte petit que només es veu en infants",
+   "Un efecte gran, però només entre les noies",
+   "Cap efecte quan els altres són desconeguts"
+  ],
+  "per": "120 estudis i 11.869 persones, amb un simple joc de pilota per ordinador.",
+  "on": "quedar-sen-fora"
+ },
+ {
+  "id": "6.4",
+  "part": "Què és un grup",
+  "t": "tria",
+  "q": "Arriba algú nou a un grup que ja funciona. Què fas el primer dia?",
+  "o": [
+   "Li dono una tasca petita i una parella d'acollida",
+   "Li demano que es presenti dret davant de tothom",
+   "El deixo mirar unes setmanes sense dir-li res",
+   "L'assec al meu costat fins que agafi confiança"
+  ],
+  "per": "Que l'aculli algú del grup, i que es presentin primer els que ja hi són.",
+  "on": "com-sentra-en-un-grup-que-ja-existeix"
+ },
+ {
+  "id": "6.5",
+  "part": "Estructura i fases",
+  "t": "ordre",
+  "q": "Ordena les cinc fases de Tuckman i Jensen.",
+  "o": [
+   "Formació: arribar",
+   "Conflicte: xocar",
+   "Normes: acordar",
+   "Rendiment: fer",
+   "Comiat: acomiadar-se"
+  ],
+  "per": "Orienten i no obliguen. No tots els estudis hi trobaven conflicte.",
+  "on": "la-dinàmica-interna-cinc-fases"
+ },
+ {
+  "id": "6.6",
+  "part": "Estructura i fases",
+  "t": "num",
+  "q": "Quants articles va revisar Tuckman el 1965?",
+  "r": 50,
+  "tol": 0,
+  "u": "articles",
+  "per": "En va treure quatre fases. El comiat s'hi va afegir el 1977.",
+  "on": "la-dinàmica-interna-cinc-fases"
+ },
+ {
+  "id": "6.7",
+  "part": "Estructura i fases",
+  "t": "num",
+  "q": "Fins a quantes persones té el grup que Wheelan (2009) va trobar més productiu, a partir de 3?",
+  "r": 8,
+  "tol": 0,
+  "u": "persones",
+  "per": "De 3 a 8 persones, davant de 9 o més, en 329 grups de treball dels Estats Units.",
+  "on": "tipus-de-grups"
+ },
+ {
+  "id": "6.8",
+  "part": "Estructura i fases",
+  "t": "tria",
+  "q": "El grup es queixa i posa a prova qui condueix. Què necessita?",
+  "o": [
+   "Fermesa tranquil·la i una manera de decidir",
+   "Més control, i que decideixi el professional",
+   "Una estona de jocs per oblidar el desacord",
+   "Que el professional s'aparti i els deixi sols"
+  ],
+  "per": "És la segona fase. L'error típic és espantar-se i manar més, o amagar-ho.",
+  "on": "la-dinàmica-interna-cinc-fases"
+ },
+ {
+  "id": "6.9",
+  "part": "Estructura i fases",
+  "t": "tria",
+  "q": "Quan desapareix la ganduleria social?",
+  "o": [
+   "Quan cada peça és única i es veu",
+   "Quan el grup passa de deu persones",
+   "Quan tothom fa la mateixa feina",
+   "Quan ningú no avalua el resultat"
+  ],
+  "per": "Karau i Williams (1993), 78 estudis. «Feu-ho entre tots» vol dir ningú.",
+  "on": "tres-forces-que-no-es-veuen"
+ },
+ {
+  "id": "6.10",
+  "part": "Estructura i fases",
+  "t": "tria",
+  "q": "A les reunions, quina informació costa més que surti?",
+  "o": [
+   "La que només sap una persona",
+   "La que ja coneix tot l'equip",
+   "La que és escrita a l'expedient",
+   "La que diu qui coordina"
+  ],
+  "per": "Els grups parlen del que ja saben tots (Lu i altres, 2012). Cal preguntar què no s'ha dit.",
+  "on": "tres-forces-que-no-es-veuen"
+ },
+ {
+  "id": "6.11",
+  "part": "Rols i lideratge",
+  "t": "tria",
+  "q": "Què és un rol de manteniment?",
+  "o": [
+   "Fer parlar qui calla i posar pau",
+   "Resumir i controlar el temps",
+   "Bloquejar o buscar protagonisme",
+   "Donar dades i proposar opcions"
+  ],
+  "per": "Benne i Sheats: de tasca, de manteniment i individuals.",
+  "on": "tres-famílies-de-rols"
+ },
+ {
+  "id": "6.12",
+  "part": "Rols i lideratge",
+  "t": "tria",
+  "q": "Què passa sovint si es canvia de grup el boc expiatori i no es fa res més?",
+  "o": [
+   "Al cap d'un temps n'hi ha un altre",
+   "El grup original millora per sempre",
+   "El grup es dissol en poques setmanes",
+   "Ell passa a ser el líder del grup nou"
+  ],
+  "per": "El paper serveix al grup per mantenir-se unit. Cal treballar amb el grup.",
+  "on": "els-papers-difícils"
+ },
+ {
+  "id": "6.13",
+  "part": "Rols i lideratge",
+  "t": "tria",
+  "q": "Algú del grup no parla mai. Quina és la millor resposta?",
+  "o": [
+   "Que tothom escrigui abans de parlar",
+   "Preguntar-li de cop què en pensa",
+   "Dir-li que participar és obligatori",
+   "No fer-ne cas, perquè ja parlarà"
+  ],
+  "per": "Escriure i parlar en parelles baixa el risc. Preguntar de cop, l'augmenta.",
+  "on": "els-papers-difícils"
+ },
+ {
+  "id": "6.14",
+  "part": "Rols i lideratge",
+  "t": "tria",
+  "q": "A l'estudi de Lewin, Lippitt i White, què passava amb el líder autoritari?",
+  "o": [
+   "Treballaven si l'adult era a la sala",
+   "Continuaven treballant sense l'adult",
+   "Era l'estil preferit de tots els nens",
+   "La feina quedava sempre sense fer"
+  ],
+  "per": "Amb el democràtic continuaven sense l'adult. Eren quatre clubs de cinc nens.",
+  "on": "tipus-de-lideratge"
+ },
+ {
+  "id": "6.15",
+  "part": "Rols i lideratge",
+  "t": "tria",
+  "q": "Segons «la prova del dia que faltes», quan és ja un grup?",
+  "o": [
+   "Quan ho fan sense tu i t'ho expliquen",
+   "Quan s'anul·la i esperen que tornis",
+   "Quan et truquen per saber què han de fer",
+   "Quan busquen una persona que et substitueixi"
+  ],
+  "per": "El millor lideratge professional es va fent prescindible.",
+  "on": "tipus-de-lideratge"
+ },
+ {
+  "id": "6.16",
+  "part": "Conflictes i normes",
+  "t": "tria",
+  "q": "«Sempre em toca plegar a mi.» Quin tipus de conflicte és?",
+  "o": [
+   "De procés",
+   "De tasca",
+   "De valors",
+   "De relació"
+  ],
+  "per": "És de qui fa què. Es resol repartint de nou, per escrit i amb torns.",
+  "on": "de-què-discuteixen-de-debò"
+ },
+ {
+  "id": "6.17",
+  "part": "Conflictes i normes",
+  "t": "tria",
+  "q": "Quins conflictes fan mal de manera estable, segons De Wit (2012)?",
+  "o": [
+   "Els de procés i els de relació",
+   "Els de tasca i els de procés",
+   "Només els que són de tasca",
+   "Tots per igual, sense excepció"
+  ],
+  "per": "116 estudis i 8.880 grups. Els de tasca, de mitjana, ni bo ni dolent.",
+  "on": "de-què-discuteixen-de-debò"
+ },
+ {
+  "id": "6.18",
+  "part": "Conflictes i normes",
+  "t": "ordre",
+  "q": "Ordena els passos de la conversa a tres.",
+  "o": [
+   "Parlar amb cadascú per separat",
+   "Dir el marc: escoltar i no respondre",
+   "El fet, sense adjectius",
+   "L'efecte que va tenir",
+   "De la queixa a la petició",
+   "L'acord, amb data"
+  ],
+  "per": "El pas que ho desencalla és passar de la queixa a la petició.",
+  "on": "una-tècnica-la-conversa-a-tres"
+ },
+ {
+  "id": "6.19",
+  "part": "Conflictes i normes",
+  "t": "tria",
+  "q": "Quan s'ha d'interrompre una mediació, segons la Llei 15/2009?",
+  "o": [
+   "Si no hi ha igualtat de poder",
+   "Si les parts són de cultures diferents",
+   "Si el conflicte és en una associació",
+   "Si una part arriba amb una proposta"
+  ],
+  "per": "Article 6.1. Les associacions i la coexistència de cultures sí que hi entren (2.2).",
+  "on": "mediació-i-quan-no-sen-pot-fer"
+ },
+ {
+  "id": "6.20",
+  "part": "Conflictes i normes",
+  "t": "tria",
+  "q": "Què demana l'article 3 de la Llei 15/2009 per ser persona mediadora?",
+  "o": [
+   "Títol universitari i formació específica",
+   "Un cicle superior de la família social",
+   "Deu anys d'experiència amb grups",
+   "El vistiplau de l'ajuntament del municipi"
+  ],
+  "per": "La tècnica en integració social aplica tècniques de mediació i deriva si cal.",
+  "on": "mediació-i-quan-no-sen-pot-fer"
+ },
+ {
+  "id": "6.21",
+  "part": "Tècniques i observació",
+  "t": "tria",
+  "q": "Com funciona millor una pluja d'idees?",
+  "o": [
+   "Primer per escrit, després en comú",
+   "En veu alta i amb el grup sencer",
+   "Amb qui coordina parlant primer",
+   "Amb un grup tan gran com es pugui"
+  ],
+  "per": "En veu alta en surten menys i de menys qualitat (Mullen i altres, 1991).",
+  "on": "quina-tècnica-en-quina-fase"
+ },
+ {
+  "id": "6.22",
+  "part": "Tècniques i observació",
+  "t": "num",
+  "q": "Quant millora el rendiment, aproximadament, amb una revisió de la feina feta en equip (Tannenbaum i Cerasoli, 2013)?",
+  "r": 25,
+  "tol": 2,
+  "u": "%",
+  "per": "46 mostres i 2.136 persones, sobretot equips professionals.",
+  "on": "pas-a-pas-la-revisió-de-deu-minuts"
+ },
+ {
+  "id": "6.23",
+  "part": "Tècniques i observació",
+  "t": "ordre",
+  "q": "Ordena les quatre preguntes de la revisió de deu minuts.",
+  "o": [
+   "Què volíem fer?",
+   "Què ha passat?",
+   "Per què ha anat així?",
+   "Què farem igual i què canviarem?"
+  ],
+  "per": "Dempeus, en rotllana, i qui coordina parla l'últim.",
+  "on": "pas-a-pas-la-revisió-de-deu-minuts"
+ },
+ {
+  "id": "6.24",
+  "part": "Tècniques i observació",
+  "t": "tria",
+  "q": "Què no s'ha de fer mai amb un sociograma?",
+  "o": [
+   "Ensenyar-lo al grup",
+   "Fer dues preguntes concretes",
+   "Comptar eleccions recíproques",
+   "Fer-lo servir per fer equips"
+  ],
+  "per": "Ni «sense noms»: tothom sap qui és el cercle sol.",
+  "on": "el-sociograma-amb-cura"
+ },
+ {
+  "id": "6.25",
+  "part": "Tècniques i observació",
+  "t": "tria",
+  "q": "Quina frase va bé en un registre de grup?",
+  "o": [
+   "En deu minuts han parlat quatre persones d'onze",
+   "Avui el grup ha estat apàtic i poc participatiu",
+   "L'Anna és una líder negativa que ho bloqueja tot",
+   "En general hi ha hagut força mal ambient de grup"
+  ],
+  "per": "Un fet es pot comprovar el mes que ve. Un adjectiu només es pot repetir.",
+  "on": "el-sociograma-amb-cura"
+ },
+ {
+  "id": "6.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Al cas del teatre, què haurien canviat la Queta i en Dídac?",
+  "o": [
+   "Parlar abans a soles amb l'Anselm",
+   "Triar ells l'obra i els personatges",
+   "Fer la decisió per votació secreta",
+   "Demanar a la Farida que llegís ella"
+  ],
+  "per": "Tornarien a dedicar una sessió al desacord. Però l'Anselm hi perdia el seu lloc.",
+  "on": "dossier-cas-practic-breu-la-setmana-cinc"
+ },
+ {
+  "id": "6.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per on es comença a l'Hort de la Sèquia, després d'escoltar tothom?",
+  "o": [
+   "Pel calendari del reg",
+   "Per un joc de confiança",
+   "Per treure els cadenats",
+   "Per triar un president"
+  ],
+  "per": "L'aigua és l'única cosa que necessiten tots divuit.",
+  "on": "un-cas-resolt-en-esquema-lhort-de-la-sèquia"
+ },
+ {
+  "id": "6.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin d'aquests mòduls és de la 508?",
+  "o": [
+   "0017 Habilitats socials",
+   "Mediació comunitària",
+   "1123 Activitats d'oci",
+   "0213 Suport psicosocial"
+  ],
+  "per": "RA2, grups, RA4, conflictes, i RA5, avaluació. Els altres tres són de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
