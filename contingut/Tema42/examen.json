@@ -1,0 +1,386 @@
+[
+ {
+  "id": "42.1",
+  "part": "Hàbits i edats",
+  "t": "tria",
+  "q": "Què distingeix un hàbit d'una rutina?",
+  "o": [
+   "Surt sol, també sense l'adult",
+   "Es fa sempre a la mateixa hora",
+   "L'organitza l'equip educatiu",
+   "Es treballa en grup i en ordre"
+  ],
+  "per": "La rutina la posa l'adult. L'hàbit se l'ha fet seu l'infant.",
+  "on": "tres-paraules-que-es-confonen"
+ },
+ {
+  "id": "42.2",
+  "part": "Hàbits i edats",
+  "t": "ordre",
+  "q": "Ordena aquestes fites, de més petit a més gran.",
+  "o": [
+   "Menja amb cullera",
+   "Es treu una jaqueta oberta",
+   "Es posa la jaqueta",
+   "Descorda botons",
+   "Corda botons"
+  ],
+  "per": "Dos anys, dos i mig, tres, quatre i cinc, segons els CDC. Les assoleixen almenys tres de cada quatre infants.",
+  "on": "els-dos-blocs-i-què-sespera-a-cada-edat"
+ },
+ {
+  "id": "42.3",
+  "part": "Hàbits i edats",
+  "t": "tria",
+  "q": "Un infant de dos anys no vol compartir la pala. Com ho llegeixes?",
+  "o": [
+   "És el que toca: encara juga al costat dels altres",
+   "És un senyal d'alerta que cal comunicar a l'EAP",
+   "És egoisme, i convé treure-li la pala una estona",
+   "És falta de límits a casa, i cal parlar-ne aviat"
+  ],
+  "per": "Demanar massa aviat també fa mal. Jugar amb els altres arriba cap als tres anys.",
+  "on": "els-dos-blocs-i-què-sespera-a-cada-edat"
+ },
+ {
+  "id": "42.4",
+  "part": "Hàbits i edats",
+  "t": "tria",
+  "q": "Segons l'Agència de Salut Pública de Catalunya, qui decideix a taula?",
+  "o": [
+   "L'adult, què hi ha. L'infant, quant en menja",
+   "L'adult, què hi ha i quant n'ha de menjar",
+   "L'infant, què hi ha i quant en vol menjar",
+   "L'infant, què hi ha. L'adult, quant en menja"
+  ],
+  "per": "Obligar és contraproduent, i prometre un gelat és un xantatge.",
+  "on": "tres-hàbits-que-porten-conflicte"
+ },
+ {
+  "id": "42.5",
+  "part": "Hàbits i edats",
+  "t": "num",
+  "q": "Abans de quina edat, en mesos, no serveix d'avançar l'entrenament intensiu del lavabo (Blum, 2003)?",
+  "r": 27,
+  "tol": 1,
+  "u": "mesos",
+  "per": "Amb 406 criatures, començar abans dels 27 mesos allargava el procés i no feia acabar abans.",
+  "on": "tres-hàbits-que-porten-conflicte"
+ },
+ {
+  "id": "42.6",
+  "part": "Hàbits i edats",
+  "t": "tria",
+  "q": "Què diu el Decret 21/2023 sobre el control corporal?",
+  "o": [
+   "Que s'atén de manera progressiva",
+   "Que s'ha d'assolir abans d'I3",
+   "Que és feina només de la família",
+   "Que l'avalua l'EAP a l'inici d'I3"
+  ],
+  "per": "Article 3.2.d. No s'ha trobat cap norma que exigeixi començar I3 sense bolquer.",
+  "on": "tres-hàbits-que-porten-conflicte"
+ },
+ {
+  "id": "42.7",
+  "part": "Hàbits i edats",
+  "t": "tria",
+  "q": "Què vol dir la N de l'adult «LENT»?",
+  "o": [
+   "Només l'ajuda que falta",
+   "No parlar mentre ho prova",
+   "Normes escrites a la paret",
+   "Nom i foto a cada penjador"
+  ],
+  "per": "Lloc preparat, espera, només el que falta i tothom igual. Li aguantes la màniga i la cremallera la puja ell.",
+  "on": "com-sensenyen-ladult-lent"
+ },
+ {
+  "id": "42.8",
+  "part": "Programa i seguiment",
+  "t": "num",
+  "q": "Quants estudis reuneix la metaanàlisi de Blewitt (2018) sobre infants de 2 a 6 anys?",
+  "r": 79,
+  "tol": 0,
+  "u": "estudis",
+  "per": "Milloren la competència social (d = 0,30) i, encara més, l'emocional (d = 0,54).",
+  "on": "val-la-pena-programar-ho"
+ },
+ {
+  "id": "42.9",
+  "part": "Programa i seguiment",
+  "t": "ordre",
+  "q": "Ordena aquests passos del programa.",
+  "o": [
+   "Mirar una setmana",
+   "Triar un hàbit i una habilitat",
+   "Preparar el lloc",
+   "Acordar-ho amb equip i famílies",
+   "Fer-ho cada dia",
+   "Retirar els ajuts"
+  ],
+  "per": "L'espai es canvia abans de demanar res a l'infant. Entre fer-ho i retirar, se segueix cada setmana.",
+  "on": "les-fases-en-set-passos"
+ },
+ {
+  "id": "42.10",
+  "part": "Programa i seguiment",
+  "t": "tria",
+  "q": "Quin d'aquests objectius es pot comprovar?",
+  "o": [
+   "Al març, catorze infants es posaran la jaqueta sols",
+   "Al llarg del curs, millorar l'autonomia de tot el grup",
+   "Fomentar els bons hàbits a l'hora de sortir al pati",
+   "Sensibilitzar les famílies sobre la roba còmoda"
+  ],
+  "per": "Diu qui, què, com i quan. Fomentar i sensibilitzar no es poden comptar.",
+  "on": "les-fases-en-set-passos"
+ },
+ {
+  "id": "42.11",
+  "part": "Programa i seguiment",
+  "t": "tria",
+  "q": "Quin recurs obliden gairebé tots els projectes d'hàbits?",
+  "o": [
+   "El temps",
+   "El material",
+   "Les fotos",
+   "El pressupost"
+  ],
+  "per": "Si vestir-se demana quinze minuts i l'horari en dona cinc, ho faran els adults.",
+  "on": "organitzar-els-recursos"
+ },
+ {
+  "id": "42.12",
+  "part": "Programa i seguiment",
+  "t": "tria",
+  "q": "Un infant té una R al full durant set setmanes. Què vol dir?",
+  "o": [
+   "Que depèn de la veu de l'adult",
+   "Que ja té l'hàbit del tot assolit",
+   "Que el pas és massa gran per a ell",
+   "Que li cal una valoració de l'EAP"
+  ],
+  "per": "R vol dir que ho fa si l'hi recorden. Convé canviar la veu per un dibuix i retirar-lo després.",
+  "on": "el-full-de-tres-lletres"
+ },
+ {
+  "id": "42.13",
+  "part": "Programa i seguiment",
+  "t": "tria",
+  "q": "Quin indicador diu si han canviat els adults?",
+  "o": [
+   "Els segons que esperen abans d'ajudar",
+   "El nombre d'infants que mengen de tot",
+   "Els gomets que hi ha al quadre de classe",
+   "L'assistència de les famílies a la reunió"
+  ],
+  "per": "També s'avalua l'equip. Una companya cronometra cinc rutines.",
+  "on": "què-savalua-amb-què-i-per-a-què"
+ },
+ {
+  "id": "42.14",
+  "part": "Alteracions",
+  "t": "tria",
+  "q": "Quines quatre preguntes es fan abans de dir «trastorn»?",
+  "o": [
+   "Quant fa, on passa, què impedeix i com era abans",
+   "Qui és, d'on ve, què menja i amb qui dorm cada nit",
+   "Quan va néixer, quant pesa, què diu i com camina",
+   "Què té, qui l'ha vist, què pren i com es diu"
+  ],
+  "per": "Si fa mesos que dura, passa a tot arreu i li treu coses, es consulta.",
+  "on": "quatre-preguntes-abans-de-dir-trastorn"
+ },
+ {
+  "id": "42.15",
+  "part": "Alteracions",
+  "t": "num",
+  "q": "Fins a quina edat augmenta la freqüència de l'agressió física (Teymoori, 2018)?",
+  "r": 3.5,
+  "tol": 0.5,
+  "u": "anys",
+  "per": "Després baixa fins als 13 anys. El que preocupa és no aprendre res millor.",
+  "on": "quatre-preguntes-abans-de-dir-trastorn"
+ },
+ {
+  "id": "42.16",
+  "part": "Alteracions",
+  "t": "tria",
+  "q": "Quan es comença a pensar en mutisme selectiu?",
+  "o": [
+   "Si dura més d'un mes, sense comptar el primer de curs",
+   "Si no parla durant la primera setmana d'adaptació",
+   "Si calla quan un desconegut li fa una pregunta",
+   "Si parla poc a casa i també a l'escola des de petit"
+  ],
+  "per": "És un trastorn d'ansietat. Parla en uns llocs i en altres no pot. El diagnòstic és de salut.",
+  "on": "les-alteracions-una-per-una"
+ },
+ {
+  "id": "42.17",
+  "part": "Alteracions",
+  "t": "num",
+  "q": "A partir de quina edat es consulta que un infant es mulli de nit?",
+  "r": 5,
+  "tol": 0,
+  "u": "anys",
+  "per": "Als cinc anys en passa entre un 15 i un 20 %, i cada any se'n resol sol un 15 % aproximadament.",
+  "on": "les-alteracions-una-per-una"
+ },
+ {
+  "id": "42.18",
+  "part": "Alteracions",
+  "t": "tria",
+  "q": "Una nena que ja no es mullava torna a fer-ho. Què mires primer?",
+  "o": [
+   "El cos: infecció, dolor o restrenyiment",
+   "La família: si a casa la tracten de petita",
+   "El calendari de gomets i els seus premis",
+   "La norma de l'escola sobre els bolquers"
+  ],
+  "per": "Després, què ha canviat. Si hi ha indicis de violència, es comunica.",
+  "on": "les-alteracions-una-per-una"
+ },
+ {
+  "id": "42.19",
+  "part": "Tècniques i conflictes",
+  "t": "ordre",
+  "q": "Un infant desbordat pega. Ordena la resposta.",
+  "o": [
+   "Seguretat: apartar el perill",
+   "Calma: poques paraules, algú al costat",
+   "Paraula: posar nom al que sent",
+   "Aprenentatge: assajar què podia fer"
+  ],
+  "per": "Amb un infant desbordat no es pot raonar. Assajar l'alternativa va al final.",
+  "on": "la-calma-va-primer"
+ },
+ {
+  "id": "42.20",
+  "part": "Tècniques i conflictes",
+  "t": "tria",
+  "q": "Com s'ensenya la cremallera amb encadenament enrere?",
+  "o": [
+   "L'adult encaixa el tancador i l'infant la puja",
+   "L'infant encaixa el tancador i l'adult la puja",
+   "L'adult ho fa tot i l'infant s'ho mira de prop",
+   "L'infant ho prova tot sol fins que li surt bé"
+  ],
+  "per": "L'infant fa l'últim pas i cada assaig acaba bé. Després s'hi afegeixen els anteriors.",
+  "on": "quina-tècnica-per-a-què"
+ },
+ {
+  "id": "42.21",
+  "part": "Tècniques i conflictes",
+  "t": "ordre",
+  "q": "Ordena les frases per resoldre un conflicte.",
+  "o": [
+   "Parem",
+   "Què ha passat?",
+   "Què vols tu? I tu?",
+   "Què podem fer?",
+   "Ho provem?"
+  ],
+  "per": "L'adult fa de pont i no decideix qui té raó. Es retira a mesura que ells ho saben fer.",
+  "on": "resoldre-un-conflicte-en-cinc-frases"
+ },
+ {
+  "id": "42.22",
+  "part": "Tècniques i conflictes",
+  "t": "tria",
+  "q": "Què fa malament el temari antic amb els càstigs?",
+  "o": [
+   "Inclou un cop a les mans com a tècnica",
+   "No en parla enlloc, i és un buit greu",
+   "Diu que només els pot posar la família",
+   "Recomana parlar-ne abans amb l'EAP"
+  ],
+  "per": "Els càstigs físics, humiliants o denigrants són violència (LOPIVI, art. 1.2).",
+  "on": "resoldre-un-conflicte-en-cinc-frases"
+ },
+ {
+  "id": "42.23",
+  "part": "Família i normes",
+  "t": "tria",
+  "q": "Què va trobar la revisió de Luo i altres (2020)?",
+  "o": [
+   "Més efecte quan hi ha una part per a les famílies",
+   "Més efecte quan ho fa una persona externa",
+   "Cap efecte en les conductes difícils a l'aula",
+   "Cap diferència entre els programes que va comparar"
+  ],
+  "per": "Per això es pacta un acord amb casa, un de sol i possible.",
+  "on": "la-família"
+ },
+ {
+  "id": "42.24",
+  "part": "Família i normes",
+  "t": "tria",
+  "q": "Un nen arriba brut perquè a casa no hi ha aigua calenta. Què cal?",
+  "o": [
+   "Serveis socials: falta la condició, no l'hàbit",
+   "Un programa d'higiene amb fotos i seguiment",
+   "Una xerrada per a famílies sobre la dutxa diària",
+   "Un registre setmanal amb les tres lletres"
+  ],
+  "per": "Ensenyar no resol el que és una falta de recursos.",
+  "on": "els-altres-agents"
+ },
+ {
+  "id": "42.25",
+  "part": "Família i normes",
+  "t": "tria",
+  "q": "A quin eix del Decret 21/2023 hi ha la resolució de conflictes amb l'ajuda de l'adult?",
+  "o": [
+   "Eix 4, la diversitat del món",
+   "Eix 1, autonomia i confiança",
+   "Eix 3, l'entorn amb curiositat",
+   "Eix 2, els llenguatges"
+  ],
+  "per": "Els hàbits d'higiene, alimentació i cura personal són a l'eix 1.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "42.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què la Bruna no anava al lavabo de l'escola?",
+  "o": [
+   "El llum s'apagava quan seia",
+   "Encara no controlava prou",
+   "La mare la sobreprotegia",
+   "Tenia por de la tutora"
+  ],
+  "per": "El full era buit: s'aguantava més de set hores. Abans de canviar un infant, asseu-te on seu ell.",
+  "on": "dossier-cas-practic-breu-la-bruna"
+ },
+ {
+  "id": "42.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A Vilagrau, què falta sobretot?",
+  "o": [
+   "Ocasió de fer-ho",
+   "Capacitat dels infants",
+   "Interès de les famílies",
+   "Material adaptat"
+  ],
+  "per": "Una mare diu que a casa ho fa tot sol. A l'escola, algú s'avança. Per això el programa es diu «Deu minuts més».",
+  "on": "un-cas-resolt-en-esquema-lescola-de-vilagrau"
+ },
+ {
+  "id": "42.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin mòdul sembla fet per al tema i és de la 625?",
+  "o": [
+   "0012 Autonomia personal i salut infantil",
+   "0016 Desenvolupament socioafectiu",
+   "0011 Didàctica de l'educació infantil",
+   "0342 Promoció de l'autonomia personal"
+  ],
+  "per": "El 0016, RA2 i RA5, és el lloc de la SA. El 0012 parla d'hàbits, però no l'imparteix la 508.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
