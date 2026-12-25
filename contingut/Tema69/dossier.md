@@ -16,9 +16,9 @@
 | 4 Intervenció i seguiment | Tres nivells, cinc passos, tècniques i absentisme | 6 |
 | 5 Unitats de convivència | Sis maneres de col·laborar. La família no és el problema, és un agent | 8 |
 | 6 Serveis de suport | Qui fa què, com es deriva i com es comparteix la informació | 9 |
-| 7 Marc normatiu | LEC, Decret 150/2017, LOPIVI i DOIGC | 11 |
+| 7 Marc normatiu | LEC, Decret 150/2017, LOPIVI i DOIGC | 10 |
 | 8 Cas pràctic | Iker, 12 anys: les absències són el senyal, no el problema | 11 |
-| 9 Del tema al supòsit | Un institut que estrena TIS. Cas resolt en esquema | 12 |
+| 9 Del tema al supòsit | Un institut que estrena TIS. Cas resolt en esquema | 11 |
 | 10 Aplicació a l'aula de cicle | 0341 Suport a la intervenció educativa, RA1, RA2 i RA4 | 13 |
 | 11 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
