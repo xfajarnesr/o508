@@ -1,0 +1,380 @@
+[
+ {
+  "id": "11.1",
+  "part": "Envellir",
+  "t": "num",
+  "q": "Quin percentatge de la població de Catalunya té 65 anys o més (Idescat, 2026, provisional)?",
+  "r": 19.96,
+  "tol": 1,
+  "u": "%",
+  "per": "El 19,96 %: una de cada cinc persones. Entre les dones, el 22,43 %.",
+  "on": "quants-són-i-com-viuen"
+ },
+ {
+  "id": "11.2",
+  "part": "Envellir",
+  "t": "tria",
+  "q": "Què diuen les dades de salut de les dones, comparades amb els homes?",
+  "o": [
+   "Viuen més anys i en tenen menys de bona salut",
+   "Viuen més anys i en tenen força més de bona salut",
+   "Viuen els mateixos anys amb la mateixa salut",
+   "Viuen menys anys però amb molta més bona salut"
+  ],
+  "per": "Uns cinc anys més de vida i gairebé un de menys en bona salut (Departament de Salut, 2024).",
+  "on": "quants-són-i-com-viuen"
+ },
+ {
+  "id": "11.3",
+  "part": "Envellir",
+  "t": "tria",
+  "q": "Quina capacitat es conserva millor amb l'edat?",
+  "o": [
+   "El vocabulari i l'experiència",
+   "La velocitat de resposta",
+   "L'atenció a dues coses alhora",
+   "El record immediat de noms"
+  ],
+  "per": "És la intel·ligència cristal·litzada. La fluida, lligada a la velocitat, baixa abans.",
+  "on": "què-canvia-i-què-no"
+ },
+ {
+  "id": "11.4",
+  "part": "Envellir",
+  "t": "tria",
+  "q": "Una dona de 82 anys es desorienta de cop, en dos dies. Què fas?",
+  "o": [
+   "Ho derivo al centre d'atenció primària",
+   "Li proposo el taller de memòria del casal",
+   "Ho apunto i ho torno a mirar d'aquí a un mes",
+   "Explico a la família que és cosa de l'edat"
+  ],
+  "per": "L'envelliment és lent. Si el canvi és ràpid, hi ha una altra cosa.",
+  "on": "què-canvia-i-què-no"
+ },
+ {
+  "id": "11.5",
+  "part": "Envellir",
+  "t": "ordre",
+  "q": "Ordena les tres lletres del model «SOC» de Baltes.",
+  "o": [
+   "Seleccionar: quedar-se amb el que importa",
+   "Optimitzar: practicar-ho més",
+   "Compensar: buscar suports per al que falla"
+  ],
+  "per": "Deixo el cor gran, assajo més el quartet i faig servir partitura ampliada.",
+  "on": "les-teories-en-quatre-idees"
+ },
+ {
+  "id": "11.6",
+  "part": "Envellir",
+  "t": "tria",
+  "q": "Què redueix més l'edatisme, segons la revisió de Burnes (2019)?",
+  "o": [
+   "Combinar educació i contacte entre generacions",
+   "Fer només xerrades sobre l'envelliment",
+   "Portar una classe a cantar a la residència",
+   "Canviar el nom dels casals de gent gran"
+  ],
+  "per": "Totes dues coses ajuden, i juntes donen el millor resultat.",
+  "on": "edatisme-el-prejudici-que-tots-tindrem-en-contra"
+ },
+ {
+  "id": "11.7",
+  "part": "Treball i jubilació",
+  "t": "tria",
+  "q": "Què vol dir la E de «DRETS»?",
+  "o": [
+   "Estructura: l'horari i el ritme de la setmana",
+   "Experiència: tot el que se sap fer de la feina",
+   "Economia: el sou i les despeses de cada mes",
+   "Estima: el que els altres pensen d'un mateix"
+  ],
+  "per": "Diners, relacions, estructura, títol i sentit. És una adaptació de Jahoda.",
+  "on": "què-dona-la-feina-drets"
+ },
+ {
+  "id": "11.8",
+  "part": "Treball i jubilació",
+  "t": "tria",
+  "q": "Què va trobar la revisió d'Odone (2021) sobre jubilació i depressió?",
+  "o": [
+   "Un risc gairebé un 20 % més baix",
+   "Un risc gairebé un 20 % més alt",
+   "Cap relació, ni a favor ni en contra",
+   "El doble de risc durant el primer any"
+  ],
+  "per": "De mitjana va bé. Cal trobar a qui no li va bé.",
+  "on": "jubilar-se-enfonsa-el-que-diuen-les-dades"
+ },
+ {
+  "id": "11.9",
+  "part": "Treball i jubilació",
+  "t": "tria",
+  "q": "Què va més lligat a adaptar-se bé a la jubilació, segons La Rue (2022)?",
+  "o": [
+   "La participació social i la salut física",
+   "Els diners estalviats i la pensió que queda",
+   "Plegar a poc a poc i no pas de cop",
+   "Fer un curs abans de deixar la feina"
+  ],
+  "per": "Són relacions petites (r = 0,23 i 0,22), però passen per davant dels diners.",
+  "on": "jubilar-se-enfonsa-el-que-diuen-les-dades"
+ },
+ {
+  "id": "11.10",
+  "part": "Treball i jubilació",
+  "t": "ordre",
+  "q": "Ordena les fases de la jubilació segons Atchley.",
+  "o": [
+   "Prejubilació",
+   "Lluna de mel",
+   "Desencís",
+   "Reorientació",
+   "Estabilitat"
+  ],
+  "per": "No són obligatòries ni tenen calendari. Al desencís és on convé ser-hi.",
+  "on": "les-fases"
+ },
+ {
+  "id": "11.11",
+  "part": "Treball i jubilació",
+  "t": "num",
+  "q": "Des de l'1 de gener de 2027, quina és l'edat ordinària de jubilació si no s'arriba a 38 anys i 6 mesos cotitzats?",
+  "r": 67,
+  "tol": 0,
+  "u": "anys",
+  "per": "Llei general de la Seguretat Social, art. 205. Qui els té es pot jubilar als 65.",
+  "on": "quan-i-com-es-plega-el-2027"
+ },
+ {
+  "id": "11.12",
+  "part": "Treball i jubilació",
+  "t": "num",
+  "q": "Quant cobren de menys les dones que els homes, de mitjana, en pensions de jubilació a Catalunya (octubre de 2026)?",
+  "r": 33,
+  "tol": 2,
+  "u": "%",
+  "per": "1.276 € contra 1.912 € al mes. Hi pesen la criança, les mitges jornades i la feina sense contracte.",
+  "on": "quan-i-com-es-plega-el-2027"
+ },
+ {
+  "id": "11.13",
+  "part": "Preparació i oci",
+  "t": "tria",
+  "q": "Quina planificació va lligada a estar satisfet després de jubilar-se (Canadà, 2024)?",
+  "o": [
+   "La de la manera de viure",
+   "La dels diners i la pensió",
+   "La del testament i l'herència",
+   "Cap de concreta, per separat"
+  ],
+  "per": "Totes dues fan sentir-se preparat. Només la de la manera de viure va lligada a la satisfacció.",
+  "on": "què-en-sabem"
+ },
+ {
+  "id": "11.14",
+  "part": "Preparació i oci",
+  "t": "tria",
+  "q": "Quina sessió del programa de preparació gairebé ningú no preveu?",
+  "o": [
+   "La trobada al cap de sis mesos",
+   "La xerrada de la Seguretat Social",
+   "La sessió amb la infermera del CAP",
+   "L'acte de comiat a l'empresa"
+  ],
+  "per": "Cau quan pot arribar el desencís. Per això és la més important.",
+  "on": "un-programa-en-sis-sessions"
+ },
+ {
+  "id": "11.15",
+  "part": "Preparació i oci",
+  "t": "ordre",
+  "q": "Ordena els passos del rellotge del dia.",
+  "o": [
+   "Dibuixar un dia de 24 hores",
+   "Encerclar les hores amb algú",
+   "Comparar abans i ara",
+   "Buscar l'hora més llarga",
+   "Triar una sola cosa, amb dia i persona"
+  ],
+  "per": "No es comença per «què t'agradaria fer?»: la resposta sol ser «res».",
+  "on": "una-tècnica-el-rellotge-del-dia"
+ },
+ {
+  "id": "11.16",
+  "part": "Preparació i oci",
+  "t": "num",
+  "q": "Quin percentatge de persones de 55 anys o més sent soledat no desitjada a Catalunya (ONCE i AXA, 2024)?",
+  "r": 12.4,
+  "tol": 1,
+  "u": "%",
+  "per": "El 12,4 %. De 18 a 34 anys, el 28,4 %. Dir que la gent gran està sola és edatisme amb bona intenció.",
+  "on": "comunicació-menys-gent-més-valor"
+ },
+ {
+  "id": "11.17",
+  "part": "Preparació i oci",
+  "t": "tria",
+  "q": "Quines tres preguntes diuen si una activitat té sentit?",
+  "o": [
+   "Ho ha triat? Hi aporta? Algú notaria que falta?",
+   "Li agrada? És barata? La pot fer cada setmana?",
+   "És nova? És amb joves? Surt a la memòria anual?",
+   "Quants hi van? Quant dura? Qui la dirigeix?"
+  ],
+  "per": "Amb tres nos, és entreteniment per a qui programa.",
+  "on": "oci-tres-preguntes-abans-dapuntar-ningú"
+ },
+ {
+  "id": "11.18",
+  "part": "Autoestima i enfocaments",
+  "t": "num",
+  "q": "Fins a quina edat puja l'autoestima, de mitjana (Orth, 2018)?",
+  "r": 60,
+  "tol": 2,
+  "u": "anys",
+  "per": "Es manté fins als 70 i baixa lleugerament fins als 90. Qui es jubila no arriba enfonsat.",
+  "on": "el-que-diu-la-recerca"
+ },
+ {
+  "id": "11.19",
+  "part": "Autoestima i enfocaments",
+  "t": "tria",
+  "q": "Per què és millor «què sap fer?» que «què feia?»?",
+  "o": [
+   "Torna la persona al present",
+   "És més curta i s'entén millor",
+   "Evita parlar de la feina",
+   "Ho demana la Llei 39/2006"
+  ],
+  "per": "El pas de «soc» a «era» arrossega tota l'autoestima.",
+  "on": "quatre-peces"
+ },
+ {
+  "id": "11.20",
+  "part": "Autoestima i enfocaments",
+  "t": "tria",
+  "q": "Què separa la línia de vida d'una estona de records?",
+  "o": [
+   "Preguntar què en vol fer, ara, de tot això",
+   "Fer-la sempre en grup i amb fotografies",
+   "Parlar només dels moments més feliços",
+   "Fer-la acabar amb un àlbum per a la família"
+  ],
+  "per": "La reminiscència té bons resultats (128 estudis), però no és teràpia: si surt un dol greu, es deriva.",
+  "on": "una-tècnica-la-revisió-de-vida"
+ },
+ {
+  "id": "11.21",
+  "part": "Autoestima i enfocaments",
+  "t": "tria",
+  "q": "En atenció centrada en la persona, què es fa amb el risc de caure al carrer?",
+  "o": [
+   "S'acorda amb ella com sortir",
+   "S'eviten les sortides soles",
+   "Ho decideix la família",
+   "Es demana un informe mèdic"
+  ],
+  "per": "Treure tots els riscos és treure la vida. S'escriu què vol, què pot passar i què s'hi farà.",
+  "on": "latenció-centrada-en-la-persona-en-un-dimarts-qualsevol"
+ },
+ {
+  "id": "11.22",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quin article de l'Estatut recull els drets de les persones grans?",
+  "o": [
+   "L'article 18",
+   "L'article 24",
+   "L'article 50",
+   "L'article 4"
+  ],
+  "per": "Dignitat, sense explotació ni maltractaments ni discriminació per edat. El 40.6 hi afegeix la participació.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "11.23",
+  "part": "Normes",
+  "t": "tria",
+  "q": "On es defineix l'edatisme a la llei catalana?",
+  "o": [
+   "Llei 19/2020, article 4",
+   "Llei 12/2007, article 9",
+   "Llei 25/2015, article 8",
+   "Llei 13/2026, article 222"
+  ],
+  "per": "És la lletra s de les definicions. L'edat és motiu prohibit de discriminació (art. 1.3.c).",
+  "on": "edatisme-el-prejudici-que-tots-tindrem-en-contra"
+ },
+ {
+  "id": "11.24",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Què ha afegit la reforma del 2026 a la Llei 39/2006?",
+  "o": [
+   "El projecte de vida i les activitats significatives",
+   "La jubilació activa i la pensió compatible",
+   "L'obligació de tenir un casal a cada municipi",
+   "Una edat màxima per viure sol a casa"
+  ],
+  "per": "Articles 2.10 i 2.12. També una atenció sense subjeccions (4.2.g i 14.6).",
+  "on": "oci-tres-preguntes-abans-dapuntar-ningú"
+ },
+ {
+  "id": "11.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què s'adormia l'Evarist al taller?",
+  "o": [
+   "Es llevava a dos quarts de tres",
+   "Tenia una depressió greu",
+   "No li interessava la memòria",
+   "Prenia un medicament nou"
+  ],
+  "per": "Seguia l'hora de forner. El casal obria quan feia més de set hores que era despert.",
+  "on": "dossier-cas-practic-breu-levarist"
+ },
+ {
+  "id": "11.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Per què no hi van els nous jubilats, a L'Alzina?",
+  "o": [
+   "Perquè no es veuen com a gent gran",
+   "Perquè no surten gaire de casa seva",
+   "Perquè la quota de soci és massa alta",
+   "Perquè ningú no els ha dit que existeix"
+  ],
+  "per": "«Allà hi va la gent gran.» És edatisme amb un mateix. El programa es diu «Encara no em toca».",
+  "on": "un-cas-resolt-en-esquema-el-casal-lalzina"
+ },
+ {
+  "id": "11.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin d'aquests és un parany del cas de L'Alzina?",
+  "o": [
+   "Obrir un local a part per als més joves",
+   "Baixar els ordinadors a la planta baixa",
+   "Trucar a les tres sòcies amb caminador",
+   "Fer una comissió de gent de dins i de fora"
+  ],
+  "per": "Separar les edats dona la raó a l'edatisme.",
+  "on": "un-cas-resolt-en-esquema-el-casal-lalzina"
+ },
+ {
+  "id": "11.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin mòdul de la 508 parla de programes d'animació amb gent gran?",
+  "o": [
+   "1131 Context de l'animació sociocultural",
+   "0213 Atenció i suport psicosocial",
+   "0016 Desenvolupament socioafectiu",
+   "0018 Intervenció amb famílies i infants"
+  ],
+  "per": "RA5, CA 5.2. El 0213 sembla fet a mida, però és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
