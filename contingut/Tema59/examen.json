@@ -1,0 +1,381 @@
+[
+ {
+  "id": "59.1",
+  "part": "Paraules i conceptes",
+  "t": "tria",
+  "q": "Com defineix la discapacitat la llei general de drets (RDLeg 1/2013)?",
+  "o": [
+   "Una situació que surt de la interacció amb les barreres",
+   "Una malaltia permanent que redueix les capacitats",
+   "Un grau del 33 % o més, amb independència de l'entorn",
+   "Una limitació de la persona que cal rehabilitar"
+  ],
+  "per": "Article 2.a. Si el problema és la relació amb les barreres, la feina també és treure-les.",
+  "on": "les-paraules-primer"
+ },
+ {
+  "id": "59.2",
+  "part": "Paraules i conceptes",
+  "t": "tria",
+  "q": "Quin terme substitueix «discapacitat mental» a la Llei 15/2026?",
+  "o": [
+   "Discapacitat psicosocial",
+   "Discapacitat psíquica",
+   "Discapacitat emocional",
+   "Diversitat funcional mental"
+  ],
+  "per": "«Psíquica» passa a intel·lectual i «mental», a psicosocial, en 24 normes catalanes.",
+  "on": "les-paraules-primer"
+ },
+ {
+  "id": "59.3",
+  "part": "Paraules i conceptes",
+  "t": "num",
+  "q": "Abans de quina edat ha de començar la discapacitat intel·lectual, segons l'AAIDD de 2021?",
+  "r": 22,
+  "tol": 0,
+  "u": "anys",
+  "per": "Les altres dues condicions són el funcionament intel·lectual i la conducta adaptativa.",
+  "on": "discapacitat-intellectual-del-ci-als-suports"
+ },
+ {
+  "id": "59.4",
+  "part": "Paraules i conceptes",
+  "t": "tria",
+  "q": "Un informe només diu «CI de 68». Què se'n pot concloure?",
+  "o": [
+   "Res de definitiu: hi falten la conducta adaptativa i l'edat d'inici",
+   "Que té una discapacitat intel·lectual lleugera i cal una plaça de taller",
+   "Que necessitarà suport extens a casa i a la feina",
+   "Que la discapacitat és genètica i ve de família"
+  ],
+  "per": "Calen tres criteris junts. I per intervenir compta més la intensitat de suport.",
+  "on": "discapacitat-intellectual-del-ci-als-suports"
+ },
+ {
+  "id": "59.5",
+  "part": "Paraules i conceptes",
+  "t": "ordre",
+  "q": "Ordena els suports de menys a més intensitat.",
+  "o": [
+   "Intermitent",
+   "Limitat",
+   "Extens",
+   "Generalitzat"
+  ],
+  "per": "Una mateixa persona pot necessitar suport extens amb els diners i cap per cuinar.",
+  "on": "discapacitat-intellectual-del-ci-als-suports"
+ },
+ {
+  "id": "59.6",
+  "part": "Paraules i conceptes",
+  "t": "tria",
+  "q": "Quins són els cinc processos de CHIME?",
+  "o": [
+   "Connexió, esperança, identitat, sentit i apoderament",
+   "Cura, higiene, inserció, medicació i estabilitat",
+   "Contacte, hàbits, informació, motivació i entrenament",
+   "Comunicació, habilitats, ingressos, mobilitat i educació"
+  ],
+  "per": "Resumeixen la recuperació personal, a partir de 97 treballs (Leamy i altres, 2011).",
+  "on": "discapacitat-psicosocial-recuperar-se-no-és-curar-se"
+ },
+ {
+  "id": "59.7",
+  "part": "Psicologia",
+  "t": "tria",
+  "q": "Una persona amb discapacitat intel·lectual diu que sí a «t'agrada?» i també a «no t'agrada?». Què passa?",
+  "o": [
+   "Aquiescència: encara no sabem què en pensa",
+   "Memòria: no recorda la primera pregunta",
+   "Oposició: vol acabar l'entrevista de pressa",
+   "Indecisió: cal que respongui la família"
+  ],
+  "per": "Molta gent aprèn a dir que sí per no quedar malament. Cal tornar-hi d'una altra manera.",
+  "on": "discapacitat-intellectual-com-funciona-i-què-hi-ajuda"
+ },
+ {
+  "id": "59.8",
+  "part": "Psicologia",
+  "t": "tria",
+  "q": "Què s'entén per eclipsament diagnòstic?",
+  "o": [
+   "Explicar-ho tot pel diagnòstic i no veure un altre problema",
+   "Amagar el diagnòstic a la família per no preocupar-la",
+   "Tenir dos diagnòstics alhora i tractar-los per separat",
+   "Canviar de diagnòstic en arribar a la majoria d'edat"
+  ],
+  "per": "Un home es pica la cara, en diuen conducta i tenia un queixal infectat.",
+  "on": "letiqueta-que-ho-tapa-tot"
+ },
+ {
+  "id": "59.9",
+  "part": "Psicologia",
+  "t": "ordre",
+  "q": "Una persona canvia de cop. Ordena el que es mira.",
+  "o": [
+   "Si té mal o està malalta",
+   "Si li han canviat la medicació",
+   "Què ha canviat al seu voltant",
+   "Què ens vol dir amb la conducta"
+  ],
+  "per": "Dolor abans que conducta. L'anàlisi funcional és l'última, i no la primera.",
+  "on": "letiqueta-que-ho-tapa-tot"
+ },
+ {
+  "id": "59.10",
+  "part": "Psicologia",
+  "t": "tria",
+  "q": "Un home explica un deliri a la integradora social. Quina resposta és adequada?",
+  "o": [
+   "«Això que sents et deu fer por»",
+   "«Això no és veritat, i ho saps prou bé»",
+   "«Tens raó, jo també m'ho penso»",
+   "«D'això no en parlem, aquí»"
+  ],
+  "per": "No es discuteix el deliri ni se li dona la raó. Es respon a l'emoció.",
+  "on": "discapacitat-psicosocial-el-que-es-veu-i-el-que-no"
+ },
+ {
+  "id": "59.11",
+  "part": "Tres edats",
+  "t": "num",
+  "q": "Quin percentatge dels trastorns mentals comença abans dels 18 anys (Solmi i altres, 2021)?",
+  "r": 48.4,
+  "tol": 2,
+  "u": "%",
+  "per": "El 34,6 % comença abans dels 14 anys, i el 62,5 %, abans dels 25.",
+  "on": "adolescència"
+ },
+ {
+  "id": "59.12",
+  "part": "Tres edats",
+  "t": "tria",
+  "q": "Quan ha de començar el pla per al pas als 18 o als 21 anys?",
+  "o": [
+   "Uns dos cursos abans",
+   "El mateix dia que els fa",
+   "Quan s'acaba el curs",
+   "Un cop té plaça d'adult"
+  ],
+  "per": "Canvien alhora l'escola, el servei de salut i els amics. Calen visites, proves i un pont.",
+  "on": "adolescència"
+ },
+ {
+  "id": "59.13",
+  "part": "Tres edats",
+  "t": "tria",
+  "q": "Per què convé tenir escrit què sabia fer als 35 anys una persona amb síndrome de Down?",
+  "o": [
+   "Per comparar-la amb ella mateixa si apareix una demència",
+   "Per demanar un grau més alt de discapacitat als 65",
+   "Per saber quin CI tenia abans d'entrar al servei",
+   "Per justificar davant la família que ja no pot treballar"
+  ],
+  "per": "El risc d'Alzheimer passa del 90 %. El canvi es veu comparant-la amb ella mateixa.",
+  "on": "vellesa"
+ },
+ {
+  "id": "59.14",
+  "part": "Tres edats",
+  "t": "tria",
+  "q": "Quina edat màxima posa la Cartera original a la majoria de serveis de discapacitat?",
+  "o": [
+   "65 anys",
+   "60 anys",
+   "70 anys",
+   "75 anys"
+  ],
+  "per": "Van dels 18 als 65 anys. Per això el pas s'ha de preparar amb un any de temps.",
+  "on": "vellesa"
+ },
+ {
+  "id": "59.15",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Segons el model de suports, com s'escurça la distància entre la persona i l'entorn?",
+  "o": [
+   "Ensenyant habilitats i canviant l'entorn",
+   "Ensenyant habilitats fins que s'hi adapti",
+   "Abaixant les expectatives de la persona",
+   "Traslladant-la a un entorn especialitzat"
+  ],
+  "per": "Es pot escurçar pels dos costats. El suport és el pont.",
+  "on": "dossier-possibilitats-dintervencio-social"
+ },
+ {
+  "id": "59.16",
+  "part": "Intervenció",
+  "t": "ordre",
+  "q": "Ordena els passos del pla de suports.",
+  "o": [
+   "Conèixer la persona",
+   "Preguntar què vol",
+   "Mirar la distància",
+   "Triar els suports",
+   "Provar-ho un temps",
+   "Revisar-ho amb ella"
+  ],
+  "per": "Primer es pregunta quina vida vol, i no quina plaça hi ha lliure.",
+  "on": "el-pla-de-suports-en-sis-passos"
+ },
+ {
+  "id": "59.17",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Què vol dir «dignitat del risc»?",
+  "o": [
+   "Tenir dret a provar i a equivocar-se",
+   "Assumir els riscos laborals de l'equip",
+   "Signar un document que eximeix el centre",
+   "Evitar qualsevol perill per a la persona"
+  ],
+  "per": "Ningú no aprèn a viure sense ensopegar mai. El risc es comparteix amb un pla clar.",
+  "on": "el-pla-de-suports-en-sis-passos"
+ },
+ {
+  "id": "59.18",
+  "part": "Intervenció",
+  "t": "num",
+  "q": "Quin risc relatiu d'aconseguir feina ordinària té el model IPS davant dels programes tradicionals (Modini, 2016)?",
+  "r": 2.4,
+  "tol": 0.1,
+  "u": "vegades",
+  "per": "Més del doble. Primer es busca la feina i després s'ensenya, un cop a dins.",
+  "on": "cinc-àmbits-i-què-hi-fa-el-tis"
+ },
+ {
+  "id": "59.19",
+  "part": "Intervenció",
+  "t": "tria",
+  "q": "Preguntes a un home i contesta la seva mare. Què fas?",
+  "o": [
+   "Li dono les gràcies i torno a mirar-lo a ell",
+   "Prenc nota del que diu la mare i continuo",
+   "Demano a la mare que surti de la sala",
+   "Repeteixo la pregunta més fort perquè la senti"
+  ],
+  "per": "La mare no s'aparta: es canvia la conversa. I després s'esperen deu segons.",
+  "on": "com-es-fa-una-pregunta"
+ },
+ {
+  "id": "59.20",
+  "part": "Serveis, entitats i normes",
+  "t": "tria",
+  "q": "Com s'anomenen ara els centres especials de treball?",
+  "o": [
+   "EIDIS",
+   "SOI",
+   "STO",
+   "IPS"
+  ],
+  "per": "Empreses per a la inclusió laboral de les persones amb discapacitat (Llei 4/2026; RDLeg 1/2013, art. 43).",
+  "on": "els-serveis"
+ },
+ {
+  "id": "59.21",
+  "part": "Serveis, entitats i normes",
+  "t": "num",
+  "q": "A partir de quants treballadors hi ha l'obligació de reservar el 2 % a persones amb discapacitat?",
+  "r": 50,
+  "tol": 0,
+  "u": "treballadors",
+  "per": "RDLeg 1/2013, art. 42. El temari antic deia «si passa de 50». Ara és 50 o més.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "59.22",
+  "part": "Serveis, entitats i normes",
+  "t": "tria",
+  "q": "Quina entitat catalana aplega sobretot organitzacions de discapacitat intel·lectual?",
+  "o": [
+   "Dincat",
+   "Obertament",
+   "Federació VEUS",
+   "Salut Mental Catalunya"
+  ],
+  "per": "Aplega gairebé 300 entitats. Les altres tres són de l'àmbit de la salut mental.",
+  "on": "les-organitzacions-qui-parla"
+ },
+ {
+  "id": "59.23",
+  "part": "Serveis, entitats i normes",
+  "t": "tria",
+  "q": "Una germana ajuda informalment un home a decidir. Per a què NO val aquest suport?",
+  "o": [
+   "Per fer una operació al banc",
+   "Per demanar hora al metge",
+   "Per entendre una carta",
+   "Per triar un curs de cuina"
+  ],
+  "per": "Davant d'entitats financeres, jutjats, registres i notaris, el suport s'ha de formalitzar (art. 222-11).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "59.24",
+  "part": "Serveis, entitats i normes",
+  "t": "num",
+  "q": "Si ningú demana revisar una tutela antiga, en quants anys s'ha de fer d'ofici?",
+  "r": 3,
+  "tol": 0,
+  "u": "anys",
+  "per": "Si algú la demana, el jutge té un any (Llei 13/2026, disposició transitòria segona).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "59.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què demostra el cas de l'Elvira?",
+  "o": [
+   "Que es pot cuidar bé algú sense preguntar-li res",
+   "Que els mandales perjudiquen la motricitat fina",
+   "Que el servei la tractava malament a posta",
+   "Que la mare s'oposava a tots els canvis"
+  ],
+  "per": "Una persona que no es queixa no sempre està d'acord.",
+  "on": "dossier-cas-practic-breu-lelvira-i-els-mandales"
+ },
+ {
+  "id": "59.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Al club La Glorieta, quina és la millor manera d'entrar a la coral del poble?",
+  "o": [
+   "D'un en un, amb una persona enllaç a dins",
+   "Tot el grup junt, perquè se sentin segurs",
+   "Amb una xerrada prèvia sobre cada diagnòstic",
+   "Creant una coral pròpia dins del club social"
+  ],
+  "per": "S'hi entra com a contralt, i no com a usuària. Cadascú decideix si ho explica.",
+  "on": "un-cas-resolt-en-esquema-el-club-social-la-glorieta"
+ },
+ {
+  "id": "59.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin d'aquests mòduls és de la 625 i no de la 508?",
+  "o": [
+   "0213 Atenció i suport psicosocial",
+   "0212 Característiques i necessitats de les persones",
+   "0337 Context de la intervenció social",
+   "0342 Promoció de l'autonomia personal"
+  ],
+  "per": "També en són Inserció sociolaboral (0338) i Sistemes augmentatius (0343).",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ },
+ {
+  "id": "59.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A la SA «Pregunta-m'ho a mi», qui valida la pàgina del pla?",
+  "o": [
+   "La persona entrevistada",
+   "El docent del mòdul",
+   "La direcció de l'entitat",
+   "La família de la persona"
+  ],
+  "per": "La llegeix, hi canvia el que vol i la signa. És l'evidència del CA 3.8.",
+  "on": "situació-daprenentatge-pregunta-mho-a-mi"
+ }
+]
