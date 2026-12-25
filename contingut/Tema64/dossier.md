@@ -429,7 +429,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibuixant-la amb qui hi viu i preguntant qui hi falta. D'aquí surt un projecte petit, amb noms i dates, que reparteix la càrrega i s'acaba. Perquè l'objectiu de la intervenció no és entrar a casa de la gent: és **poder-ne sortir**, i que la casa s'aguanti.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes) i 8 (estils educatius).
+**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 59 (discapacitat i família), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes) i 8 (estils educatius).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -277,7 +277,7 @@ El moviment té una frase que ho resumeix: **«Res sobre nosaltres sense nosaltr
 | **RDLeg 1/2013, art. 13 bis** | Salut mental comunitària, amb **consentiment**. Prohibeix l'ingrés involuntari per raó de discapacitat, excepte en urgència vital |
 | **RDLeg 1/2013**, art. 41 a 43 | Treball amb suport. **2 %** de la plantilla a les empreses de **50 o més**. EIDIS |
 | **Codi civil**, art. 222-1 a 222-29 | Suports per decidir (vegeu sota) |
-| **Llei 39/2006** i **Decret llei 7/2026** | Dependència. Una mateixa resolució hi fa constar el grau de discapacitat |
+| **Llei 39/2006** i **Decret llei 7/2026** | Des del 2026 la llei defineix el **projecte de vida** (art. 2.10), les **activitats significatives** (2.12) i les **restriccions** i subjeccions (2.14 i 2.15). Atenció sense subjeccions (14.6). Una mateixa resolució fa constar dependència i discapacitat |
 | **Llei 15/2026** | Discapacitat **intel·lectual** i **psicosocial** |
 | **Llei 12/2007** i **Decret 142/2010** | Sistema de serveis socials i Cartera |
 | **Llei 19/2020** | No-discriminació, també per salut mental |
@@ -455,7 +455,7 @@ El temari antic mesurava aquestes persones i després decidia per elles. La llei
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa llegida al BOE (desembre de 2026):** RDLeg 1/2013, text consolidat amb la Llei 4/2026 (última actualització, 3/10/2026), art. 1 a 7 bis, 10, 11, 13 bis, 37, 41 a 46 i 52 · Constitució, art. 49 (reforma del 15/02/2024) · Llei 13/2026 (BOE 17/11/2026), preàmbul, art. 222-1 a 222-19 i 222-26 a 222-33, i disposicions addicionals i transitòries. **Llegida per a temes anteriors:** Llei 39/2006, Decret llei 7/2026 i Llei 15/2026. **Cartera de serveis socials:** Decret 142/2010, en la publicació original (DOGC 5738).
+**Normativa llegida al BOE (desembre de 2026):** RDLeg 1/2013, text consolidat amb la Llei 4/2026 (última actualització, 3/10/2026), art. 1 a 7 bis, 10, 11, 13 bis, 37, 41 a 46 i 52 · Constitució, art. 49 (reforma del 15/02/2024) · Llei 13/2026 (BOE 17/11/2026), preàmbul, art. 222-1 a 222-19 i 222-26 a 222-33, i disposicions addicionals i transitòries. **Llegida per a altres temes:** Llei 39/2006, art. 2, 4 i 14, Decret llei 7/2026 i Llei 15/2026. **Cartera de serveis socials:** Decret 142/2010, en la publicació original (DOGC 5738).
 
 **Dades:** Idescat, *Persones amb reconeixement legal de la discapacitat*, 2025 (actualització del 27/03/2026) · Dincat i Granés Fundació, *Segon informe de la situació de les persones amb discapacitat intel·lectual a Catalunya* (2024), resum executiu · Dincat, *L'envelliment en la discapacitat intel·lectual*, en lectura fàcil (2024) · Dincat, memòria del 2024 · Salut Mental Catalunya, document sobre envelliment (2025) · UAB i Spora Sinergies per a Obertament (2016) i Obertament, estudi a les organitzacions catalanes (2023), a través de premsa.
 

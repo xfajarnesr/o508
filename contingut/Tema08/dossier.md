@@ -368,7 +368,7 @@ El **Programa Salut i Escola** és el recurs que més sovint s'oblida. Una infer
 La pubertat arriba sense demanar permís i a cadascú quan li toca. No podem triar el moment, però sí què s'hi troben: informació abans d'hora o silenci, cabines o vergonya, una pregunta o un «ja et passarà». Hall hi va veure una tempesta. Nosaltres podem fer una altra cosa: **no podem parar la pluja, però sí ser el lloc on aixoplugar-se**.
 :::
 
-**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar), 31 (risc, violència i com es rep una revelació), 12 (educació per a la salut), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
+**Enllaços amb altres temes:** 9 (cognició, moral, identitat i amistats), 7 (socialització), 13 (intervenció familiar), 31 (risc, violència i com es rep una revelació), 12 (educació per a la salut), 59 (salut mental a l'adolescència), 65 (habilitats socials), 69 (el TIS a l'institut), 18 (projectes d'animació) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

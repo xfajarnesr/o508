@@ -129,7 +129,7 @@ Les dades dels CDIAP ajuden a situar la freqüència. El 2025, els trastorns del
 
 ## 4.3 Senyals d'alerta ★
 
-Els senyals d'alerta no són un diagnòstic. Diuen que cal mirar millor i parlar-ne amb la família. Aquests són orientatius (basats en les fites dels CDC, 2022, que assoleixen almenys el 75 % dels infants d'aquella edat):
+Els senyals d'alerta no són un diagnòstic. Diuen que cal mirar millor i parlar-ne amb la família. Aquests són orientatius (basats en les fites dels CDC, revisió del desembre de 2026, que assoleixen almenys el 75 % dels infants d'aquella edat):
 
 | Edat | Convé consultar si… |
 |-----------|--------------------------------------------------------------------------|
@@ -221,7 +221,7 @@ Un infant que va bé amb suports els pot perdre en un canvi d'aula. El Decret 15
 
 - **De casa a l'escola.** Una familiarització gradual, amb la família a dins els primers dies i un adult de referència. Qui té més dificultats de regulació pot necessitar més dies, i això no és cap privilegi.
 - **D'un grup a un altre.** Visites prèvies a l'aula nova, un objecte conegut que l'acompanya i un full amb el que li funciona: com es calma, com demana, què evita.
-- **Del 0-3 a I3.** És la més delicada. Pot canviar tot alhora: centre, ràtio, equip i servei de referència. Convé fer una reunió de traspàs a la primavera amb la família, l'escola nova, l'EAP i el CDIAP.
+- **Del 0-3 a I3.** És la més delicada. Pot canviar tot alhora: centre, ràtio, equip i servei de referència. Convé fer una reunió de traspàs a la primavera amb la família, l'escola nova, l'EAP i el CDIAP. Portar bolquer no és cap motiu per no entrar-hi: com s'aprèn a anar al lavabo és al tema 42.
 
 # 6 · Marc normatiu vigent a Catalunya ★
 
@@ -236,7 +236,7 @@ Un infant que va bé amb suports els pot perdre en un canvi d'aula. El Decret 15
 | **LOE** (LO 2/2006), reformada per la **LOMLOE** (LO 3/2020) | Art. 71 a 74: equitat, detecció primerenca, inclusió. L'educació especial, només quan el centre ordinari no pugui atendre les necessitats |
 | **LEC** (Llei 12/2009) | L'educació inclusiva és principi rector. Art. 20: carta de compromís educatiu |
 | **LDOIA** (Llei 14/2010) | Art. 50: sistema educatiu inclusiu per als infants amb discapacitat |
-| **LOPIVI** (LO 8/2021) | Protecció davant la violència i deure de comunicar |
+| **LOPIVI** (LO 8/2021) | Els càstigs físics, humiliants o denigrants són violència (art. 1.2). Deure de comunicar (art. 16) |
 | **Decret 150/2017** | Tres nivells de mesures (art. 7-11), PI (art. 12-14), detecció (art. 15), transicions (art. 16) |
 | **Decret 21/2023** | DUA (art. 2.5), tutoria (art. 10), famílies (art. 11), inclusió (art. 12), avaluació (art. 14) |
 | **Decret 282/2006** | Requisits dels centres de primer cicle |
@@ -414,7 +414,7 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 57 (observació i informes) i 69 (el TIS i la CAEI a primària i secundària).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes) i 69 (el TIS i la CAEI a primària i secundària).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -433,6 +433,6 @@ La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del p
 
 **Documents del Departament:** *Educació inclusiva* (documents per a l'organització i la gestió dels centres, actualització del 13/10/2026) · *Educació infantil* (mateixa col·lecció) · *Mesures i suports universals en el centre educatiu* (2019) · XTEC, mòduls professionals del CFGS d'Educació Infantil (16/05/2024) i d'Integració Social (04/07/2024).
 
-**Dades:** Departament de Drets Socials i Inclusió, balanç dels CDIAP 2025 (setembre de 2026) · Alegre i Pedró (dir.), *Anuari de l'Educació a Catalunya* (2026) · *Diari de la Discapacitat* (16/04, 14/09 i 24/09/2026) · CDC, *Learn the Signs. Act Early* (2022).
+**Dades:** Departament de Drets Socials i Inclusió, balanç dels CDIAP 2025 (setembre de 2026) · Alegre i Pedró (dir.), *Anuari de l'Educació a Catalunya* (2026) · *Diari de la Discapacitat* (16/04, 14/09 i 24/09/2026) · CDC, *Learn the Signs. Act Early* (revisió del 15/12/2026).
 
 **Llibres i referents:** Booth i Ainscow, *Index for Inclusion* (2000) · Bronfenbrenner, *L'ecologia del desenvolupament humà* (1979) · CAST, pautes del DUA · Dunst, pràctiques centrades en la família · UNESCO, *Declaració de Salamanca* (1994) · Warnock, *Special Educational Needs* (1978) · Marchesi, Coll i Palacios, *Desarrollo psicológico y educación*, vol. 3 (Alianza).

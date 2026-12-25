@@ -407,7 +407,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 
 ## 9.1 Situació d'aprenentatge: «Tres trobades»
 
-**Repte (12 hores, grup de 29):** un espai familiar demana un cicle de tres trobades per a famílies amb infants d'1 a 3 anys: el son, els àpats i les rebequeries. L'alumnat l'ha de dissenyar i n'ha de conduir una.
+**Repte (12 hores, grup de 29):** un espai familiar demana un cicle de tres trobades per a famílies amb infants d'1 a 3 anys: el son, els àpats i les rebequeries. L'alumnat l'ha de dissenyar i n'ha de conduir una. El contingut (hores de son, qui decideix quant es menja, què es fa davant d'una rebequeria) és al tema 42.
 
 | Fase | Què fa l'alumnat | Hores | CA |
 |------------------|---------------------------------------------------|---------|------------|
@@ -429,7 +429,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 Una família que se sent capaç, un educador que pregunta i s'espera cinc segons, un company que et necessita per acabar. No són tres recursos cars, però cap no surt sol: es planifiquen, s'entrenen i s'avaluen. Perquè un infant arriba fins on arriba, però **surt de casa cap on algú l'espera**.
 :::
 
-**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats) i 62 (planificació).
+**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 42 (hàbits en la infància), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats) i 62 (planificació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

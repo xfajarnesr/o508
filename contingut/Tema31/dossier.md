@@ -212,7 +212,7 @@ La llei els vol **oberts, integrats al barri i organitzats en unitats petites**,
 | **CREI** (centre residencial d'educació intensiva) | Adolescents amb alteracions greus de conducta. Les restriccions de sortida tenen límits i control de la Fiscalia (art. 133) |
 | **Pisos i programes per a joves** | Preparar la vida adulta a partir dels 16 anys (art. 146). Vegeu el tema 9 |
 
-Cada infant té un **projecte educatiu individual** (PEI) i un educador de referència. Té dret a participar-hi, a la intimitat, a queixar-se i a rebre visites (art. 134). Cap mesura correctora pot tocar el menjar, les visites, l'escola ni la dignitat (art. 142). L'equip tècnic informa de l'evolució cada **sis mesos** (art. 122).
+Cada infant té un **projecte educatiu individual** (PEI) i un educador de referència. Té dret a participar-hi, a la intimitat, a queixar-se i a rebre visites (art. 134). Cap mesura correctora pot tocar el menjar, les visites, l'escola ni la dignitat (art. 142). La contenció **mecànica** hi està prohibida, i la física és l'últim recurs, amb avís immediat a la Fiscalia (LO 1/1996, art. 21 ter; tema 66). L'equip tècnic informa de l'evolució cada **sis mesos** (art. 122).
 
 ::: {custom-style="Alerta"}
 **⚠ No els barregis.** Un **centre obert** és de dia i l'infant dorm a casa seva. Un **CRAE** és residencial. I un **centre educatiu de justícia juvenil** és per complir una mesura penal: els «centros de reforma» del temari antic no són protecció.
@@ -260,7 +260,7 @@ I l'equip s'ha de cuidar. Escoltar dolor cada setmana desgasta, i la **supervisi
 | **Ordre BSF/331/2013** | Llistes d'indicadors de risc i de protecció |
 | **Codi civil de Catalunya**, llibre segon | Desemparament (art. 221-62 a 221-70) i adopció (art. 235-30 i següents) |
 | **LOPIVI** (LO 8/2021) | **Art. 1:** què és violència. **15:** deure de tothom. **16:** deure reforçat dels professionals. **35:** coordinació de benestar |
-| **LO 1/1996** i **Llei 26/2015** | Marc estatal de protecció. Certificat negatiu de delictes sexuals per treballar amb menors |
+| **LO 1/1996** i **Llei 26/2015** | Marc estatal de protecció. **Art. 21 ter:** contencions als centres. Certificat negatiu de delictes sexuals per treballar amb menors |
 | **Decret 110/2025**, de 3 de juny | La DGAIA passa a ser la **DGPPIA** |
 | **Decret de valoració de famílies** (24/11/2026) | Terminis i requisits per acollir i adoptar. Actualitza el Decret 2/1997 |
 
@@ -389,7 +389,7 @@ I l'equip s'ha de cuidar. Escoltar dolor cada setmana desgasta, i la **supervisi
 La protecció no comença en un despatx de la DGPPIA. Comença en un menjador, en un pati o en un canvi de bolquers, quan algú veu una cosa que no encaixa i no la deixa passar. No li demanem que n'estigui segur, ni que ho resolgui. Li demanem que miri, que escolti, que ho digui a qui toca i que **l'endemà hi torni a ser**.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat) i 63 (serveis socials).
+**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 66 (contencions i mesures correctores), 42 (quan es perd un hàbit), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat) i 63 (serveis socials).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -414,5 +414,5 @@ La protecció no comença en un despatx de la DGPPIA. Comença en un menjador, e
 **Llibres i referents:** Barudy i Dantagnan, *Los buenos tratos a la infancia* (Gedisa) · Belsky, model ecològic del maltractament (1980) · Bowlby, *Una base segura* · Bronfenbrenner, *L'ecologia del desenvolupament humà* (1979) · Cyrulnik, *Els aneguets lletjos* · Kempe i altres, «The Battered-Child Syndrome», *JAMA* (1962).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** El **número i el text** del decret del 24/11/2026. L'articulat complet del **Decret 63/2022** i de l'**Ordre BSF/331/2013**, vistos només en extracte. Les xifres de la **DGPPIA** d'abril de 2026, que venen de premsa. La data del **protocol educatiu** i si n'hi ha un de nou adaptat a la LOPIVI. La **LO 1/1996** i la **Llei 26/2015**, no llegides al text oficial. I els **anys i les formulacions** dels autors clàssics.
+**⚠ Pendent de contrastar.** El **número i el text** del decret del 24/11/2026. L'articulat complet del **Decret 63/2022** i de l'**Ordre BSF/331/2013**, vistos només en extracte. Les xifres de la **DGPPIA** d'abril de 2026, que venen de premsa. La data del **protocol educatiu** i si n'hi ha un de nou adaptat a la LOPIVI. La **Llei 26/2015** i la resta de la **LO 1/1996** (només se n'han llegit els art. 21 ter, 27 i 28). I els **anys i les formulacions** dels autors clàssics.
 :::

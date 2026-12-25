@@ -391,7 +391,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi. La intervenció social li dona la volta a la pregunta: **què hem fet nosaltres perquè no pugui entrar?** De vegades la resposta és un curs. Però moltes vegades és un autobús, un full de padró o una trucada sense adreça. Formem professionals que sàpiguen veure la diferència.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats) i 69 (models d'aculturació).
+**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats), 69 (models d'aculturació) i 59 (estigma en salut mental).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

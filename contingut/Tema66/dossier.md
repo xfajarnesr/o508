@@ -233,10 +233,11 @@ El consentiment no és un tràmit del primer dia. Una persona que no parla tamb�
 
 | Norma | Què n'has de dir |
 |------------------------------|--------------------------------------------------------------------|
-| **Llei 39/2006, art. 14.2 i 14.6** | La persona **participa** en el disseny i el seguiment dels seus suports. Cap subjecció física, mecànica ni farmacològica, excepte en urgència vital, amb prescripció i consentiment **cas per cas**. Els consentiments genèrics no valen |
+| **Llei 39/2006, art. 2.14, 2.15, 14.2 i 14.6** | Defineix què és una **restricció** i què és una **subjecció**, també la farmacològica. La persona **participa** en el disseny i el seguiment dels seus suports. Cap subjecció física, mecànica ni farmacològica, excepte en urgència vital, amb prescripció i consentiment **cas per cas**. Els consentiments genèrics no valen |
 | **Llei 12/2007, art. 12.1** | Residències i centres de dia: intimitat (g), participar en les decisions (i) i no ser immobilitzat sense prescripció (p). En cas de perill imminent, es justifica per escrit i es comunica a la Fiscalia |
 | **RDLeg 1/2013, art. 13 bis** | Salut mental comunitària i amb consentiment. Contencions, només excepcionals |
 | **LDOIA (Llei 14/2010), art. 142** | Mesures correctores en centres: han de ser educatives. Prohibits els càstigs corporals i privar de menjar, de visites familiars o d'anar a l'escola |
+| **LOPIVI (LO 8/2021), art. 1.2** | El càstig físic, humiliant o denigrant és **violència** contra la infància |
 | **LO 1/1996, art. 21 ter** | Centres de protecció: primer prevenció i **desescalada**. **Prohibida la contenció mecànica**. La física, últim recurs, amb personal format i avís immediat a l'entitat pública i a la Fiscalia |
 | **Codi civil de Catalunya, art. 236-17.4** | Els progenitors poden corregir els fills amb finalitat educativa, de manera proporcionada i amb respecte a la dignitat i a la integritat física i psíquica |
 | **LEC (Llei 12/2009), art. 37** | A l'escola, faltes greus i sancions. La mediació, al Decret 279/2006 |
@@ -412,7 +413,7 @@ Una estrella daurada pot enganxar-se a un calendari durant vint-i-dos dies sense
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa llegida al BOE (desembre de 2026):** Llei 39/2006, art. 14 (redacció de la Llei 4/2026) · LO 1/1996, art. 21 ter, 27 i 28 (última actualització, 5/06/2021) · Llei 14/2010, art. 142 · Llei 12/2007, art. 12 · Codi civil de Catalunya, art. 236-17 (redacció de la Llei 10/2017) · Llei 12/2009, art. 37 · Llei 4/2023, art. 17. **Llegida per al tema 59:** RDLeg 1/2013, art. 13 bis.
+**Normativa llegida al BOE (desembre de 2026):** Llei 39/2006, art. 2 i 14 (redacció de la Llei 4/2026) · LO 1/1996, art. 21 ter, 27 i 28 (última actualització, 5/06/2021) · Llei 14/2010, art. 142 · Llei 12/2007, art. 12 · Codi civil de Catalunya, art. 236-17 (redacció de la Llei 10/2017) · Llei 12/2009, art. 37 · Llei 4/2023, art. 17. **Llegida per a altres temes:** RDLeg 1/2013, art. 13 bis · LOPIVI, art. 1.
 
 **Documents:** Departament d'Educació i Departament de Salut, *Estratègies de suport a la regulació de la conducta i abordatge de les desregulacions conductuals als centres educatius* (2024), en resum · Direcció General d'Educació Inclusiva i CRETDIC, *Alumnat amb dificultat de regulació de la conducta* (curs 2026-2027), a través de la ressenya del Servei Educatiu del Baix Empordà (13/11/2026) · Preinscripció als IFE, Generalitat (2026) · XTEC, mòduls d'Integració Social (04/07/2024) i d'Educació Infantil (16/05/2024).
 

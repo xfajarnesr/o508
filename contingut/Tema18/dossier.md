@@ -166,7 +166,7 @@ Si tots els objectius són de resultat, estàs programant una agenda.
 | **Formació** | Taller, monitoratge, curs de so | Donar eines perquè en facin de pròpies |
 | **Creació i expressió** | Teatre comunitari, mural, ràdio | Que cadascú hi posi alguna cosa seva |
 | **Lleure i joc** | Casal, jocs a la plaça, sortida | Crear relació sense gaire exigència |
-| **Suport associatiu** | Cessió de sala, ajuda per fer una associació | Que el grup continuï sol |
+| **Suport associatiu** | Cessió de sala, ajuda per fer una associació (tres persones o més; tema 21) | Que el grup continuï sol |
 
 Una bona programació fa **camí**: algú ve a un concert, s'apunta a un taller i al cap d'un any porta el taller. Per això les activitats no es posen a l'agenda per omplir-la, sinó per lligar-les.
 
@@ -233,7 +233,7 @@ Un taller costa 480 € fixos (professional i sala) i 3 € de material per pers
 
 En un projecte d'animació hi solen conviure el tècnic superior en Animació Sociocultural i Turística (TASOCT), monitors i directors de lleure, talleristes, personal de l'equipament i **voluntariat**. L'**organigrama** diu qui depèn de qui. Tan important com això és una **reunió setmanal curta** amb acords escrits.
 
-El voluntariat té una llei pròpia, la **Llei 25/2015**, que des del 2023 es diu *del voluntariat i l'associacionisme*. En la pràctica vol dir quatre coses: un acord per escrit, formació, assegurança i una persona de referència. **No substitueix llocs de treball.**
+El voluntariat té una llei pròpia, la **Llei 25/2015**, que des del 2023 es diu *del voluntariat i l'associacionisme*. En la pràctica vol dir quatre coses: un acord per escrit, formació, assegurança i una persona de referència (art. 8 i 11). **No substitueix llocs de treball.**
 
 ## 6.2 Activitats amb menors: el Decret 267/2016 ★
 
@@ -339,7 +339,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 | **Decret 267/2016**, lleure amb menors | Art. 4 (equip i titulació), 5 (assegurances), 10 (comunicació), 12 (documents) i 16 (discapacitat). Va substituir el Decret 137/2003 |
 | **Llei 11/2009** i **Decret 112/2010**, espectacles i activitats recreatives | Art. 80 (assegurances), 108 a 114 (actes extraordinaris). Excepció comunitària: **Llei 5/2017** |
 | **Llei 11/2023**, foment de l'associacionisme | Art. 11 (coproduir i coavaluar les polítiques), 15 (assessorament), 17 (finançament), 19 (espais) |
-| **Llei 25/2015**, del voluntariat i l'associacionisme | Drets i deures de voluntaris i entitats |
+| **Llei 25/2015**, del voluntariat i l'associacionisme | Art. 8: drets de les persones voluntàries. Art. 11: deures de l'entitat |
 | **Llei 33/2010**, de polítiques de joventut | Marc dels plans locals i del *Pla nacional de joventut 2030* |
 | **Llei 13/2014**, d'accessibilitat, i **Llei 17/2015**, d'igualtat | Accessibilitat i perspectiva de gènere des del disseny |
 | **RD 1684/2011** i **Ordre ENS/73/2017** | Títol i currículum del CFGS d'Animació Sociocultural i Turística |
@@ -498,5 +498,5 @@ Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li l
 **Llibres i referents:** Ander-Egg, *Metodología y práctica de la animación sociocultural* · Trilla (coord.), *Animación sociocultural* (Ariel, 1997) · Trilla i Novella, «Educación y participación social de la infancia» (*Revista Iberoamericana de Educación*, 26, 2001) · Ventosa, *Desarrollo y evaluación de proyectos socioculturales* (CCS, 2001) · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017** i les obligacions concretes de la **Llei 25/2015**. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. L'informe complet de l'**Enquesta 2025** no era accessible.
+**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017**. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. L'informe complet de l'**Enquesta 2025** no era accessible.
 :::

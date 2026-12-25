@@ -14,8 +14,8 @@
 | 2 Desenvolupament comunitari | Quatre elements, tres protagonistes i un procés | 4 |
 | 3 Principis d'intervenció | «PAR»: participació, autodeterminació i ritme propi | 5 |
 | 4 Àmbits actuals | Per sector, per edat, per territori i per problema | 6 |
-| 5 Models i recursos | Quatre maneres de fer. El primer recurs és la gent | 6 |
-| 6 Anàlisi de l'entorn | Llegir, caminar, escoltar, dibuixar i tornar | 7 |
+| 5 Models i recursos | Quatre maneres de fer. El primer recurs és la gent | 7 |
+| 6 Anàlisi de l'entorn | Llegir, caminar, escoltar, dibuixar i tornar | 8 |
 | 7 Marc normatiu | Llei 12/2007 (art. 5.h i 17.h) i Llei 11/2022 de barris | 9 |
 | 8 Cas pràctic | La perruqueria que no sortia al mapa | 10 |
 | 9 Del tema al supòsit | Una urbanització a quatre quilòmetres del poble. Cas resolt | 10 |
@@ -121,7 +121,7 @@ Per Marchioni, un procés comunitari necessita **tres protagonistes**: l'**admin
 
 ## 4.2 On es fa avui, a Catalunya ★
 
-- **Acció comunitària inclusiva.** La Generalitat i els ens locals la financen amb la **fitxa 52** del contracte programa de serveis socials. La fan els **ETAC** (equips tècnics d'acció comunitària), que tenien 3,4 persones de mitjana el 2024.
+- **Acció comunitària inclusiva.** La Generalitat i els ens locals la financen amb la **fitxa 52** del contracte programa de serveis socials. La fan els **ETAC** (equips tècnics d'acció comunitària), que tenien 3,4 persones de mitjana el 2024. Al conveni **2027-2030**, l'acció comunitària i preventiva és un dels sis àmbits (tema 21).
 - **Regeneració urbana.** La **Llei 11/2022** financia programes que han de barrejar obres, transició ecològica i **acció sociocomunitària** (art. 12). A la segona convocatòria, resolta el novembre de 2026, s'hi van presentar **117 municipis** i es van triar **33 projectes**, amb **355 milions** de la Generalitat (premsa).
 - **Educació.** Els **plans educatius d'entorn** lliguen escola, famílies, municipi i entitats. Són un contingut del mòdul de Desenvolupament comunitari.
 - **Salut comunitària.** Els centres d'atenció primària treballen amb **actius de salut** i fan **prescripció social**: recomanen una coral, un hort o un grup de caminar igual que un tractament.
@@ -183,7 +183,7 @@ La *Guia per elaborar un mapa comunitari* de la Generalitat (octubre de 2026) se
 **◆ La prova de l'agost.** Per saber què aguanta un barri, pregunta què hi continua funcionant **la segona setmana d'agost**. El que queda obert, i qui es truca, és la xarxa de debò. (Elaboració pròpia.)
 :::
 
-El **teixit associatiu** mereix una mirada a part: quantes entitats hi ha, qui hi mana i des de quan, si entra gent nova i amb quines altres es parlen. Per fer una associació calen **tres persones**, un acord i uns estatuts (LO 1/2002, art. 5). Que sigui fàcil crear-la no vol dir que sigui fàcil que visqui.
+El **teixit associatiu** mereix una mirada a part: quantes entitats hi ha, qui hi mana i des de quan, si entra gent nova i amb quines altres es parlen. Per fer una associació calen **tres persones**, un acord i uns estatuts (Codi civil de Catalunya, art. 321-1, i LO 1/2002, art. 5). Que sigui fàcil crear-la no vol dir que sigui fàcil que visqui.
 
 # 6 · Anàlisi d'entorns comunitaris ★
 
@@ -258,7 +258,7 @@ Amb els mapes a la paret, el grup respon quatre preguntes: **què ens preocupa i
 | **Decret 163/2025** | Desplega la Llei 11/2022 i crea l'Oficina Tècnica de Barris i Viles |
 | **Llei 10/2014**, art. 40 i 46 | Què és un procés de participació i les seves quatre fases |
 | **Llei 7/1985**, art. 69, 70 bis i 72 | Els ajuntaments han de regular la participació i donar suport a les associacions. Des del 23/10/2026, la informació municipal ha de ser **accessible i comprensible** (reforma de la **Llei 4/2026**) |
-| **LO 1/2002**, art. 5 | Associació: tres persones o més, acord i estatuts |
+| **Codi civil de Catalunya**, art. 321-1, i **LO 1/2002**, art. 5 | Associació: tres persones o més, acord i estatuts. A Catalunya mana el Codi civil |
 | **Llei 6/2026**, del tercer sector social | El voluntariat complementa i no substitueix (art. 5.4) |
 
 Una dada de la Llei 7/1985 que sorprèn: el veïnat pot portar una proposta al ple. Cal la signatura del **20 %** de l'electorat fins a 5.000 habitants, del **15 %** fins a 20.000 i del **10 %** a partir d'aquí (art. 70 bis.2).
@@ -424,7 +424,7 @@ A Chicago, el barri que va resistir la calor no tenia més serveis. Tenia una bo
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa llegida al BOE (desembre de 2026):** Llei 12/2007, art. 5, 16 i 17 · Llei 11/2022, art. 1 a 13, 15 i 16 (text consolidat, vigent des de l'1/01/2026) · Llei 10/2014, art. 40 i 46 · Llei 7/1985, art. 69, 70 bis i 72 · Estatut, art. 43 · LO 1/2002, art. 5. **En extracte:** Llei 11/2022, art. 17, 20 i 25 · Llei 11/2025, art. 7.
+**Normativa llegida al BOE (desembre de 2026):** Llei 12/2007, art. 5, 16 i 17 · Llei 11/2022, sencera (text consolidat, vigent des de l'1/01/2026) · Llei 10/2014, art. 40 i 46 · Llei 7/1985, art. 69, 70 bis i 72 · Estatut, art. 43 · LO 1/2002, art. 5. **Llegit per al tema 21:** Codi civil de Catalunya, art. 321-1 i 321-2. **En extracte:** Llei 11/2025, art. 7.
 
 **Documents i dades:** Departament de Drets Socials i Inclusió, *Guia per elaborar un mapa comunitari* (octubre de 2026) · *Avaluació dels plans, programes i projectes d'acció comunitària. Resum executiu 2024* (desembre de 2025) · Pressupostos de la Generalitat 2026, memòria del programa de barris · Ràdio Balaguer, segona convocatòria del Pla de Barris i Viles (12/11/2026) · Departament de Salut, document de síntesi d'acció comunitària en salut (febrer de 2026) · XTEC, mòduls d'Animació Sociocultural i Turística (20/04/2024).
 
@@ -433,5 +433,5 @@ A Chicago, el barri que va resistir la calor no tenia més serveis. Tenia una bo
 **Referents:** Marchioni, *Planificación social y organización de la comunidad* i *Comunidad, participación y desarrollo* · Rothman, *Three Models of Community Organization* · Kretzmann i McKnight, *Building Communities from the Inside Out* (1993) · Barbero i Cortès, *Trabajo comunitario, organización y desarrollo social* (2005) · Ander-Egg, *Metodología y práctica del desarrollo de la comunidad*.
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Les **formulacions i els anys dels autors** (definició de Nacions Unides, Rothman, Kretzmann i McKnight) i la **història catalana** de l'apartat 2.3 són les habituals i no s'han comprovat a l'original. De **Klinenberg** i de **Big Local** s'han llegit fonts secundàries. Les xifres de la **segona convocatòria** venen de premsa, i alguna nota parla de 34 municipis i no de 33 projectes. No s'ha llegit el text de la **fitxa 52** ni el del **Decret 163/2025**, ni s'ha comprovat com queda l'acció comunitària a l'**Acord marc 2027-2030**. A Catalunya, el règim de les associacions és al **llibre tercer del Codi civil**, que no s'ha pogut consultar.
+**⚠ Pendent de contrastar.** Les **formulacions i els anys dels autors** (definició de Nacions Unides, Rothman, Kretzmann i McKnight) i la **història catalana** de l'apartat 2.3 són les habituals i no s'han comprovat a l'original. De **Klinenberg** i de **Big Local** s'han llegit fonts secundàries. Les xifres de la **segona convocatòria** venen de premsa, i alguna nota parla de 34 municipis i no de 33 projectes. No s'ha llegit el text de la **fitxa 52** ni el del **Decret 163/2025**, ni el del conveni **2027-2030**. Se sap que l'acció comunitària i preventiva n'és un dels sis àmbits (tema 21).
 :::

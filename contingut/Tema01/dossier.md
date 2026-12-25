@@ -190,7 +190,7 @@ A Catalunya, la llei dibuixa un sistema de **responsabilitat pública i provisi�
 
 El **30 de maig de 2026** va entrar en vigor la **Llei 6/2026, de 28 de maig, del tercer sector social**, la primera que el regula a Catalunya. Citar-la demostra que estàs al dia.
 
-- **Qui en forma part** (art. 2): entitats privades, amb personalitat pròpia, **sense ànim de lucre**, amb seu i activitat a Catalunya i nascudes de la iniciativa ciutadana. Hi caben associacions, fundacions, cooperatives d'iniciativa social, empreses d'inserció i centres especials de treball d'iniciativa social. Reconeix com a entitats singulars **Càritas, Creu Roja i ONCE**.
+- **Qui en forma part** (art. 2): entitats privades, amb personalitat pròpia, **sense ànim de lucre**, amb seu i activitat a Catalunya i nascudes de la iniciativa ciutadana. Hi caben associacions, fundacions, cooperatives d'iniciativa social, empreses d'inserció i centres especials de treball d'iniciativa social, que des de l'octubre de 2026 es diuen **empreses d'iniciativa social per a la inclusió laboral** (Llei 4/2026, disposició addicional quarta; vegeu el tema 59). Reconeix com a entitats singulars **Càritas, Creu Roja i ONCE**.
 - **Principis** (art. 4): democràcia, transparència, autonomia, cohesió social, igualtat i interès general.
 - **Voluntariat** (art. 5.4): complementa el personal remunerat i **no el substitueix**.
 - **Relació amb l'Administració** (art. 8): preferentment, acció concertada social i gestió delegada.
@@ -294,7 +294,7 @@ El tècnic o tècnica d'integració social intervé **dins d'un equip**. Acompan
 | **Estatut** (LO 6/2006) | Art. 24 drets en serveis socials (i 24.4, tercer sector), 42 cohesió, **166 competència exclusiva** |
 | **Llei 12/2007**, de serveis socials | Art. 3 finalitat, **5 principis**, 7 situacions, **9 i 10 drets**, 14 sistema públic, 69 iniciativa social i mercantil |
 | **Llei 6/2026**, del tercer sector social | Art. 2 qui en forma part, 4 principis, 5.4 voluntariat, 8 instruments, 11 Consell de Diàleg Civil |
-| **Llei 25/2015**, del voluntariat i l'associacionisme | Drets i deures de qui fa voluntariat i de les entitats |
+| **Llei 25/2015**, del voluntariat i l'associacionisme | Art. 8: formació, full de compromís, assegurança i participar en el disseny. Art. 11: deures de l'entitat (tema 21) |
 | **Llei 14/2017**, renda garantida de ciutadania | Prestació per a qui no té ingressos suficients |
 | **Decret 69/2020** | Acreditació, concert social i gestió delegada |
 | **Pilar europeu de drets socials** (2017) | Marc de la UE. El desplega l'**Estratègia contra la pobresa**, la primera, del **6 de maig de 2026** |
@@ -451,5 +451,5 @@ En sis-cents anys hem passat de l'almoina a la llei. Però cap llei no entra sol
 **Llibres i referents:** Esping-Andersen, *The Three Worlds of Welfare Capitalism* (1990) · Ferrera, «The "Southern Model" of Welfare in Social Europe» (1996) · McCord, «A Thirty-Year Follow-up of Treatment Effects», *American Psychologist* (1978) · Richmond, *Social Diagnosis* (1917) · Vives, *De subventione pauperum* (1526) · López-Cabanas i Chacón, *Intervención psicosocial y servicios sociales* (Síntesis, 1997).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** L'articulat de la **Constitució**, la **Carta social europea**, la **Llei 25/2015**, la **Llei 14/2017** i el **Decret 69/2020**, no rellegit ara. Les xifres d'**AIReF, Eurostat i OCHA**, que venen de premsa. Si s'ha aprovat la **llei d'instruments de provisió**. Les dates de Bismarck, Beveridge i la Creu Roja, i les formulacions dels **models teòrics**, que són coneixement general. I el pes del tercer sector: la llei diu l'1,06 % del PIB i la Taula, l'1,94 %.
+**⚠ Pendent de contrastar.** L'articulat de la **Constitució**, la **Carta social europea**, la **Llei 14/2017** i el **Decret 69/2020**, no rellegit ara. Les xifres d'**AIReF, Eurostat i OCHA**, que venen de premsa. Si s'ha aprovat la **llei d'instruments de provisió**. Les dates de Bismarck, Beveridge i la Creu Roja, i les formulacions dels **models teòrics**, que són coneixement general. I el pes del tercer sector: la llei diu l'1,06 % del PIB i la Taula, l'1,94 %.
 :::

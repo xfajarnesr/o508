@@ -19,7 +19,7 @@
 | 7 Marc normatiu | Llei 12/2007, art. 36 a 38, i Llei 19/2014, art. 12 | 10 |
 | 8 Cas pràctic | La Samira i els tallers buits: refer un projecte mal escrit | 11 |
 | 9 Del tema al supòsit | L'esquelet de qualsevol programa. Un cas resolt en esquema | 11 |
-| 10 Aplicació a l'aula de cicle | 0344 Metodologia de la intervenció social, RA2, RA4 i RA5 | 13 |
+| 10 Aplicació a l'aula de cicle | 0344 Metodologia de la intervenció social, RA2, RA4 i RA5 | 14 |
 | 11 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: del problema a la decisió següent.](img/mapa_D.png){width=16.6cm}
@@ -272,7 +272,7 @@ El **quadre de comandament** recull en un full pocs indicadors, amb responsable,
 
 *R: ho fa. A: en respon. C: se li consulta. I: se l'informa. Només hi pot haver una A per fila.*
 
-El **voluntariat** (Llei 25/2015) suma proximitat, però necessita selecció, formació, assegurança i una persona de referència. No ha de cobrir llocs de treball. I l'equip també s'ha de cuidar: la **supervisió** és un recurs, no un luxe.
+El **voluntariat** (Llei 25/2015, art. 8 i 11) suma proximitat, però necessita selecció, formació, assegurança i una persona de referència. No ha de cobrir llocs de treball. I l'equip també s'ha de cuidar: la **supervisió** és un recurs, no un luxe.
 
 ## 6.2 Els diners
 
@@ -319,7 +319,7 @@ Un projecte genera dades personals, i algunes són sensibles. Es recullen només
 | **Llei 19/2014**, de transparència | Art. 12: els plans han de dir actuacions, mitjans, terminis i memòria econòmica, i cal publicar com s'avaluen i amb quin resultat |
 | **Llei 17/2015**, d'igualtat efectiva de dones i homes | La variable **sexe**, a totes les enquestes i recollides de dades, i indicadors de discriminació múltiple (art. 56) |
 | **Decret 69/2020** | Acreditació, concert social i gestió delegada: com les entitats entren a la xarxa pública |
-| **Llei 25/2015**, del voluntariat i l'associacionisme | Drets i deures de les persones voluntàries i de les entitats |
+| **Llei 25/2015**, del voluntariat i l'associacionisme | Art. 8: drets de les persones voluntàries, també el de participar en el disseny i l'avaluació. Art. 11: deures de l'entitat |
 | **RD 1074/2012**, modificat pel **RD 500/2024**, i **Ordre ENS/162/2017** | Títol i currículum del CFGS d'Integració Social. Elaborar projectes és la primera competència professional del títol |
 
 ## 7.1 Com es planifica el sistema català ★
@@ -331,7 +331,7 @@ Al territori, la peça que ho connecta tot és el conveni entre la Generalitat i
 La participació no és opcional: hi ha un Consell General, consells territorials i consells locals (art. 49 i següents), i tot procés ha de tenir **informació, debat i retorn** (art. 56).
 
 ::: {custom-style="Alerta"}
-**⚠ Dues dades per estar al dia (desembre de 2026).** El darrer pla estratègic publicat és el de **2021-2024** i no consta que se n'hagi aprovat un de nou. En canvi, els diners sí que tenen relleu: el contracte programa 2022-2025, prorrogat per al 2026, deixa pas al de **2027-2030**. És una bona crítica per a l'oral: hi ha pressupost per a quatre anys, però el pla que n'hauria de fixar les prioritats està vençut.
+**⚠ Dues dades per estar al dia (desembre de 2026).** El darrer pla estratègic publicat és el de **2021-2024** i no consta que se n'hagi aprovat un de nou. En canvi, els diners sí que tenen relleu: el contracte programa 2022-2025, prorrogat per al 2026, deixa pas al de **2027-2030**. És una bona crítica per a l'oral: hi ha pressupost per a quatre anys, però el pla que n'hauria de fixar les prioritats està vençut. Si el cas és de gent gran, hi ha un document més recent: l'**Estratègia per una Societat Longeva**, del setembre de 2026 (tema 11).
 :::
 
 # 8 · Cas pràctic breu: la Samira i els tallers buits ★
@@ -374,7 +374,7 @@ La participació no és opcional: hi ha un Consell General, consells territorial
 **Enunciat (inventat, amb el format del 2023).** Riudalba és un municipi de muntanya de 6.200 habitants repartits en quatre nuclis. Hi viuen soles 138 persones de 80 anys o més. Fa sis anys que l'ajuntament destina 24.000 € anuals a activitats per a gent gran: una excursió, dos dinars i tallers al casal, que és al nucli central. Hi van «sempre les mateixes 45 persones». El casal només coneix 31 de les 138 que viuen soles. La infermera del CAP diu que n'hi ha que «només parlen amb la farmacèutica». Una entitat fa trucades i la parròquia fa visites, però «ningú no sap qui truca a qui». No hi ha cap memòria, «perquè la gent surt contenta». El consell comarcal, que gestiona els serveis socials bàsics, hi destina un tècnic en integració social a mitja jornada durant un any i demana un programa d'intervenció social amb objectius, calendari i pressupost.
 :::
 
-**Justifica.** *És un dret i un deure:* la Llei 12/2007 fa dels serveis bàsics un servei preventiu i comunitari, amb projectes comunitaris entre les seves funcions (art. 17), i demana planificar segons necessitats i equilibri territorial (art. 36). *La teoria hi dona suport:* en termes de Bradshaw, l'ajuntament atén la necessitat **expressada** (qui s'apunta) i no veu la **percebuda** per qui no surt de casa. *El cas ho mostra:* 107 persones que ningú no coneix i dues entitats que no es parlen. Si no s'hi intervé, l'aïllament es detectarà tard, quan ja sigui una caiguda, una depressió o un ingrés.
+**Justifica.** *És un dret i un deure:* la Llei 12/2007 fa dels serveis bàsics un servei preventiu i comunitari, amb projectes comunitaris entre les seves funcions (art. 17), i demana planificar segons necessitats i equilibri territorial (art. 36). L'Estatut reconeix el dret de les persones grans a viure amb dignitat (art. 18). *La teoria hi dona suport:* en termes de Bradshaw, l'ajuntament atén la necessitat **expressada** (qui s'apunta) i no veu la **percebuda** per qui no surt de casa. *El cas ho mostra:* 107 persones que ningú no coneix i dues entitats que no es parlen. Si no s'hi intervé, l'aïllament es detectarà tard, quan ja sigui una caiguda, una depressió o un ingrés.
 
 ::: {custom-style="Memoria"}
 **◆ Viure sol no és sentir-se sol.** A Catalunya viu sola el **30,5 %** de la població de 80 anys o més: el 37,9 % de les dones i el 17,8 % dels homes (Idescat, cens de 2021). Però la soledat no desitjada afecta més els joves de 18 a 34 anys (28,4 %) que els majors de 55 (12,4 %), segons el *Baròmetre* de 2024 de les fundacions ONCE i AXA. Per això el programa **primer pregunta** i després intervé.
@@ -464,7 +464,7 @@ El mateix mòdul és al CFGS d'Animació Sociocultural i Turística. El tema tam
 Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb criteri i acceptar que ens podem equivocar, i per això deixar escrit com ho sabrem. Les tècniques canvien, però la pregunta és sempre la mateixa: **què serà diferent per a aquestes persones quan acabem?** Si l'alumnat del cicle surt sabent fer-se-la, sabrà fer projectes en qualsevol servei.
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes) i 69 (pla de treball del TIS).
+**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes), 11 (gent gran) i 69 (pla de treball del TIS).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -479,14 +479,14 @@ Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb crit
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 7. Llei 12/2007, text consolidat (BOE, actualització del 04/07/2024) · Llei 19/2014 (DOGC 6780) · Decret llei 7/2026 (DOGC 9807, 02/12/2026).
+**Normativa:** la de l'apartat 7. Llei 12/2007, text consolidat (BOE, actualització del 04/07/2024; la del 13/07/2026 és al tema 63) · Llei 19/2014 (DOGC 6780) · Decret llei 7/2026 (DOGC 9807, 02/12/2026).
 
-**Documents:** *Pla estratègic de serveis socials 2021-2024* (Generalitat, 2020) · Acord marc 2027-2030: ACM i Govern.cat (23/09/2026) · Departament de Drets Socials i Inclusió, *Projectes integrals amb perspectiva comunitària: guia per a una acció local transformadora* (2024) · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
+**Documents:** *Pla estratègic de serveis socials 2021-2024* (Generalitat, 2020) · Acord marc 2027-2030: ACM i Govern.cat (23/09/2026) · Departament de Drets Socials i Inclusió, *Projectes integrals amb perspectiva comunitària: guia per a una acció local transformadora* (2024, reeditada el 2025; se'n parla al tema 21) · XTEC, mòduls professionals del CFGS d'Integració Social (04/07/2024).
 
 **Dades:** Idescat, *Enquesta de condicions de vida 2025* (05/02/2026) · Idescat, població que viu sola (cens de 2021) · Fundació ONCE i Fundació AXA, *Baròmetre de la soledat no desitjada a Catalunya 2024* (a través de betevé).
 
 **Llibres i referents:** Ander-Egg i Aguilar, *Cómo elaborar un proyecto* · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea) · Bradshaw, «The concept of social need» (1972) · Doran, regla SMART (1981) · Hanlon, mètode de priorització · Kaplan i Norton, quadre de comandament (1992) · Matus, planificació estratègica situacional · Stufflebeam, model CIPP · Weiss, teoria del canvi (1995).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** De la **Llei 25/2015** i el **Decret 69/2020**, només el títol i l'objecte. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. De l'**acord marc 2027-2030** se n'han llegit les notes oficials, no el text. I convé mirar abans de la prova si s'ha aprovat un nou pla estratègic.
+**⚠ Pendent de contrastar.** Del **Decret 69/2020**, vegeu el tema 63, que n'ha llegit el text original. Les dates i fórmules dels **autors clàssics** (Hanlon, PERT, marc lògic, SMART, CIPP) són les habituals als manuals, però no s'han comprovat a l'original. De l'**acord marc 2027-2030** se n'han llegit les notes oficials, no el text. I convé mirar abans de la prova si s'ha aprovat un nou pla estratègic.
 :::

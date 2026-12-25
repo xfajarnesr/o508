@@ -304,7 +304,7 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 | **Llei 10/2025** | Crea l'agència social i sanitària |
 
 ::: {custom-style="Memoria"}
-**◆ Què ha canviat el 2026, en cinc línies.** **1.** El **Decret llei 1/2026** (març) permet que el programa individual d'atenció a la dependència el faci directament el Departament, i no només els serveis bàsics (art. 17.d i 29.h). **2.** El **Decret llei 4/2026** (abril) permet resoldre'l alhora que es reconeix el grau. **3.** La **Llei 11/2026** (juliol) refà el sistema d'informació. **4.** La **Llei 15/2026** (novembre) posa al dia les paraules: *discapacitat intel·lectual* i *discapacitat psicosocial*. **5.** I a tot l'Estat, la **Llei 4/2026** (octubre) refà la dependència: teleassistència en qualsevol grau, atenció **sense subjeccions** i un servei o una prestació **transitoris** per als graus II i III mentre no hi ha plaça (art. 14.5 i 14.6).
+**◆ Què ha canviat el 2026, en cinc línies.** **1.** El **Decret llei 1/2026** (març) permet que el programa individual d'atenció a la dependència el faci directament el Departament, i no només els serveis bàsics (art. 17.d i 29.h). **2.** El **Decret llei 4/2026** (abril) permet resoldre'l alhora que es reconeix el grau. **3.** La **Llei 11/2026** (juliol) refà el sistema d'informació. **4.** La **Llei 15/2026** (novembre) posa al dia les paraules: *discapacitat intel·lectual* i *discapacitat psicosocial*. **5.** I a tot l'Estat, la **Llei 4/2026** (octubre) refà la dependència: teleassistència en qualsevol grau, atenció **sense subjeccions** i un servei o una prestació **transitoris** per als graus II i III mentre no hi ha plaça (art. 14.5 i 14.6). I per a la gent gran, el Govern té des del setembre l'**Estratègia per una Societat Longeva** (tema 11).
 :::
 
 ::: {custom-style="Alerta"}
@@ -436,7 +436,7 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 Parlem de places, de concerts i de ràtios, i és fàcil oblidar per què existeixen. Un servei social ben organitzat gairebé no es nota: el telèfon es despenja, la cara és coneguda i l'esmorzar arriba calent. **Quan falla l'organització, no falla un paper. Falla una promesa** que la llei fa a tothom i que algú, un matí qualsevol, necessita cobrar.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 57 (recollida d'informació), 19 (avaluació) i 69 (coordinació amb l'escola).
+**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 59 (serveis de discapacitat i salut mental), 57 (recollida d'informació), 19 (avaluació) i 69 (coordinació amb l'escola).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -152,7 +152,7 @@ Els límits d'edat ensenyen un buit que el tribunal agrairà sentir: qui perd o�
 
 ## 3.3 Comunicar-se és el primer suport
 
-Els **sistemes augmentatius i alternatius de comunicació (SAAC)** completen o substitueixen la parla. N'hi ha **sense ajuda** (gestos, signes) i **amb ajuda** (pictogrames, taulers, dispositius amb veu). Tres idees pràctiques: no frenen la parla, s'aprenen veient com **els altres també els fan servir**, i han de ser **sempre a l'abast**. Desar el comunicador perquè no es trenqui és com tapar la boca a algú.
+Els **sistemes augmentatius i alternatius de comunicació (SAAC)** completen o substitueixen la parla. N'hi ha **sense ajuda** (gestos, signes) i **amb ajuda** (pictogrames, taulers, dispositius amb veu). Tres idees pràctiques: no frenen la parla, s'aprenen veient com **els altres també els fan servir**, i han de ser **sempre a l'abast**. Desar el comunicador perquè no es trenqui és com tapar la boca a algú. Ara també ho diu la llei: tothom té dret als productes de suport que necessita, i ningú no el pot obligar a prescindir-ne (RDLeg 1/2013, art. 7.6).
 
 La **Llei 6/2022** reconeix l'accessibilitat **cognitiva**: lectura fàcil, pictogrames i espais que s'entenen. Quan es redacta un pla de treball que la persona no pot llegir, el pla no és seu.
 
@@ -191,7 +191,7 @@ La comissió de *The Lancet* (2024) calcula que un **45 %** dels casos de demèn
 | **Estimulació cognitiva** | Activitats variades de llenguatge, memòria i atenció, en grup i amb humor | Demència lleu o moderada |
 | **Orientació a la realitat** | Calendari, rellotge, senyals i rutines que situen | Desorientació lleu. Sense corregir a cada frase |
 | **Validació** | Respondre a l'emoció i no discutir la dada | Demència avançada |
-| **Activitat amb sentit** | Tasques que serveixen algú: parar taula, regar, ensenyar | Tothom |
+| **Activitat amb sentit** | Tasques que serveixen algú: parar taula, regar, ensenyar. La llei en diu **activitats significatives** | Tothom |
 
 **Què en sabem?** Una revisió Cochrane del 2023, amb **37 estudis i 2.766 persones**, conclou que l'estimulació cognitiva dona probablement un benefici **petit** en la cognició en demències lleus i moderades, i també millora la comunicació i la relació. Funciona més si es fa **dos cops per setmana** que un. Dir-ho amb aquesta mesura («petit i probable») fa més bon efecte que prometre miracles.
 
@@ -242,7 +242,7 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 :::
 
 ::: {custom-style="Alerta"}
-**⚠ Economia de fitxes mal feta.** Serveix per **guanyar** coses extres amb conductes concretes, un temps limitat. Si es treuen punts, si s'hi juguen drets (sortir, menjar, trucar a casa) o si no s'acaba mai, ja no és una tècnica: és un càstig amb gomets.
+**⚠ Economia de fitxes mal feta.** Serveix per **guanyar** coses extres amb conductes concretes, un temps limitat. Si es treuen punts, si s'hi juguen drets (sortir, menjar, trucar a casa) o si no s'acaba mai, ja no és una tècnica: és un càstig amb gomets. A més, treure punts **no millora** els resultats (28 estudis; Soares i altres, 2016). Com es fa bé és al tema 66.
 :::
 
 # 6 · Marc normatiu vigent a Catalunya ★
@@ -254,9 +254,9 @@ En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vin
 | Norma | Què n'has de dir |
 |-----------------------------|---------------------------------------------------------------------|
 | **Convenció de l'ONU** (2006) | Barreres, vida independent, accessibilitat i capacitat jurídica |
-| **RDLeg 1/2013**, amb la **Llei 6/2022** | Drets de les persones amb discapacitat, ajustos raonables i accessibilitat cognitiva. **Art. 4.2**, nou: la dependència de grau I equival a un 33 % de discapacitat, i la de grau II o III, a un 65 %, on una norma ho prevegi. No val per a impostos |
-| **Llei 39/2006**, amb els canvis de la **Llei 4/2026** (vigents des del 23/10/2026) | **Art. 2:** definicions. **Art. 4:** triar on i amb qui es viu. **Art. 14.6:** atenció sense subjeccions. **Art. 15:** catàleg, que ara inclou assistència personal, suports en habitatges i **productes de suport**. **Art. 19:** assistència personal, en qualsevol grau. **Art. 26:** graus. **DA 3a:** ajuts per a ajudes tècniques i adaptació de la llar |
-| **Llei 8/2021** | Fi de la incapacitació. Suports segons la voluntat i les preferències |
+| **RDLeg 1/2013**, amb la **Llei 6/2022** | Drets de les persones amb discapacitat, ajustos raonables i accessibilitat cognitiva. **Art. 4.2**, nou: la dependència de grau I equival a un 33 % de discapacitat, i la de grau II o III, a un 65 %, on una norma ho prevegi. No val per a impostos. **Art. 7.6:** dret als productes de suport. **Art. 13 bis:** salut mental comunitària i amb consentiment; contencions, només excepcionals |
+| **Llei 39/2006**, amb els canvis de la **Llei 4/2026** (vigents des del 23/10/2026) | **Art. 2:** definicions, amb quatre de noves: projecte de vida (2.10), activitats significatives (2.12), restriccions (2.14) i subjeccions (2.15). **Art. 4:** triar on i amb qui es viu. **Art. 14.6:** atenció sense subjeccions. **Art. 15:** catàleg, que ara inclou assistència personal, suports en habitatges i **productes de suport**. **Art. 19:** assistència personal, en qualsevol grau. **Art. 26:** graus. **DA 3a:** ajuts per a ajudes tècniques i adaptació de la llar |
+| **Llei 8/2021** | Fi de la incapacitació. Suports segons la voluntat i les preferències. Què passa amb les tuteles antigues és al tema 59 |
 | **Codi civil de Catalunya**, llibre segon, reformat per la **Llei 13/2026**, de 3 d'agost | Vigent des del **4 de febrer de 2027**. Tothom té dret als suports que necessiti per decidir (art. 222-1). N'hi ha de **no formalitzats** (222-11), **preventius** (222-14) i d'**assistència** (222-27), que pot ser per acompanyar, per cooperar o, com a excepció, per representar (222-29) |
 | **Decret llei 4/2026** (Pla CURA) | Mesures urgents per reduir l'espera en dependència. Uneix la valoració i el PIA en un sol pas |
 | **Decret llei 7/2026**, d'1 de desembre | **Art. 11:** la resolució de dependència fa constar també el grau de discapacitat que hi correspon. En vigor des del 3/12/2026 |
@@ -327,7 +327,7 @@ L'equivalència automàtica entre dependència i discapacitat és d'actualitat: 
 
 *Tres xifres pròpies:* 27 / 36 = **75 %** podrien menjar amb poca ajuda o cap. 29 / 48 = **60 %** dels càstigs cauen en tres persones: la tècnica no ensenya, assenyala. I 8 / 11 = **73 %** dels episodis són abans de dinar. *La contradicció del cas:* demanen autonomia i els tallen la carn. Demanen menys conductes i **han tancat la veu en un armari**. *Els quatre motius:* l'Arnau no el deixen, la Remei potser no pot, i la majoria no practica perquè no li toca. Gairebé ningú «no en sap». *Agents:* a favor, la direcció i les integradores. Amb recel, els monitors, que temen fer tard i prendre mal.
 
-**Abans del programa, el que és urgent.** **El mateix dia**, la tauleta torna a l'Arnau, amb una funda i un tauler de paper de reserva. **La mateixa setmana**, s'atura la petició de trasllat i s'atén el monitor mossegat: revisió mèdica, comunicació de l'accident i escolta. Es descarta que l'Arnau tingui dolor. Per a la **Remei** es demana visita mèdica, amb ella informada i acompanyada per qui triï. Amb la síndrome de Down, la demència pot començar abans que en la població general, però també pot ser la tiroide, l'oïda, la vista o una depressió. **No es diagnostica des del centre**, però es deixen de treure punts avui mateix. I la sortida del divendres torna a ser de **tothom**.
+**Abans del programa, el que és urgent.** **El mateix dia**, la tauleta torna a l'Arnau, amb una funda i un tauler de paper de reserva. **La mateixa setmana**, s'atura la petició de trasllat i s'atén el monitor mossegat: revisió mèdica, comunicació de l'accident i escolta. Es descarta que l'Arnau tingui dolor. Per a la **Remei** es demana visita mèdica, amb ella informada i acompanyada per qui triï. Amb la síndrome de Down, la demència pot començar molt abans que en la població general (la meitat dels diagnòstics, abans dels 54 anys; tema 59), però també pot ser la tiroide, l'oïda, la vista o una depressió. **No es diagnostica des del centre**, però es deixen de treure punts avui mateix. I la sortida del divendres torna a ser de **tothom**.
 
 **Proposa.** Programa **«Deixa-m'ho provar»**. Objectiu general: *que les persones de La Cotonera decideixin i facin més coses per elles mateixes cada dia, amb l'ajuda justa i amb veu pròpia.*
 
@@ -414,14 +414,14 @@ Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: pregunta
 
 ## 10.2 Bibliografia i fonts
 
-**Normativa:** la de l'apartat 6. Llei 39/2006, art. 2, 4, 14, 15, 19 i 26, i RDLeg 1/2013, art. 4, llegits al text consolidat del BOE (redacció de la Llei 4/2026, d'1 d'octubre) · Llei 13/2026, de 3 d'agost (BOE del 17/11/2026), en resum i per articles · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Llei 15/2026 (DOGC 9790, 09/11/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
+**Normativa:** la de l'apartat 6. Llei 39/2006, art. 2, 4, 14, 15, 19 i 26, i RDLeg 1/2013, art. 4 i 7, llegits al text consolidat del BOE (redacció de la Llei 4/2026, d'1 d'octubre) · Llei 13/2026, de 3 d'agost (BOE del 17/11/2026), en resum i per articles · Decret llei 7/2026 (DOGC 9807, 02/12/2026) · Llei 15/2026 (DOGC 9790, 09/11/2026) · Ordre DSI/151/2026, de 3 d'agost (PUA).
 
 **Dades:** Idescat, *Mercat de treball de les persones amb discapacitat 2024* (22/01/2026) i cens de 2021 · Departament de Justícia i CEJFE, *La reincidència en la justícia de menors* · Govern.cat, nota sobre El Segre (2025) · CatSalut, *Catàleg de prestacions ortoprotètiques* · ACAPPS, ajuts 2026 · premsa de l'1/12/2026 sobre la llista d'espera · XTEC, mòduls d'Integració Social (04/07/2024) i d'Atenció a Persones en Situació de Dependència (15/05/2024).
 
-**Recerca:** Woods i altres, *Cognitive stimulation…* (Cochrane, 2023) · Petrosino i altres, *Scared Straight…* (Cochrane, 2013) · Heath i altres, entrenament en comunicació funcional (2015) · Livingston i altres, *The Lancet Commission* (2024).
+**Recerca:** Woods i altres, *Cognitive stimulation…* (Cochrane, 2023) · Petrosino i altres, *Scared Straight…* (Cochrane, 2013) · Heath i altres, entrenament en comunicació funcional (2015) · Soares i altres, economia de fitxes (2016) · Fortea i altres, *The Lancet* (2020) · Livingston i altres, *The Lancet Commission* (2024).
 
 **Llibres i referents:** Bandura, *Social Learning Theory* (1977) · Caballo, *Manual de evaluación y entrenamiento de las habilidades sociales* (Siglo XXI) · Goldstein i altres, *Skillstreaming the Adolescent* (1980) · Mahoney i Barthel (1965) · Lawton i Brody (1969) · Verdugo, *Programa de habilidades sociales* (Amarú) · Zabala, model SETT.
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021**, el **Decret 209/2023** ni la **Llei 17/2010**. De la **Llei 13/2026** s'ha fet servir un extracte per articles, i falta veure què passa amb les assistències nomenades abans del febrer de 2027. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original.
+**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021**, el **Decret 209/2023** ni la **Llei 17/2010**. De la **Llei 13/2026** s'ha fet servir un extracte per articles. El règim transitori és llegit i explicat al tema 59. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original.
 :::

@@ -454,7 +454,7 @@ El **secret professional** té, doncs, un límit. Es comparteix amb l'equip el q
 Una fitxa plena tranquil·litza molt. Sembla que ja ho sabem tot d'algú. Però la informació que canvia una vida gairebé mai no té casella: és en un calaix, al dors d'un full o en un silenci de cinc segons. **La nevera la van mirar tots. Preguntar «què vas dinar ahir?», només un.** Formem professionals que facin aquesta pregunta.
 :::
 
-**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (sociograma i mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària) i 6 (dinàmica de grups).
+**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (sociograma i mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària) i 6 (dinàmica de grups).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
