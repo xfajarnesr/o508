@@ -1,0 +1,383 @@
+[
+ {
+  "id": "20.1",
+  "part": "Què és",
+  "t": "tria",
+  "q": "Segons Klinenberg, què va protegir la gent gran d'un dels dos barris de Chicago?",
+  "o": [
+   "Tenir on anar i algú que els coneixia",
+   "Tenir més serveis i més metges",
+   "Viure en pisos nous i amb aire condicionat",
+   "Tenir rendes més altes que al barri veí"
+  ],
+  "per": "Tots dos barris eren pobres. La diferència era al carrer: comerç, voreres plenes i relació.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "20.2",
+  "part": "Què és",
+  "t": "tria",
+  "q": "Quins són els quatre elements d'una comunitat, segons Marchioni?",
+  "o": [
+   "Territori, població, demandes i recursos",
+   "Territori, història, llengua i cultura",
+   "Població, entitats, serveis i pressupost",
+   "Administració, tècnics, veïnat i empreses"
+  ],
+  "per": "«Tot Poble Demana Recursos». Els lliguen els vincles i el sentiment de pertinença.",
+  "on": "què-és-una-comunitat"
+ },
+ {
+  "id": "20.3",
+  "part": "Què és",
+  "t": "tria",
+  "q": "Quina situació és desenvolupament comunitari?",
+  "o": [
+   "El veïnat decideix què vol canviar i s'organitza",
+   "L'ajuntament programa deu tallers gratuïts al barri",
+   "Un servei nou obre dues tardes per setmana al barri",
+   "L'equip atén més casos individuals que l'any passat"
+  ],
+  "per": "Les altres poden ser útils, però la gent hi assisteix o rep atenció, i no decideix.",
+  "on": "què-vol-dir-desenvolupar-la"
+ },
+ {
+  "id": "20.4",
+  "part": "Què és",
+  "t": "tria",
+  "q": "Quins són els tres protagonistes d'un procés comunitari?",
+  "o": [
+   "Administració, recursos tècnics i ciutadania",
+   "Ajuntament, Generalitat i Estat",
+   "Joves, persones adultes i gent gran",
+   "Entitats, empreses i voluntariat"
+  ],
+  "per": "Si falta la ciutadania, tenim un pla molt ben escrit que no és de ningú.",
+  "on": "els-tres-protagonistes"
+ },
+ {
+  "id": "20.5",
+  "part": "Què és",
+  "t": "tria",
+  "q": "Quina frase sobre la comunitat és certa?",
+  "o": [
+   "Pot ser molt unida i, alhora, molt tancada",
+   "És sempre el barri administratiu",
+   "Té una sola veu, que és la de les seves entitats",
+   "Només existeix quan hi arriba un equip tècnic"
+  ],
+  "per": "No és un bloc: hi ha qui mana i qui calla, i també pot excloure.",
+  "on": "què-és-una-comunitat"
+ },
+ {
+  "id": "20.6",
+  "part": "Principis i àmbits",
+  "t": "tria",
+  "q": "Què vol dir «PAR»?",
+  "o": [
+   "Participació, autodeterminació i ritme propi",
+   "Planificació, avaluació i recursos",
+   "Població, administració i relacions",
+   "Prevenció, autonomia i responsabilitat"
+  ],
+  "per": "Són els tres principis de Marchioni.",
+  "on": "dossier-principis-dintervencio"
+ },
+ {
+  "id": "20.7",
+  "part": "Principis i àmbits",
+  "t": "tria",
+  "q": "Una assemblea vota que no vol un pis per a persones refugiades. Què respon el professional?",
+  "o": [
+   "Que els drets dels altres no es voten, i fa que es coneguin",
+   "Que l'autodeterminació obliga a aplicar el que s'ha votat",
+   "Que l'assemblea queda dissolta i que ja decidirà l'ajuntament",
+   "Que ell és neutral i que només en pot aixecar acta"
+  ],
+  "per": "L'autodeterminació té un límit. El paper professional és crear contacte abans de decidir.",
+  "on": "dossier-principis-dintervencio"
+ },
+ {
+  "id": "20.8",
+  "part": "Principis i àmbits",
+  "t": "ordre",
+  "q": "Ordena les fases mínimes d'un procés de participació (Llei 10/2014).",
+  "o": [
+   "Informar",
+   "Proposar",
+   "Deliberar i valorar",
+   "Avaluar i retre comptes"
+  ],
+  "per": "Article 46. Cal dir des del primer dia què es pot decidir i què no.",
+  "on": "dossier-principis-dintervencio"
+ },
+ {
+  "id": "20.9",
+  "part": "Principis i àmbits",
+  "t": "tria",
+  "q": "«Bretxa digital» o «soledat» són una porta d'entrada de quin tipus?",
+  "o": [
+   "Un problema transversal",
+   "Un sector",
+   "Un territori ben delimitat",
+   "Una edat o un grup de població"
+  ],
+  "per": "Afecten sectors, edats i territoris diferents. El risc és reduir el barri al seu problema.",
+  "on": "quatre-portes-dentrada"
+ },
+ {
+  "id": "20.10",
+  "part": "Principis i àmbits",
+  "t": "tria",
+  "q": "Què és un ETAC?",
+  "o": [
+   "Un equip tècnic d'acció comunitària",
+   "Un espai territorial d'atenció al ciutadà",
+   "Una entitat del tercer sector acreditada",
+   "Un estudi d'àrees de conflicte"
+  ],
+  "per": "Els financen la Generalitat i els ens locals amb la fitxa 52 del contracte programa.",
+  "on": "on-es-fa-avui-a-catalunya"
+ },
+ {
+  "id": "20.11",
+  "part": "Principis i àmbits",
+  "t": "num",
+  "q": "Al Pla de Barris de Barcelona 2016-2020, quant va baixar la mala salut mental de les dones on es va invertir més?",
+  "r": 15.5,
+  "tol": 0.5,
+  "u": "%",
+  "per": "Un 15,5 % en termes relatius. Als homes no hi va haver millora.",
+  "on": "funciona-què-en-sabem"
+ },
+ {
+  "id": "20.12",
+  "part": "Principis i àmbits",
+  "t": "tria",
+  "q": "Quin risc té la participació si ningú no la vigila?",
+  "o": [
+   "Que hi guanyi més qui ja anava millor",
+   "Que l'administració perdi la competència",
+   "Que els efectes durin massa temps",
+   "Que les entitats deixin d'existir"
+  ],
+  "per": "Tenir temps, estudis i costum de parlar en públic ajuda a ser-hi.",
+  "on": "funciona-què-en-sabem"
+ },
+ {
+  "id": "20.13",
+  "part": "Models i recursos",
+  "t": "tria",
+  "q": "«Un estudi diu que hi falta un parc infantil, i es fa.» Quin model és?",
+  "o": [
+   "Planificació social",
+   "Acció social",
+   "Desenvolupament local",
+   "Basat en actius"
+  ],
+  "per": "El volant el porten els tècnics, amb dades. Límit: pot quedar buit.",
+  "on": "quatre-models-un-mateix-solar"
+ },
+ {
+  "id": "20.14",
+  "part": "Models i recursos",
+  "t": "tria",
+  "q": "Quin és el perill del model basat en actius?",
+  "o": [
+   "Que faci de coartada per no invertir-hi",
+   "Que generi massa conflicte amb l'ajuntament",
+   "Que només el puguin aplicar persones expertes",
+   "Que obligui a esperar un estudi molt llarg"
+  ],
+  "per": "Les capacitats del barri no substitueixen els drets ni els pressupostos.",
+  "on": "quatre-models-un-mateix-solar"
+ },
+ {
+  "id": "20.15",
+  "part": "Models i recursos",
+  "t": "tria",
+  "q": "El CAP, la farmàcia i una associació de veïns que hi participen. Què són, segons la guia de 2026?",
+  "o": [
+   "Agents",
+   "Demandes",
+   "Espais",
+   "Indicadors"
+  ],
+  "per": "Un agent és qui actua. El recurs és el servei, l'activitat o l'ajut.",
+  "on": "recursos-què-són-i-com-es-classifiquen"
+ },
+ {
+  "id": "20.16",
+  "part": "Models i recursos",
+  "t": "tria",
+  "q": "Per què la xarxa de suport mutu costa de veure?",
+  "o": [
+   "Perquè no surt a cap organigrama",
+   "Perquè està prohibit registrar-la",
+   "Perquè només existeix als pobles petits",
+   "Perquè depèn de la Generalitat"
+  ],
+  "per": "I sovint és el que aguanta el barri. Prova de l'agost: què hi continua funcionant?",
+  "on": "tres-models-de-recurs-comunitari"
+ },
+ {
+  "id": "20.17",
+  "part": "Anàlisi de l'entorn",
+  "t": "ordre",
+  "q": "Ordena les cinc accions per analitzar un entorn.",
+  "o": [
+   "Llegir",
+   "Caminar",
+   "Escoltar",
+   "Dibuixar",
+   "Tornar"
+  ],
+  "per": "Els cinc dits de la mà. El petit, tornar, és el que gairebé sempre s'oblida.",
+  "on": "les-cinc-accions"
+ },
+ {
+  "id": "20.18",
+  "part": "Anàlisi de l'entorn",
+  "t": "tria",
+  "q": "Com s'obre una audició?",
+  "o": [
+   "Si vingués a viure aquí, què m'hauries d'explicar?",
+   "Quins són els tres problemes més greus d'aquest barri?",
+   "Està satisfeta amb els serveis que ofereix l'ajuntament?",
+   "Em pot dir el seu nom, l'edat i els anys que fa que hi viu?"
+  ],
+  "per": "No és un qüestionari, i no es comença preguntant pels problemes.",
+  "on": "escoltar-laudició"
+ },
+ {
+  "id": "20.19",
+  "part": "Anàlisi de l'entorn",
+  "t": "tria",
+  "q": "Quin dels tres mapes és una eina interna que no es penja a la web?",
+  "o": [
+   "El mapa d'agents",
+   "El mapa de recursos",
+   "El mapa d'espais",
+   "Tots tres són públics"
+  ],
+  "per": "Hi surten afinitats i conflictes. El de recursos, en canvi, és per a tothom.",
+  "on": "dibuixar-els-tres-mapes"
+ },
+ {
+  "id": "20.20",
+  "part": "Anàlisi de l'entorn",
+  "t": "tria",
+  "q": "Què ensenya creuar els mapes amb el de vulnerabilitat?",
+  "o": [
+   "Els buits i les duplicitats de recursos",
+   "El cost de cada servei",
+   "La intenció de vot de la gent del barri",
+   "L'antiguitat de les entitats"
+  ],
+  "per": "On hi ha necessitat i no hi ha res, un buit. On tres serveis fan el mateix, una duplicitat.",
+  "on": "dibuixar-els-tres-mapes"
+ },
+ {
+  "id": "20.21",
+  "part": "Anàlisi de l'entorn",
+  "t": "tria",
+  "q": "Quina és la millor primera acció?",
+  "o": [
+   "Una de petita que es vegi aviat i importi a molts",
+   "Una de gran que resolgui el problema principal del barri",
+   "La que ja estava prevista a la subvenció concedida",
+   "La que proposi l'entitat amb més socis del barri"
+  ],
+  "per": "I que la puguem fer nosaltres. Un banc a l'ombra val més que un pla de cent pàgines.",
+  "on": "de-la-informació-a-la-diagnosi"
+ },
+ {
+  "id": "20.22",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quina norma fa dels projectes comunitaris una funció dels serveis socials bàsics?",
+  "o": [
+   "La Llei 12/2007, article 17.h",
+   "La Llei 11/2022, article 8.3",
+   "La Llei 10/2014, article 46",
+   "La Llei orgànica 1/2002, article 5"
+  ],
+  "per": "I l'article 5.h fa de la prevenció i la dimensió comunitària un principi rector.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "20.23",
+  "part": "Normes",
+  "t": "num",
+  "q": "Quantes persones calen, com a mínim, per constituir una associació?",
+  "r": 3,
+  "tol": 0,
+  "u": "persones",
+  "per": "Tres, amb un acord i uns estatuts (LO 1/2002, art. 5).",
+  "on": "tres-models-de-recurs-comunitari"
+ },
+ {
+  "id": "20.24",
+  "part": "Normes",
+  "t": "num",
+  "q": "En un municipi de 8.000 habitants, quin percentatge de l'electorat ha de signar una iniciativa popular?",
+  "r": 15,
+  "tol": 0,
+  "u": "%",
+  "per": "De 5.001 a 20.000 habitants, el 15 % (Llei 7/1985, art. 70 bis.2).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "20.25",
+  "part": "Normes",
+  "t": "tria",
+  "q": "En una aliança amb entitats de la Llei 11/2022, qui té el lideratge i la decisió?",
+  "o": [
+   "L'ajuntament, en tots els casos",
+   "L'entitat amb més trajectòria al barri",
+   "L'assemblea veïnal",
+   "La Generalitat"
+  ],
+  "per": "Article 8.3. Convé dir-ho clar des del principi, per no prometre el que no serà.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "20.26",
+  "part": "Pràctic i aula",
+  "t": "num",
+  "q": "Quants recursos havia apuntat l'Aitana abans de passar per la perruqueria?",
+  "r": 23,
+  "tol": 0,
+  "u": "recursos",
+  "per": "23. La perruqueria va ser el 24, i era on sabien que la Rosalia no baixava.",
+  "on": "dossier-cas-practic-breu-la-perruqueria-que-no-s"
+ },
+ {
+  "id": "20.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Can Rovell: per què no es pot donar per fet que ho pagarà la Llei 11/2022?",
+  "o": [
+   "Perquè l'enunciat no diu res de les rendes de la població",
+   "Perquè la llei només inclou barris de grans ciutats",
+   "Perquè la llei exclou les urbanitzacions de cases amb jardí",
+   "Perquè la convocatòria està reservada a les entitats"
+  ],
+  "per": "L'article 11.1 demana rendes per sota de la mitjana de l'entorn, a més d'altres situacions.",
+  "on": "un-cas-resolt-en-esquema-la-urbanització-de-can-rovell"
+ },
+ {
+  "id": "20.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Un cas de conflicte entre veïns, des de la 508. On ubiques la situació d'aprenentatge?",
+  "o": [
+   "1128 Desenvolupament comunitari, RA5",
+   "0340 Mediació comunitària, del cicle d'Integració Social",
+   "0338 Inserció sociolaboral, del cicle d'Integració Social",
+   "0339 Atenció a les unitats de convivència, RA1"
+  ],
+  "per": "Els altres tres mòduls són de la 625, encara que el nom de Mediació comunitària sembli fet a mida.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
