@@ -1,0 +1,380 @@
+[
+ {
+  "id": "21.1",
+  "part": "El projecte",
+  "t": "num",
+  "q": "De les 165 xarxes americanes que van respondre l'estudi de NORC, quantes continuaven sense el finançament inicial?",
+  "r": 113,
+  "tol": 2,
+  "u": "xarxes",
+  "per": "113 sí i 52 no. És un estudi que mostra relacions, i no causes.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "21.2",
+  "part": "El projecte",
+  "t": "tria",
+  "q": "Segons aquell estudi, què NO tenia relació amb continuar?",
+  "o": [
+   "Haver escrit un pla de sostenibilitat",
+   "Tenir líders amb experiència",
+   "Tenir un òrgan de govern propi",
+   "Tenir membres que hi participaven activament"
+  ],
+  "per": "Escriure el pla no hi tenia relació. Fer passos concrets per continuar, sí.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "21.3",
+  "part": "El projecte",
+  "t": "tria",
+  "q": "Què vol dir «I PICA»?",
+  "o": [
+   "Igualtat, participació, incidència, cooperació i apoderament",
+   "Informació, pressupost, indicadors, calendari i avaluació",
+   "Iniciativa, propostes, inclusió, consens i acció",
+   "Infància, persones grans, immigració, cultura i associacions"
+  ],
+  "per": "Són les cinc dimensions del marc de Barcelona de 2018, cada una amb un mínim i un màxim.",
+  "on": "què-el-fa-comunitari"
+ },
+ {
+  "id": "21.4",
+  "part": "El projecte",
+  "t": "tria",
+  "q": "En una taula del barri només hi ha professionals dels serveis. Què és, en rigor?",
+  "o": [
+   "Treball en xarxa",
+   "Un projecte comunitari",
+   "Treball de grup",
+   "Un procés de participació"
+  ],
+  "per": "És útil i cal conservar-lo, però sense veïnat no és un projecte comunitari.",
+  "on": "tres-coses-que-shi-assemblen"
+ },
+ {
+  "id": "21.5",
+  "part": "El projecte",
+  "t": "tria",
+  "q": "Quin és el nivell màxim de la dimensió d'apoderament?",
+  "o": [
+   "Que la gent faci activitats de manera autònoma",
+   "Que la gent decideixi activitats concretes",
+   "Que la gent valori molt bé les activitats",
+   "Que hi hagi una enquesta anual per triar les activitats"
+  ],
+  "per": "Decidir activitats concretes és el mínim. El màxim és fer-les sense dependre de l'equip.",
+  "on": "què-el-fa-comunitari"
+ },
+ {
+  "id": "21.6",
+  "part": "Mètode i disseny",
+  "t": "ordre",
+  "q": "Ordena les fases d'un projecte comunitari.",
+  "o": [
+   "Entrar",
+   "Entendre",
+   "Acordar",
+   "Dissenyar",
+   "Fer",
+   "Tornar i passar"
+  ],
+  "per": "No és una línia recta: es torna enrere quan arriba gent nova o canvia la situació.",
+  "on": "les-sis-fases"
+ },
+ {
+  "id": "21.7",
+  "part": "Mètode i disseny",
+  "t": "tria",
+  "q": "Què és el «mentrestant» en un projecte de barri?",
+  "o": [
+   "El temps entre que es decideix una cosa i que es veu",
+   "La fase en què l'equip tècnic fa vacances",
+   "El període per justificar la subvenció",
+   "El torn de paraules d'una assemblea"
+  ],
+  "per": "Si durant aquest temps no passa res, el projecte es mor. Calen accions petites que es vegin aviat.",
+  "on": "les-sis-fases"
+ },
+ {
+  "id": "21.8",
+  "part": "Mètode i disseny",
+  "t": "ordre",
+  "q": "Ordena els cercles de més a menys implicació.",
+  "o": [
+   "Grup impulsor",
+   "Agents implicats",
+   "Grup informat"
+  ],
+  "per": "És la teoria dels cercles de Marchioni, adaptada per la guia de la Generalitat de 2025.",
+  "on": "els-òrgans-tres-cercles"
+ },
+ {
+  "id": "21.9",
+  "part": "Mètode i disseny",
+  "t": "tria",
+  "q": "Quina és la millor manera de començar una reunió comunitària?",
+  "o": [
+   "Dient què s'ha fet del que es va acordar",
+   "Presentant el càrrec i el servei de cada assistent",
+   "Llegint sencera l'acta de la sessió anterior",
+   "Votant de seguida les propostes pendents"
+  ],
+  "per": "El retorn va primer. Demostra que venir serveix per a alguna cosa.",
+  "on": "una-reunió-que-no-crema"
+ },
+ {
+  "id": "21.10",
+  "part": "Mètode i disseny",
+  "t": "tria",
+  "q": "Quina part de la teoria del canvi se sol deixar d'escriure?",
+  "o": [
+   "El perquè, que són les hipòtesis",
+   "Les activitats que es faran",
+   "L'objectiu general del projecte",
+   "El calendari de les accions"
+  ],
+  "per": "«Si fem això, llavors passarà allò, perquè…» El perquè s'ha de comprovar aviat.",
+  "on": "la-teoria-del-canvi"
+ },
+ {
+  "id": "21.11",
+  "part": "Mètode i disseny",
+  "t": "tria",
+  "q": "Quina columna té la fitxa d'acció comunitària que un projecte normal no té?",
+  "o": [
+   "Qui se la quedarà",
+   "Quant costarà",
+   "Quan es farà la primera prova",
+   "Quin suport tècnic necessita"
+  ],
+  "per": "Obliga a pensar el relleu des del disseny. I hi ha coses que se les ha de quedar l'ajuntament.",
+  "on": "de-la-diagnosi-al-pla-dacció-amb-la-gent"
+ },
+ {
+  "id": "21.12",
+  "part": "Models",
+  "t": "tria",
+  "q": "Quin model combina obres, transició ecològica i acció sociocomunitària?",
+  "o": [
+   "El programa integral de barri",
+   "El pla educatiu d'entorn",
+   "El projecte de salut comunitària",
+   "La iniciativa veïnal"
+  ],
+  "per": "És el que finança la Llei 11/2022. El risc és que l'obra es mengi la resta.",
+  "on": "dossier-models-de-projectes"
+ },
+ {
+  "id": "21.13",
+  "part": "Models",
+  "t": "tria",
+  "q": "Quin és el risc habitual d'una iniciativa veïnal?",
+  "o": [
+   "El cansament i la poca diversitat",
+   "L'excés de control de l'administració",
+   "Que l'obra física ho ocupi tot",
+   "Que es quedi en un simple catàleg de recursos"
+  ],
+  "per": "La porten molts anys les mateixes persones, i costa que n'hi entrin de diferents.",
+  "on": "dossier-models-de-projectes"
+ },
+ {
+  "id": "21.14",
+  "part": "Models",
+  "t": "num",
+  "q": "En quin any van néixer els plans educatius d'entorn?",
+  "r": 2005,
+  "tol": 0,
+  "u": "(any)",
+  "per": "El 2005. El document marc actual és del desembre de 2024.",
+  "on": "dossier-models-de-projectes"
+ },
+ {
+  "id": "21.15",
+  "part": "Models",
+  "t": "tria",
+  "q": "Quines dues preguntes situen un model de projecte?",
+  "o": [
+   "Qui l'ha començat i qui el pot aturar",
+   "Quant costa i quanta gent hi va",
+   "Quan comença i quan s'acaba",
+   "On es fa i quins materials demana"
+  ],
+  "per": "El que compta no és on neix, sinó si algú ha deixat anar el volant.",
+  "on": "dossier-models-de-projectes"
+ },
+ {
+  "id": "21.16",
+  "part": "Avaluació",
+  "t": "tria",
+  "q": "A la diana, per què cadascú puntua sol i en silenci?",
+  "o": [
+   "Perquè no mani el primer que parla",
+   "Perquè la puntuació sigui secreta",
+   "Perquè la sessió duri menys estona",
+   "Perquè la llei de protecció de dades hi obliga"
+  ],
+  "per": "Després es mira on els gomets estan separats i es pregunta primer als de fora.",
+  "on": "quatre-eines-que-es-fan-en-rotllana"
+ },
+ {
+  "id": "21.17",
+  "part": "Avaluació",
+  "t": "tria",
+  "q": "«Quin canvi t'importa més, i per què?» De quina eina és?",
+  "o": [
+   "Del canvi més significatiu",
+   "De la línia del temps",
+   "Del mapa de relacions",
+   "De la diana participativa"
+  ],
+  "per": "El grup tria un relat. Fa aparèixer coses que cap indicador no havia previst.",
+  "on": "quatre-eines-que-es-fan-en-rotllana"
+ },
+ {
+  "id": "21.18",
+  "part": "Avaluació",
+  "t": "tria",
+  "q": "Quin indicador diu més sobre la comunitat?",
+  "o": [
+   "Quants assistents no havien vingut mai a res",
+   "Quants assistents hi ha hagut en total",
+   "Quantes reunions s'han fet durant l'any",
+   "Quina nota mitjana té l'enquesta final de satisfacció"
+  ],
+  "per": "Comptar assistents és fàcil, però no diu si hi ha gent nova ni si algú decideix.",
+  "on": "indicadors-que-parlen-de-comunitat"
+ },
+ {
+  "id": "21.19",
+  "part": "Avaluació",
+  "t": "tria",
+  "q": "Quines són les tres C del relleu?",
+  "o": [
+   "Convoca, claus i comptes",
+   "Consens, conflicte i canvi",
+   "Comunitat, cultura i cooperació",
+   "Context, calendari i cost"
+  ],
+  "per": "Quan dues respostes ja són de la gent, el projecte pot sobreviure.",
+  "on": "indicadors-que-parlen-de-comunitat"
+ },
+ {
+  "id": "21.20",
+  "part": "Avaluació",
+  "t": "num",
+  "q": "Quants estudis reunia la revisió sobre xarxes comunitàries de 2022?",
+  "r": 26,
+  "tol": 0,
+  "u": "estudis",
+  "per": "26, i 20 són dels Estats Units. Cal prudència a l'hora d'aplicar-los aquí.",
+  "on": "fins-on-arriba-el-que-sabem"
+ },
+ {
+  "id": "21.21",
+  "part": "Recursos, problemes i normes",
+  "t": "num",
+  "q": "Quants anys pot durar com a màxim un conveni amb l'administració, sense comptar la pròrroga?",
+  "r": 4,
+  "tol": 0,
+  "u": "anys",
+  "per": "Quatre, i fins a quatre més si s'acorda per unanimitat (Llei 40/2015, art. 49.h).",
+  "on": "dossier-organitzacio-dels-recursos"
+ },
+ {
+  "id": "21.22",
+  "part": "Recursos, problemes i normes",
+  "t": "num",
+  "q": "A partir de quina edat es pot ser fundador d'una associació a Catalunya, amb assistència dels representants legals?",
+  "r": 14,
+  "tol": 0,
+  "u": "anys",
+  "per": "Des dels 14 anys, i hi ha d'haver almenys una persona adulta (Codi civil, art. 321-2).",
+  "on": "dossier-organitzacio-dels-recursos"
+ },
+ {
+  "id": "21.23",
+  "part": "Recursos, problemes i normes",
+  "t": "tria",
+  "q": "El projecte ha posat bancs a l'ombra. Qui se n'ha de fer càrrec després?",
+  "o": [
+   "L'ajuntament, perquè és un servei públic",
+   "El grup motor, perquè així s'apodera",
+   "L'associació de veïns, amb les quotes dels socis",
+   "El voluntariat, amb un calendari setmanal"
+  ],
+  "per": "No tot s'ha de traspassar a la gent. Demanar-li que mantingui un servei públic no és apoderar-la.",
+  "on": "de-la-diagnosi-al-pla-dacció-amb-la-gent"
+ },
+ {
+  "id": "21.24",
+  "part": "Recursos, problemes i normes",
+  "t": "tria",
+  "q": "Una tècnica està de baixa i no es fa cap reunió. Quin problema hi ha?",
+  "o": [
+   "Dependència de la professional",
+   "Excés d'expectatives entre el veïnat",
+   "Conflicte entre entitats",
+   "Manca de referent polític"
+  ],
+  "per": "Es detecta amb les tres C i es corregeix amb encàrrecs petits i persones que n'aprenen.",
+  "on": "dossier-problemes-de-la-practica"
+ },
+ {
+  "id": "21.25",
+  "part": "Recursos, problemes i normes",
+  "t": "tria",
+  "q": "Quins moments d'avaluació demana la Llei 11/2022 per als programes de barri?",
+  "o": [
+   "Abans, durant i després",
+   "Només abans de començar",
+   "Només en acabar les obres",
+   "Cada mes, amb una enquesta"
+  ],
+  "per": "Ex ante, in itinere i ex post (art. 25.3).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "21.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "La taula de la Farinera: què hi faltava?",
+  "o": [
+   "Algú del barri assegut a la rotllana",
+   "Més professionals de serveis diferents",
+   "Una acta més detallada de cada reunió",
+   "Un punt sobre participació a l'ordre del dia"
+  ],
+  "per": "Qui netejava la sala vivia al barri, i en sis anys ningú no li havia dit que podia seure-hi.",
+  "on": "dossier-cas-practic-breu-la-taula-de-les-onze-de"
+ },
+ {
+  "id": "21.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Llotja Vella: per què els torns d'obertura es fan en parella de dos grups?",
+  "o": [
+   "Perquè compartir una responsabilitat crea relació",
+   "Perquè la normativa demana dues persones adultes",
+   "Perquè així cada grup vigila el que fa l'altre",
+   "Perquè la tècnica no té prou hores de contracte"
+  ],
+  "per": "És la hipòtesi del programa, i per això es comprova cada dos mesos.",
+  "on": "un-cas-resolt-en-esquema-la-llotja-vella"
+ },
+ {
+  "id": "21.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Vols treballar l'avaluació participativa a l'aula. On la situes?",
+  "o": [
+   "1128 Desenvolupament comunitari, RA6",
+   "1123 Activitats d'oci i temps lliure",
+   "0340 Mediació comunitària, d'Integració Social",
+   "1129 Informació juvenil, del mateix cicle"
+  ],
+  "per": "Els altres tres no són de la 508. La situació «La cadira buida» fa servir els CA 6.1, 6.2, 6.4 i 6.5.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
