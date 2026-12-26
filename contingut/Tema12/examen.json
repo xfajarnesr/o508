@@ -1,0 +1,384 @@
+[
+ {
+  "id": "12.1",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "Quina frase distingeix millor prevenció i promoció?",
+  "o": [
+   "La prevenció parteix d'un risc i la promoció, d'una capacitat",
+   "La prevenció la fan els metges i la promoció, els educadors i mestres",
+   "La prevenció és per a infants i la promoció, per a adults",
+   "La prevenció és per llei i la promoció és sempre voluntària"
+  ],
+  "per": "Llei 18/2009, art. 2. Una vacuna és prevenció, i una font al pati, promoció.",
+  "on": "quatre-paraules-que-es-confonen"
+ },
+ {
+  "id": "12.2",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "La font del poliesportiu és seca i els nens compren refrescos. Quina peça falla?",
+  "o": [
+   "Poder: l'entorn no els ho permet",
+   "Saber: no coneixen el sucre que porten",
+   "Voler: no els agrada gens l'aigua",
+   "Cap: només els cal més disciplina"
+  ],
+  "per": "Saben que l'aigua és millor. Una altra xerrada no farà rajar la font.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "12.3",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "Què vol dir que la salut segueix un gradient social?",
+  "o": [
+   "Que cada graó social té una mica menys de salut que el de sobre",
+   "Que només les persones molt pobres tenen mala salut a Catalunya",
+   "Que la salut empitjora sempre amb l'edat, en tots els grups socials",
+   "Que els barris rics tenen més hospitals i per això hi ha més salut"
+  ],
+  "per": "No hi ha només rics i pobres. La troben bona el 89,1 % amb estudis universitaris i el 56,5 % amb primaris.",
+  "on": "don-surt-la-salut-els-determinants"
+ },
+ {
+  "id": "12.4",
+  "part": "Salut i determinants",
+  "t": "num",
+  "q": "Quin percentatge aproximat dels determinants de la salut són fora del sistema sanitari, segons el Departament de Salut (2026)?",
+  "r": 80,
+  "tol": 2,
+  "u": "%",
+  "per": "Per això la feina dels equips socials i educatius també fa salut.",
+  "on": "don-surt-la-salut-els-determinants"
+ },
+ {
+  "id": "12.5",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "«Si s'hi posés, aprimaria.» Per què és un error dir-ho?",
+  "o": [
+   "Perquè culpa la persona i amaga el que li ho posa difícil",
+   "Perquè el pes no té cap relació amb la salut de ningú",
+   "Perquè només ho pot dir un professional de la nutrició",
+   "Perquè la llei prohibeix parlar de pes en un servei públic"
+  ],
+  "per": "Digues què li ho posa difícil i què podem canviar nosaltres.",
+  "on": "don-surt-la-salut-els-determinants"
+ },
+ {
+  "id": "12.6",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "Què vol dir FONT?",
+  "o": [
+   "Fàcil, oportú, normal i triat",
+   "Fort, organitzat, nou i total",
+   "Formatiu, obert, neutre i tècnic",
+   "Familiar, oral, natural i tranquil"
+  ],
+  "per": "Elaboració pròpia. Abans de cap taller, mira quina de les quatre no raja.",
+  "on": "saber-voler-i-poder"
+ },
+ {
+  "id": "12.7",
+  "part": "Salut i determinants",
+  "t": "tria",
+  "q": "Què passa amb la conducta quan una intervenció fa créixer molt la intenció?",
+  "o": [
+   "Canvia, però aproximadament la meitat",
+   "Canvia igual, en la mateixa mesura",
+   "No canvia gens en cap experiment",
+   "Canvia més que no pas la intenció"
+  ],
+  "per": "Webb i Sheeran (2006), 47 experiments: d = 0,66 en la intenció i 0,36 en la conducta.",
+  "on": "saber-voler-i-poder"
+ },
+ {
+  "id": "12.8",
+  "part": "Prevenció i hàbits",
+  "t": "ordre",
+  "q": "Ordena els moments de la prevenció, de riu amunt a riu avall.",
+  "o": [
+   "Primària: encara no hi ha res",
+   "Secundària: comença i no es nota",
+   "Terciària: ja hi és, i es rehabilita",
+   "Quaternària: evitar que es faci massa"
+  ],
+  "per": "La nostra feina és sobretot a la primària i a la terciària.",
+  "on": "els-quatre-moments-de-la-prevenció"
+ },
+ {
+  "id": "12.9",
+  "part": "Prevenció i hàbits",
+  "t": "tria",
+  "q": "Acompanyar una persona amb un ictus perquè torni a cuinar és prevenció…",
+  "o": [
+   "terciària",
+   "primària",
+   "secundària",
+   "quaternària"
+  ],
+  "per": "La malaltia ja hi és. Es busca autonomia i evitar complicacions.",
+  "on": "els-quatre-moments-de-la-prevenció"
+ },
+ {
+  "id": "12.10",
+  "part": "Prevenció i hàbits",
+  "t": "num",
+  "q": "Quants minuts al dia d'activitat física recomana l'OMS de 5 a 17 anys?",
+  "r": 60,
+  "tol": 0,
+  "u": "minuts",
+  "per": "Directrius de 2020. En adults, de 150 a 300 minuts per setmana.",
+  "on": "els-cinc-hàbits-amb-una-recomanació-i-una-actitud"
+ },
+ {
+  "id": "12.11",
+  "part": "Prevenció i hàbits",
+  "t": "tria",
+  "q": "Segons la metaanàlisi de Tannenbaum (2015), les campanyes de por…",
+  "o": [
+   "tenen un efecte positiu, més aviat petit",
+   "són l'eina més potent que existeix",
+   "no tenen cap efecte en ningú",
+   "sempre provoquen l'efecte contrari"
+  ],
+  "per": "127 treballs, d = 0,29. Milloren si també diuen què es pot fer.",
+  "on": "com-es-diu-por-culpa-o-ajuda"
+ },
+ {
+  "id": "12.12",
+  "part": "Prevenció i hàbits",
+  "t": "tria",
+  "q": "En un taller d'alimentació amb adolescents, què no s'ha de fer mai?",
+  "o": [
+   "Pesar-los o comptar calories en grup",
+   "Tastar aliments que no coneixen",
+   "Mirar com són les etiquetes",
+   "Preguntar què els agrada menjar"
+  ],
+  "per": "Es parla de conductes, mai de cossos. Pot fer mal a qui té un trastorn alimentari, i no sabem qui és.",
+  "on": "com-es-diu-por-culpa-o-ajuda"
+ },
+ {
+  "id": "12.13",
+  "part": "Sectors i programes",
+  "t": "num",
+  "q": "Quin percentatge de caigudes evita l'exercici en persones grans que viuen a casa (Cochrane, 2019)?",
+  "r": 23,
+  "tol": 1,
+  "u": "%",
+  "per": "108 assajos. Funcionen millor els exercicis d'equilibri i els funcionals.",
+  "on": "dossier-habits-saludables-en-els-diferents-secto"
+ },
+ {
+  "id": "12.14",
+  "part": "Sectors i programes",
+  "t": "tria",
+  "q": "Una persona sense nevera s'apunta a un taller de menú saludable. Què va primer?",
+  "o": [
+   "Cobrir la necessitat: accés a una cuina",
+   "Fer el taller amb receptes més barates",
+   "Derivar-la a un servei de nutrició",
+   "Explicar-li que ha de prioritzar"
+  ],
+  "per": "Amb pobresa, cal treure la barrera abans d'ensenyar res.",
+  "on": "dossier-habits-saludables-en-els-diferents-secto"
+ },
+ {
+  "id": "12.15",
+  "part": "Sectors i programes",
+  "t": "tria",
+  "q": "Quin efecte va trobar la revisió Cochrane sobre les escoles promotores de salut?",
+  "o": [
+   "Millores petites en alguns hàbits, i cap en alcohol ni salut mental",
+   "Millores grans en tots els hàbits, també en alcohol i salut mental",
+   "Cap millora, tret de les notes i de l'assistència de l'alumnat",
+   "Millores en alcohol i drogues, però no en activitat física ni tabac"
+  ],
+  "per": "67 assajos (Langford, 2015). Un efecte petit sobre milers d'alumnes és molta salut.",
+  "on": "sis-trets-dun-bon-programa"
+ },
+ {
+  "id": "12.16",
+  "part": "Sectors i programes",
+  "t": "tria",
+  "q": "Quin tipus d'acció té més risc de fer créixer la desigualtat?",
+  "o": [
+   "Una campanya als mitjans",
+   "Un canvi en els preus",
+   "Una cuina a l'abast de tothom",
+   "Un berenar igual per a tots"
+  ],
+  "per": "Lorenc (2013). Per això cal preguntar a cada reunió: «Qui no ha vingut?».",
+  "on": "compte-un-programa-pot-fer-créixer-la-desigualtat"
+ },
+ {
+  "id": "12.17",
+  "part": "Sectors i programes",
+  "t": "tria",
+  "q": "Quin objectiu és raonable per a un programa de barri d'un curs?",
+  "o": [
+   "Que trenta persones caminin juntes cada setmana",
+   "Que baixi l'obesitat del barri un deu per cent",
+   "Que ningú del barri no fumi quan s'acabi el curs",
+   "Que pugi l'esperança de vida de la gent gran"
+  ],
+  "per": "Es mesuren participació, conducta i entorn. La malaltia necessita anys i milers de persones.",
+  "on": "de-la-necessitat-a-lavaluació"
+ },
+ {
+  "id": "12.18",
+  "part": "Organismes i normes",
+  "t": "ordre",
+  "q": "Ordena els organismes, del més ampli al més proper.",
+  "o": [
+   "OMS",
+   "Ministeri de Sanitat",
+   "Departament de Salut i ASPCAT",
+   "Ajuntament",
+   "CAP del barri"
+  ],
+  "per": "L'OMS marca el rumb, i el CAP i les entitats hi posen la gent.",
+  "on": "el-pla-de-salut-de-catalunya-2035"
+ },
+ {
+  "id": "12.19",
+  "part": "Organismes i normes",
+  "t": "num",
+  "q": "Fins a quants anys d'esperança de vida amb bona salut vol arribar el Pla de Salut el 2035?",
+  "r": 70,
+  "tol": 0,
+  "u": "anys",
+  "per": "Ara són 68. El Pla té 50 objectius, 135 intervencions i sis eixos.",
+  "on": "el-pla-de-salut-de-catalunya-2035"
+ },
+ {
+  "id": "12.20",
+  "part": "Organismes i normes",
+  "t": "tria",
+  "q": "Què és la prescripció social?",
+  "o": [
+   "El CAP recomana una activitat del barri",
+   "El TIS recepta un tractament a la persona",
+   "Serveis socials paga els medicaments",
+   "L'escola tria els menús amb les famílies"
+  ],
+  "per": "Un cor, un hort, un grup de caminar. Si l'activitat no acull bé, la recepta no serveix.",
+  "on": "programes-que-convé-conèixer-pel-nom"
+ },
+ {
+  "id": "12.21",
+  "part": "Organismes i normes",
+  "t": "tria",
+  "q": "Quina norma fa de l'educació sanitària un servei mínim dels ajuntaments?",
+  "o": [
+   "La Llei 18/2009, de salut pública",
+   "La Llei 12/2007, de serveis socials",
+   "La Llei 17/2011, de nutrició",
+   "La Llei 14/2010, d'infància"
+  ],
+  "per": "Article 52.a. Per això un projecte municipal de salut té base legal.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "12.22",
+  "part": "Organismes i normes",
+  "t": "tria",
+  "q": "Què diu l'article 8 del Reial decret 315/2025?",
+  "o": [
+   "Que s'afavoreixin fonts d'aigua gratuïta als centres educatius",
+   "Que es faci un taller anual d'hidratació a tots els centres educatius",
+   "Que les famílies portin l'aigua de casa cada dia a l'escola",
+   "Que es tanquin totes les màquines expenedores de l'Estat"
+  ],
+  "per": "No diu «beveu aigua», diu «poseu-hi aigua». És vigent des del 16/04/2026.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "12.23",
+  "part": "Organismes i normes",
+  "t": "tria",
+  "q": "El Reial decret 950/2026, d'alimentació en residències i centres públics…",
+  "o": [
+   "no és vigent fins al 6 de novembre de 2027",
+   "és vigent des del 16 d'abril de 2026",
+   "només és una guia sense cap obligació",
+   "va ser derogat pel Pla de Salut 2035"
+  ],
+  "per": "Es pot anomenar com a novetat, però no com a norma vigent a la prova.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "12.24",
+  "part": "Tècniques",
+  "t": "ordre",
+  "q": "Ordena la prova de la font.",
+  "o": [
+   "Triar un sol hàbit i un sol lloc",
+   "Fer el camí com la persona",
+   "Fer les quatre preguntes",
+   "Obrir una sola aixeta",
+   "Tornar-hi al cap d'un mes"
+  ],
+  "per": "Cap en un full i ja és mitja anàlisi del supòsit.",
+  "on": "la-prova-de-la-font-pas-a-pas"
+ },
+ {
+  "id": "12.25",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Acabes d'explicar una cosa. Com comproves que s'ha entès?",
+  "o": [
+   "«Com ho diries a la teva germana?»",
+   "«Ho has entès tot o t'ho repeteixo?»",
+   "«Oi que és fàcil, si t'hi fixes bé?»",
+   "«Signa aquí conforme t'ho he dit»"
+  ],
+  "per": "És l'«explica-m'ho tu» (teach-back). Si no surt, és que cal explicar-ho d'una altra manera.",
+  "on": "explica-mho-tu-i-la-conversa-curta"
+ },
+ {
+  "id": "12.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "En Marcel recau després d'un dol. Què fa l'equip?",
+  "o": [
+   "Agafa el pla que ja tenien escrit i torna a començar",
+   "Deixa l'objectiu per a l'any vinent i no en parla més",
+   "Li retira el tractament fins que estigui més motivat",
+   "Li recorda tot el que havia promès al principi del pla"
+  ],
+  "per": "Un bon pla no diu «no recauràs», diu què farem quan passi.",
+  "on": "dossier-cas-practic-breu-en-marcel-vol-pujar-al-"
+ },
+ {
+  "id": "12.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A El Safareig, per què el berenar comú és la prioritat?",
+  "o": [
+   "És cada dia, hi són tots i toca tres hàbits",
+   "És el que surt més barat a l'ajuntament",
+   "És l'única cosa que demanen les famílies",
+   "És obligatori segons el decret de menjadors"
+  ],
+  "per": "I resol que n'hi ha que no porten res: equitat abans que nutrició.",
+  "on": "un-cas-resolt-en-esquema-el-safareig"
+ },
+ {
+  "id": "12.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin mòdul sembla fet per a aquest tema i no és de la 508?",
+  "o": [
+   "Autonomia personal i salut infantil",
+   "Didàctica de l'educació infantil",
+   "Promoció de l'autonomia personal",
+   "Intervenció socioeducativa amb joves"
+  ],
+  "per": "El 0012 és de la 625. Per a El Safareig, el 0011, RA5. La SA del tema va al 0212, RA1.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
