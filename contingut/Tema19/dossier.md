@@ -219,7 +219,7 @@ Un bon indicador és **vàlid** (mesura el que diu que mesura), **sensible** (es
 | **Documents** | La història del projecte | Creure's tot el que diu la memòria |
 | **Tècniques expressives** (mural, foto, línia de vida) | La veu de qui no escriu o no vol parlar | Interpretar-les sense preguntar |
 
-Les tècniques s'expliquen a fons al tema 57. El registre ABC i la línia de base són al tema 65, i el sociograma, al tema 9.
+Les tècniques s'expliquen a fons al tema 57. El registre ABC i la línia de base són al tema 65, i el sociograma, al tema 6.
 
 ## 5.3 Un qüestionari que serveixi
 
@@ -492,7 +492,7 @@ A Catalunya hi ha un organisme propi, **Ivàlua**, un consorci públic que avalu
 Avaluar fa una mica de por, perquè pot sortir que no ha servit. Però la por no protegeix ningú: el projecte que no funciona continua sense funcionar, encara que ningú no ho digui. **Una enquesta amb cinc cares somrients ens deixa tranquils. Una trucada a qui va marxar ens fa millors.** I d'això va, al capdavall, aquesta feina.
 :::
 
-**Enllaços amb altres temes:** 62 (planificació, CIPP i esquelet del programa), 18 (avaluar l'animació sociocultural), 1 (el programa que va fer mal i les quatre preguntes), 57 (recollida d'informació), 65 (línia de base i registres), 63 (radiografia d'un servei), 9 (sociograma i dilema moral), 31 (deure de comunicar), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups) i 69 (pla de treball del TIS).
+**Enllaços amb altres temes:** 62 (planificació, CIPP i esquelet del programa), 18 (avaluar l'animació sociocultural), 1 (el programa que va fer mal i les quatre preguntes), 57 (recollida d'informació), 65 (línia de base i registres), 63 (radiografia d'un servei), 9 (dilema moral), 31 (deure de comunicar), 20 i 21 (desenvolupament comunitari), 6 (sociograma i dinàmica de grups) i 69 (pla de treball del TIS).
 
 ## 13.1 El que diu el temari antic i com s'ha de dir ara
 

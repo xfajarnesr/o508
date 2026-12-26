@@ -175,10 +175,10 @@ L'article 9.4 diu que les mesures addicionals les apliquen els docents i el **pe
 | **Contracte conductual** | Hi ha voluntat i calen passos concrets | Pocs acords, mesurables, amb compromís de les dues parts |
 | **Cercle i pràctiques restauratives** | S'ha fet mal a algú o el grup està trencat | Què ha passat, qui n'ha sortit afectat, com es repara |
 | **Mentoria i company guia** | Alumnat nou o aïllat | Un igual format, tasques clares, supervisió del TIS |
-| **Sociograma** | Cal veure qui queda fora del grup | Preguntes confidencials de preferència i mapa de relacions |
+| **Sociograma** | Cal veure qui queda fora del grup | Preguntes confidencials de preferència i mapa de relacions (tema 6) |
 
 ::: {custom-style="Alerta"}
-**⚠ Mediació i assetjament no lliguen.** La mediació demana dues parts en igualtat i voluntàries. En un assetjament hi ha desequilibri de poder: s'activa el protocol, es protegeix qui el pateix i no se'ls asseu junts a «parlar-ho».
+**⚠ Mediació i assetjament no lliguen.** La mediació demana dues parts en igualtat i voluntàries. En un assetjament hi ha desequilibri de poder: s'activa el protocol, es protegeix qui el pateix i no se'ls asseu junts a «parlar-ho». Quan sí que es pot, la TIS aplica **tècniques de mediació** dins del projecte de convivència. La mediació de la Llei 15/2009 és una altra cosa, i demana títol universitari (tema 6).
 :::
 
 Quatre d'aquestes tècniques es desenvolupen en altres temes: l'entrenament en habilitats socials (sis passos) i l'anàlisi funcional, al **tema 65**; el cercle restauratiu (cinc preguntes), al **tema 9**, i el contracte, al **tema 66**.
@@ -366,7 +366,7 @@ Dues puntualitzacions per al tribunal. El **model inclusiu es revisa**: el Decre
 | **Famílies** | Contactar amb les 16 famílies absents abans de Setmana Santa | Primera trucada positiva, dos horaris, intèrpret, trobada al centre obert | Famílies contactades / 16 |
 | **Xarxa** | Una reunió mensual amb el centre obert | Referent a cada banda, full d'acords compartit, traspàs amb les quatre escoles al maig | Acords complerts / presos |
 
-**Avalua.** *Inicial:* dades d'assistència i sociograma al gener. *De procés:* revisió mensual a la CAEI. *Final:* al juny, amb les tres preguntes (hi és?, hi pertany?, hi aprèn?), separant les dades per sexe per veure si nois i noies es desvinculen de manera diferent. L'alumnat i les famílies hi participen amb una conversa breu, i els resultats van a la memòria anual.
+**Avalua.** *Inicial:* dades d'assistència i sociograma al gener. *De procés:* revisió mensual a la CAEI. *Final:* al juny, amb les tres preguntes (hi és?, hi pertany?, hi aprèn?), separant les dades per sexe per veure si nois i noies es desvinculen de manera diferent. L'alumnat i les famílies hi participen amb una conversa breu, i els resultats van a la memòria anual. **Coeducació:** el pati, els rols dels equips i els companys guia es revisen amb qui porta la coeducació al centre (Llei 13/2025, art. 33; tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «La TIS no ha de cobrir absències. Els documents d'organització estableixen que el personal d'atenció educativa **no substitueix en cap cas el professorat**. Alliberar aquestes hores és la primera mesura del programa, i no costa diners.»
@@ -417,7 +417,7 @@ El tema és gairebé el mòdul sencer. També es relaciona amb **0017** Habilita
 L'escola compta faltes, notes i incidències. El TIS mira què hi ha entre una dada i l'altra. La seva feina funciona quan té un **pla de treball** i no una llista d'urgències, quan intervé en el **context** i no només en l'alumne, i quan **casa, escola i barri** comparteixen un acord petit amb una data. L'acord de 2026 obre la porta a tenir aquesta mirada a més centres. Formar tècnics que sàpiguen el que els toca, el que no i a qui trucar és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 66 (conducta i contracte), 63 (serveis socials), 31 (risc, maltractament i com es rep una revelació), 8 i 9 (adolescència).
+**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 66 (conducta i contracte), 63 (serveis socials), 31 (risc, maltractament i com es rep una revelació), 8 i 9 (adolescència), 6 (sociograma i conflictes) i 7 (coeducació).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

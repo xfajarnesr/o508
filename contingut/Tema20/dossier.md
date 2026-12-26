@@ -409,7 +409,7 @@ Una dada de la Llei 7/1985 que sorprèn: el veïnat pot portar una proposta al p
 A Chicago, el barri que va resistir la calor no tenia més serveis. Tenia una botiga oberta i algú que va dir «fa dies que no la veig». **Una comunitat és això: que algú noti que hi faltes.** No ho podem fabricar amb cap programa. Però podem formar professionals que ho sàpiguen trobar, cuidar i **no fer-hi nosa**.
 :::
 
-**Enllaços amb altres temes:** 21 (projectes de desenvolupament comunitari), 62 (planificació i esquelet del programa), 18 (animació sociocultural i graus de participació), 19 (avaluació i investigació-acció), 57 (tècniques de recollida), 55 (set portes i contacte entre grups), 63 (serveis socials), 1 (principis i tercer sector), 64 (veïnat i suport), 6 (dinàmica de grups), 11 (envelliment) i 56 (psicologia comunitària).
+**Enllaços amb altres temes:** 21 (projectes de desenvolupament comunitari), 62 (planificació i esquelet del programa), 18 (animació sociocultural i graus de participació), 19 (avaluació i investigació-acció), 57 (tècniques de recollida), 55 (set portes i contacte entre grups), 63 (serveis socials), 1 (principis i tercer sector), 64 (veïnat i suport), 6 (dinàmica de grups), 11 (envelliment), 56 (psicologia comunitària), 12 (salut comunitària) i 7 (medi urbà i rural).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

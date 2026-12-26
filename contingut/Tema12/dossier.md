@@ -219,7 +219,7 @@ L'esquelet és el de qualsevol projecte (tema 62). El que és propi de salut és
 
 Es va presentar el **16 d'octubre de 2026** i substitueix el de 2021-2025. Té **50 objectius, 135 intervencions i sis eixos**. Els dos primers són els del tema: néixer, créixer i viure saludablement, i **generar salut des dels territoris i els entorns**. Alguns objectius per al 2035:
 
-- **Dos anys més** d'esperança de vida amb bona salut: de 68 a **70**.
+- **Dos anys més** d'esperança de vida amb bona salut: de 68 a **70**. Quadra amb les dades del tema 11 (dones 67,6 i homes 68,5).
 - Tabac per sota del **15 %** de les persones adultes.
 - Almenys la **meitat** de la població que compleixi les recomanacions d'activitat física.
 - Excés de pes per sota del **30 %** en infants i adolescents.

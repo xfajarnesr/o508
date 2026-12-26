@@ -172,7 +172,7 @@ El temari antic les anomena i no les desenvolupa. Val la pena portar-les, perqu�
 - **A l'estada a l'empresa.** Hi troben per primer cop professionals de debò, i els copien. Si ningú no els pregunta què han vist, en copiaran també el que no ens agrada. **La pregunta de tornada** val més que tres sessions de teoria.
 - **Amb casos que toquen.** Una metaanàlisi de **30 estudis** sobre formació en integritat va trobar que debatre problemes ètics de manera **només intel·lectual** funciona pitjor que fer-ho amb situacions pràctiques, on l'alumne es pregunta **«què faria jo?»** i s'hi implica (Katsarov i altres, 2022).
 - **Amb els codis.** L'educació social té un **codi deontològic** des del 2004, amb principis com el respecte a la persona, la justícia social i la confidencialitat. El treball social en té un altre. **La integració social i l'educació infantil de cicle no tenen un codi col·legial propi** que s'hagi pogut localitzar, i es guien pels de l'equip i pel de l'entitat.
-- **Amb els espais d'ètica.** El **Comitè d'Ètica dels Serveis Socials de Catalunya** existeix des del 2010, i el **Decret 27/2025** l'ha convertit en òrgan assessor de les administracions. Als serveis hi ha els **ERESS**, espais de reflexió ètica on un equip pot portar un cas que no sap com resoldre. **Aconsellen, i no manen.**
+- **Amb els espais d'ètica.** El **Comitè d'Ètica dels Serveis Socials de Catalunya** existeix des del 2010, i el **Decret 27/2025** el defineix com a òrgan assessor i independent (art. 1). Un cas concret es porta a l'**ERESS** més proper, un espai de reflexió ètica que crea l'entitat que gestiona el centre (art. 4.2 i 20). **Aconsella, i no mana.**
 
 ::: {custom-style="Alerta"}
 **⚠ «Aquesta feina és vocacional.»** Compte amb la frase. Els valors professionals **s'aprenen i s'entrenen**, no es porten de naixement. I la vocació no pot ser l'excusa per a horaris o sous que no es toleren en altres oficis. En un sector on vuit de cada deu alumnes són dones, això també és coeducació (tema 7).
@@ -267,7 +267,7 @@ El pas 3 és el que ho canvia tot. Els dos extrems salten a la vista, i **la bon
 | **Decret 175/2022**, educació bàsica | Sis vectors (3.1) i servei comunitari (11) |
 | **Llei 14/2010 (LDOIA)**, art. 57 | Dret a l'educació **en el lleure**, que faciliti els valors cívics i el respecte a la comunitat i al medi |
 | **Llei 17/2015** i **Llei 13/2025** | Coeducació a tots els nivells, també a l'FP (art. 21 i art. 33). **Ha de sortir a la teva prova** (Llei 13/2025, art. 33.7; tema 7) |
-| **Decret 27/2025**, de 25 de febrer | Comitè d'Ètica dels Serveis Socials de Catalunya |
+| **Decret 27/2025**, de 25 de febrer | Comitè d'Ètica dels Serveis Socials, assessor i independent (1), i espais de reflexió ètica als serveis (20 a 23) |
 
 A escala europea, el **Marc de referència de competències per a una cultura democràtica** del Consell d'Europa en descriu **vint**, i tres són valors: la dignitat i els drets humans, la diversitat cultural, i la democràcia amb la justícia i la igualtat.
 
@@ -375,7 +375,7 @@ A escala europea, el **Marc de referència de competències per a una cultura de
 
 | Fase | Què fa l'alumnat | Hores | CA |
 |----------------------|-------------------------------------------------|---------|------------|
-| **1 L'adhesiu** | Parteixen del seient de l'autobús. Busquen a l'institut un valor escrit i un de viscut | 2 | 3.1 |
+| **1 L'adhesiu** | Parteixen del seient de l'autobús. Cadascú recorda un gest d'algú i hi posa nom: quin valor era? | 2 | 3.1 |
 | **2 Què hi entén un infant** | Què pot fer als 2, als 3 i als 5 anys. Diferència entre obeir i entendre | 2 | 3.1, 3.2 |
 | **3 De la paraula al gest** | Llegeixen el projecte educatiu i tradueixen el valor a cinc gestos d'infants i **cinc d'adults** | 3 | 3.5, 3.7 |
 | **4 La proposta** | Dissenyen una rutina, un racó o un conte, i l'assagen entre ells | 3 | 3.5, 3.6 |
@@ -427,5 +427,5 @@ Tornem a l'autobús. L'adhesiu ha de continuar allà, perquè hi ha dies que cal
 **Recerca:** van Goethem i altres, *Child Development* (2014) · Heynen i altres, *Int. J. Offender Therapy* (2023) · Katsarov i altres, *Educational Psychology Review* (2022) · Leming, *J. of Moral Education* (1981) · Rushton, *J. Personality and Social Psychology* (1975) · Schlaefli, Rest i Thoma, *Review of Educational Research* (1985) · Schwartz i Bardi, *J. Cross-Cultural Psychology* (2001) · Social and Character Development Research Consortium, IES (2010).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Del **Decret 27/2025** només se n'ha vist el títol i la notícia oficial, i no l'articulat. No s'ha trobat el nombre actual d'**ERESS**: el 2013 n'hi havia uns 50. Que la integració social i l'educació infantil de cicle **no tinguin codi col·legial propi** vol dir que no se n'ha localitzat cap, no que no pugui existir. Dels **estudis** se n'han llegit resums o extractes. Són coneixement general, sense l'original a la vista: els mínims i màxims de Cortina, el mètode de Diego Gracia i les seves tres proves, la clarificació de Raths, les aportacions de Josep M. Puig, el cercle de Schwartz, l'expressió «quart nivell» i la història dels transversals. L'atribució d'*Activitats d'oci i temps lliure* a la 625 ve del banc de supòsits del projecte. «VIU», «de la paraula al gest» i la metàfora de l'adhesiu són **elaboració pròpia**.
+**⚠ Pendent de contrastar.** El **Decret 27/2025** s'ha consultat en un extracte del text que publica l'INAP, i no al DOGC. No s'ha trobat el nombre actual d'**ERESS**: el 2013 n'hi havia uns 50. Que la integració social i l'educació infantil de cicle **no tinguin codi col·legial propi** vol dir que no se n'ha localitzat cap, no que no pugui existir. Dels **estudis** se n'han llegit resums o extractes. Són coneixement general, sense l'original a la vista: els mínims i màxims de Cortina, el mètode de Diego Gracia i les seves tres proves, la clarificació de Raths, les aportacions de Josep M. Puig, el cercle de Schwartz, l'expressió «quart nivell» i la història dels transversals. L'atribució d'*Activitats d'oci i temps lliure* a la 625 ve del banc de supòsits del projecte. «VIU», «de la paraula al gest» i la metàfora de l'adhesiu són **elaboració pròpia**.
 :::

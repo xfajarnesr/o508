@@ -144,6 +144,8 @@ A la pràctica, el problema no és oblidar un principi, sinó tenir-ne dos que e
 | **Participació i urgència** | Cal un llit per a aquesta nit | Primer el llit. La decisió compartida comença l'endemà, no mai |
 | **Confidencialitat i coordinació** | Tres serveis atenen la mateixa família | Compartir només el que cal, amb el coneixement de la persona. Amb menors en perill, comunicar és obligatori (tema 31) |
 
+Si l'equip no se'n surt, pot deliberar en cinc passos o portar-ho a un **espai de reflexió ètica** (ERESS; Decret 27/2025). Totes dues coses són al tema 14.
+
 ## 4.2 El que la persona pot exigir ★
 
 Els principis obliguen els serveis. Els **drets** els té la persona, i són als articles 9 i 10 de la mateixa llei. Són la part més útil per a un supòsit:
@@ -371,7 +373,7 @@ Els termes també canvien per llei. Des del 10 de novembre de 2026, la **Llei 15
 
 **Calendari:** *febrer*, urgències, visites i llista única · *març-abril*, oficina de papers, taula i grup de suport · *maig-setembre*, habitabilitat i pla del poble · *octubre*, simulacre, abans de l'època de pluges · *novembre*, un any després, acte pensat pels veïns · *desembre*, avaluació i traspàs als serveis socials. **Pressupost:** hores d'integradora social, 9.000 €. Ajuts directes i deshumidificadors, 6.500. Oficina de papers i intèrpret, 3.000. Suport psicològic, 2.000. Gestió de la roba i accessibilitat, 1.300. Formació i assegurança del voluntariat, 1.200. Imprevistos, 600. Avaluació, 400. Total, **24.000 €**.
 
-**Avalua.** *Inicial:* mapa de les 186 llars. *De procés:* la taula revisa cada mes qui falta i no només qui ha vingut. *Final:* els indicadors, separats per sexe, edat i zona, i la prova de les **quatre preguntes** feta pels mateixos veïns. L'última, la continuïtat, es comprova sola: si torna a ploure, hi ha un pla, una llista amb permís i vint persones que saben què fer.
+**Avalua.** *Inicial:* mapa de les 186 llars. *De procés:* la taula revisa cada mes qui falta i no només qui ha vingut. *Final:* els indicadors, separats per sexe, edat i zona, i la prova de les **quatre preguntes** feta pels mateixos veïns. L'última, la continuïtat, es comprova sola: si torna a ploure, hi ha un pla, una llista amb permís i vint persones que saben què fer. **Coeducació:** a cada visita es pregunta qui neteja, qui cuida i qui fa les trucades a l'assegurança. I es mira que a la taula no hi parlin només homes (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «L'encàrrec demana repartir onze tones de roba. Però de cent vint persones, **només tretze n'han demanat**. El programa no ha de buidar el pavelló. Ha d'escoltar les altres cent set.»
@@ -426,7 +428,7 @@ Els termes també canvien per llei. Des del 10 de novembre de 2026, la **Llei 15
 En sis-cents anys hem passat de l'almoina a la llei. Però cap llei no entra sola a casa de ningú. La distància entre un dret escrit i una persona que passa fred l'escurça algú que hi va, que pregunta i que **torna l'endemà**. Aquesta és la feina que ensenyem: no a donar més, sinó a fer que cadascú rebi el que és seu i en pugui decidir.
 :::
 
-**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar) i 56 (psicologia comunitària).
+**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar), 56 (psicologia comunitària) i 14 (valors i deliberació ètica).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

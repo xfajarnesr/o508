@@ -15,12 +15,12 @@
 | 3 El projecte, eix de la intervenció | Un projecte per casa, en sis passos. De la demanda a la necessitat | 5 |
 | 4 La programació | Cinc àrees, objectius petits i qui fa què | 7 |
 | 5 Tècniques d'intervenció familiar | Per conèixer, per canviar i per sostenir. Genograma, ecomapa, sessió i contracte | 7 |
-| 6 Avaluació | Què ha canviat, i per a qui de la casa | 9 |
+| 6 Avaluació | Què ha canviat, i per a qui de la casa | 10 |
 | 7 Marc normatiu | Codi civil, art. 231-1 i 240-1. LDOIA, art. 104. Llei 15/2009, art. 6 | 10 |
 | 8 Cas pràctic | En Ramon, 81 anys, al llit de la seva neta | 11 |
-| 9 Del tema al supòsit | Les Voltes: 14 cases i un sol pla fotocopiat, resolt en esquema | 11 |
+| 9 Del tema al supòsit | Les Voltes: 14 cases i un sol pla fotocopiat, resolt en esquema | 12 |
 | 10 Aplicació a l'aula de cicle | 0344 Metodologia de la intervenció social, RA1 | 14 |
-| 11 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
+| 11 Conclusió i bibliografia | Frase de tancament i fonts | 15 |
 
 ![Mapa del tema: de saber qui hi viu a saber què ha canviat.](img/mapa_D.png){width=16.6cm}
 
@@ -253,7 +253,7 @@ El contracte o acord diu, en paraules planeres: què volem, què farà **cadasc�
 | **Teràpia familiar** | Tractament de la relació, amb professional clínic format | Patiment que no cedeix amb suport educatiu | No la fa l'integrador social: detecta i deriva |
 | **Educació familiar** | Aprendre a fer una cosa concreta | Consum, salut, criança, economia | Quan el que falta són diners |
 
-La mediació té una norma clara. La **Llei 15/2009** hi inclou els conflictes per la cura de persones grans o dependents i els de les convivències d'ajuda mútua (art. 2). El mediador facilita la comunicació, no pren partit i **no imposa** cap solució. Si una dona ha patit o pateix violència masclista de parella, el procediment no s'inicia o s'interromp (art. 6).
+La mediació té una norma clara. La **Llei 15/2009** hi inclou els conflictes per la cura de persones grans o dependents i els de les convivències d'ajuda mútua (art. 2). El mediador facilita la comunicació, no pren partit i **no imposa** cap solució. Ha de tenir **títol universitari i formació específica** (art. 3): el tècnic en integració social hi deriva (tema 6). Si una dona ha patit o pateix violència masclista de parella, el procediment no s'inicia o s'interromp (art. 6).
 
 ::: {custom-style="Alerta"}
 **⚠ El temari antic diu que el mediador «ofereix propostes de solució».** La llei catalana posa l'accent en una altra banda: la persona mediadora facilita la comunicació i l'acord **és de les parts**. I no confonguis **seure amb una família a pactar tasques**, que ho fa l'equip, amb una **mediació**, que té un procediment propi.
@@ -374,7 +374,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 
 **Calendari:** *setembre*, urgència, formació i visites de presentació · *octubre-desembre*, plans i sala d'infants · *gener-febrer*, acords de replà i revisió · *març-maig*, seguiment, tallers i plans de sortida · *juny*, avaluació i dinar de l'escala. **Pressupost:** dinamització de la sala d'infants, 3.600 €. Formació i supervisió, 2.600. Material per a les cuines, 1.900. Intèrprets i mediació intercultural, 1.500. Canguratge i berenars, 900. Tallers triats pel veïnat, 700. Imprevistos, 500. Avaluació, 300. Total, **12.000 €**.
 
-**Avalua.** *Inicial:* ecomapa de cada casa i recompte d'avisos. *De procés:* revisió cada sis setmanes i un control al gener. Si hi ha menys de cinc cuines amb acord, es revisen els espais abans que les persones. *Final:* els indicadors, separats per sexe i edat, APGAR de cada persona adulta i dues preguntes: «qui us va preguntar què volíeu?» i «què heu deixat d'amagar?». Una comissió de veïns llegeix l'informe abans que l'ajuntament. Les dades del pis 11 **no hi surten**.
+**Avalua.** *Inicial:* ecomapa de cada casa i recompte d'avisos. *De procés:* revisió cada sis setmanes i un control al gener. Si hi ha menys de cinc cuines amb acord, es revisen els espais abans que les persones. *Final:* els indicadors, separats per sexe i edat, APGAR de cada persona adulta i dues preguntes: «qui us va preguntar què volíeu?» i «què heu deixat d'amagar?». Una comissió de veïns llegeix l'informe abans que l'ajuntament. Les dades del pis 11 **no hi surten**. **Coeducació:** als acords de cuina hi consta **qui** fa cada feina, i no només quina casa. A la sala, els encàrrecs giren entre nens i nenes (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «L'ajuntament demana ordre a les cuines. Però en aquest edifici hi ha catorze cases i **un sol pla**: el primer desordre és aquest.»
@@ -429,7 +429,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibuixant-la amb qui hi viu i preguntant qui hi falta. D'aquí surt un projecte petit, amb noms i dates, que reparteix la càrrega i s'acaba. Perquè l'objectiu de la intervenció no és entrar a casa de la gent: és **poder-ne sortir**, i que la casa s'aguanti.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 59 (discapacitat i família), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes) i 8 (estils educatius).
+**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 59 (discapacitat i família), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes), 8 (estils educatius), 7 (rols de gènere) i 6 (conflictes i mediació).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

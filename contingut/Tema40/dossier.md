@@ -364,7 +364,7 @@ En aquests recursos, la figura d'**Integració Social** hi té més pes: treball
 | **Famílies** | Una entrevista inicial amb totes, no només quan hi ha dificultats | Guió compartit, intèrpret si cal, tarda de joc trimestral | % de famílies entrevistades |
 | **Xarxa** | Acords escrits amb el CDIAP després de cada visita | Referent a l'escola, full d'acords, traspàs a I3 | Acords aplicats a l'aula |
 
-**Avalua.** Inicial, amb una llista de barreres per aula. De procés, amb una revisió trimestral de l'equip. Final, comparant les tres paraules: qui és **present**, qui **participa** i qui **progressa**. Les famílies hi intervenen amb un qüestionari breu i els resultats tornen a l'ajuntament.
+**Avalua.** Inicial, amb una llista de barreres per aula. De procés, amb una revisió trimestral de l'equip. Final, comparant les tres paraules: qui és **present**, qui **participa** i qui **progressa**. Les famílies hi intervenen amb un qüestionari breu i els resultats tornen a l'ajuntament. **Coeducació:** es mira quins contes i racons s'ofereixen a cada infant, i les entrevistes es convoquen al pare tant com a la mare (tema 7).
 
 ## 9.2 On ubicar la situació d'aprenentatge
 
@@ -414,7 +414,7 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes) i 69 (el TIS i la CAEI a primària i secundària).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes), 69 (el TIS i la CAEI a primària i secundària) i 36 (aprenentatge i models didàctics).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

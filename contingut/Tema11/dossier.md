@@ -488,7 +488,7 @@ L'Evarist es lleva **a dos quarts de tres**, com sempre. S'asseu a la cuina i es
 Hi ha una pregunta que serveix per a una persona, per a un casal i per a una residència: **«si demà no hi fossis, qui et trobaria a faltar, i per què?»**. Envellir bé és poder-la contestar. La nostra feina no és omplir la tarda de ningú. És formar professionals que, davant d'una persona de vuitanta anys, preguntin **què sap fer** i no què feia.
 :::
 
-**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa) i 6 (dinàmica de grups).
+**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa), 6 (dinàmica de grups), 12 (educació per a la salut) i 7 (socialització i canvi de rol).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

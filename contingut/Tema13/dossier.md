@@ -140,7 +140,7 @@ A PISA 2025, l'alumnat de 15 anys més afavorit de l'OCDE va treure de mitjana *
 **Coll i Solé** defineixen la interacció educativa com l'acció recíproca de docent i alumne al voltant d'una tasca, amb uns objectius. Per tant, no n'hi ha prou amb portar-se bé: hi ha d'haver **relació i tasca** alhora. Tres condicions la fan possible:
 
 - **Seguretat.** Qui té por de fer el ridícul no pregunta.
-- **Ajuda ajustada.** Ni fer-ho per ell ni deixar-lo sol. És la **bastida** de Bruner, dins la zona de desenvolupament pròxim de Vigotski.
+- **Ajuda ajustada.** Ni fer-ho per ell ni deixar-lo sol. És la **bastida** de Bruner, dins la zona de desenvolupament pròxim de Vigotski. No la venguis com una recepta: el 2025 es va repetir l'estudi clàssic i no va sortir (tema 36).
 - **Sentit.** Saber per a què serveix i notar que se n'és capaç.
 
 Els factors interpersonals són la millor notícia del tema. No podem canviar la feina d'una mare, però sí qui surt a la pissarra, com es corregeix i amb qui es treballa.
@@ -375,7 +375,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 
 **Calendari:** *gener*, urgència, formació, registre inicial i trucades · *febrer*, equips i primera trobada · *març-maig*, trobades, tutoria lectora i plans · *juny*, mostra feta pels equips i avaluació. **Pressupost:** dinamització del grup de famílies, 1.500 €. Formació i supervisió, 1.400. Intèrpret i mediació, 1.000. Berenars, 900. Canguratge, 800. Jocs i material cooperatiu, 700. Mostra i sortida final, 600. Imprevistos, 375. Avaluació, 225. Total, **7.500 €**.
 
-**Avalua.** *Inicial:* registre de preguntes, escala breu d'autoconcepte i enquesta a les famílies. *De procés:* revisió mensual i un control al març. Si al grup hi ha menys de sis famílies, es canvien l'horari i el lloc, no les famílies. *Final:* els indicadors, separats per sexe i per antiga taula, i una pregunta als infants: «de qui has après alguna cosa?». Les famílies del grup llegeixen l'informe abans que l'ajuntament.
+**Avalua.** *Inicial:* registre de preguntes, escala breu d'autoconcepte i enquesta a les famílies. *De procés:* revisió mensual i un control al març. Si al grup hi ha menys de sis famílies, es canvien l'horari i el lloc, no les famílies. *Final:* els indicadors, separats per sexe i per antiga taula, i una pregunta als infants: «de qui has après alguna cosa?». Les famílies del grup llegeixen l'informe abans que l'ajuntament. **Coeducació:** la trucada bona es fa al pare tant com a la mare, els rols dels equips giren, i es mira si recollir els petits toca sempre a les filles grans (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «Van demanar un programa per implicar les famílies. Però el primer que calia canviar era **un full penjat a la porta**.»

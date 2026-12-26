@@ -343,7 +343,7 @@ L'equivalència automàtica entre dependència i discapacitat és d'actualitat: 
 
 **Calendari:** *gener*, urgències, formació i línia de base · *febrer-març*, menjador i comunicació · *febrer-maig*, EHS i sortides · *abril*, control intermedi · *juny*, avaluació i dinar cuinat per a les famílies. **Pressupost:** formació i supervisió, 2.400 €. Fundes, taulers i segon dispositiu, 1.700. Reforç d'un monitor al menjador durant les primeres vuit setmanes, 1.600. Estris adaptats i carros, 1.300. Pràctiques al barri, 600. Lectura fàcil i trobades amb famílies, 400. Imprevistos, 400. Total, **8.400 €**.
 
-**Avalua.** *Inicial:* línia de base de cada persona i registre ABC de l'Arnau. *De procés:* full d'ajudes setmanal i control a l'abril. Si menys de quinze persones se serveixen soles, es revisa el temps del dinar abans que les persones. *Final:* els mateixos indicadors, separats per sexe i edat, i un grup de sis persones usuàries que valora el programa amb pictogrames i diu què vol aprendre després. A la direcció se li ensenyen **dues** gràfiques juntes: pauses demanades i episodis.
+**Avalua.** *Inicial:* línia de base de cada persona i registre ABC de l'Arnau. *De procés:* full d'ajudes setmanal i control a l'abril. Si menys de quinze persones se serveixen soles, es revisa el temps del dinar abans que les persones. *Final:* els mateixos indicadors, separats per sexe i edat, i un grup de sis persones usuàries que valora el programa amb pictogrames i diu què vol aprendre després. A la direcció se li ensenyen **dues** gràfiques juntes: pauses demanades i episodis. **Coeducació:** es mira si parar taula s'ensenya sobretot a les dones i fer servir eines, als homes. I a l'EHS, dir que no val també per a l'afecte i la intimitat (temes 7 i 59).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «Han passat de dos a onze episodis des que li van treure la tauleta. L'Arnau no s'ha tornat agressiu: **s'ha quedat sense cap altra manera de dir-ho**.»
@@ -398,7 +398,7 @@ L'equivalència automàtica entre dependència i discapacitat és d'actualitat: 
 Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: preguntar per què una persona no ho fa abans de decidir què li ensenyem. De vegades cal un entrenament. De vegades, una pila, una rampa o deu minuts més. Una bona professional es reconeix perquè, quan la seva feina surt bé, **cada cop se la veu menys**.
 :::
 
-**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació) i 62 (planificació).
+**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació), 62 (planificació), 36 (bastida i retirada d'ajudes), 12 (hàbits de salut) i 14 (llibertat o protecció).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

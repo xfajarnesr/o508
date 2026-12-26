@@ -381,7 +381,7 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 
 **Calendari:** *dia zero*, la Yolanda i la llista · *febrer*, telèfon diari, formació en triatge i avisos · *març*, s'obre el taulell · *abril-juny*, grup d'usuaris, tarda oberta i primera revisió · *juliol-octubre*, ajustos i coordinació amb CAP i escoles · *novembre*, petició de reforç · *desembre*, avaluació i retorn públic. **Pressupost:** hores d'integradora social, 9.500 €. Reforç administratiu, 8.000. Telefonia i avisos, 3.000. Tarda oberta i racó infantil, 2.500. Formació i supervisió, 2.000. Lectura fàcil i intèrprets, 1.500. Avaluació, 700. Imprevistos, 800. Total, **28.000 €**.
 
-**Avalua.** *Inicial:* les dades de l'any passat, que ja hi són. *De procés:* cada mes, dies d'espera i absències, per sexe, edat, llengua i motiu. *Final:* **la mateixa taula, un any després**. Si amb menys espera falta menys gent, el problema no era la responsabilitat. I si no baixa, ens hem equivocat i cal tornar a preguntar.
+**Avalua.** *Inicial:* les dades de l'any passat, que ja hi són. *De procés:* cada mes, dies d'espera i absències, per sexe, edat, llengua i motiu. *Final:* **la mateixa taula, un any després**. Si amb menys espera falta menys gent, el problema no era la responsabilitat. I si no baixa, ens hem equivocat i cal tornar a preguntar. **Gènere:** es mira qui falta per no tenir amb qui deixar els fills. Si són sobretot dones, la tarda oberta i el racó infantil són una mesura d'igualtat, i cal dir-ho (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «Amb deu dies d'espera falta el 8 %. Amb més de trenta, el 42 %. **No hem d'educar qui falta. Hem d'escurçar l'espera.**»
@@ -436,7 +436,7 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 Parlem de places, de concerts i de ràtios, i és fàcil oblidar per què existeixen. Un servei social ben organitzat gairebé no es nota: el telèfon es despenja, la cara és coneguda i l'esmorzar arriba calent. **Quan falla l'organització, no falla un paper. Falla una promesa** que la llei fa a tothom i que algú, un matí qualsevol, necessita cobrar.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 59 (serveis de discapacitat i salut mental), 57 (recollida d'informació), 19 (avaluació) i 69 (coordinació amb l'escola).
+**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 59 (serveis de discapacitat i salut mental), 57 (recollida d'informació), 19 (avaluació), 69 (coordinació amb l'escola) i 14 (ètica als serveis).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

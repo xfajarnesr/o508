@@ -336,7 +336,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 
 **Calendari:** *dilluns zero*, via i transport escolar · *febrer-març*, taula, oficina de papers i horaris del bus · *abril-juny*, bus de prova, acords amb empreses i inici dels tallers · *juliol-octubre*, contractes, tallers i preparació de la cursa · *novembre*, cursa · *desembre*, avaluació i decisió sobre la línia. **Pressupost:** hores d'integrador social, 11.000 €. Bus a demanda, 8.000. Tallers i cursa, 3.500. Beques de transport i material per a la feina, 3.000. Oficina de papers i intèrpret, 2.000. Imprevistos, 1.000. Difusió i accessibilitat, 900. Avaluació, 600. Total, **30.000 €**.
 
-**Avalua.** *Inicial:* les set portes, amb les dades de la borsa i del padró. *De procés:* la taula revisa cada mes què s'ha obert i què no, per sexe, edat i origen. *Final:* **es repeteix la prova de les candidatures**. Si l'adreça encara fa perdre trucades, el programa ha ajudat unes quantes persones, però el barri continua exclòs.
+**Avalua.** *Inicial:* les set portes, amb les dades de la borsa i del padró. *De procés:* la taula revisa cada mes què s'ha obert i què no, per sexe, edat i origen. *Final:* **es repeteix la prova de les candidatures**. Si l'adreça encara fa perdre trucades, el programa ha ajudat unes quantes persones, però el barri continua exclòs. **Coeducació:** dels dotze contractes i dels sis veïns de la taula, es mira quants són de dones. El taller de bicicletes convida les noies pel seu nom (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «L'encàrrec demana ensenyar a buscar feina. Però amb el mateix currículum, una adreça rep onze trucades i l'altra, tres. **No és la gent qui necessita el curs.**»
@@ -391,7 +391,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi. La intervenció social li dona la volta a la pregunta: **què hem fet nosaltres perquè no pugui entrar?** De vegades la resposta és un curs. Però moltes vegades és un autobús, un full de padró o una trucada sense adreça. Formem professionals que sàpiguen veure la diferència.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats), 69 (models d'aculturació) i 59 (estigma en salut mental).
+**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats), 69 (models d'aculturació), 59 (estigma en salut mental), 7 (socialització i aculturació) i 12 (desigualtats en salut).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

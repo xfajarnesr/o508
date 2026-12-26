@@ -368,6 +368,10 @@ La participació no és opcional: hi ha un Consell General, consells territorial
 **⚠ El cas de debò sol ser més senzill que aquests.** Els casos resolts dels dossiers van carregats a posta: hi ha dades, un pressupost, un encàrrec mal enfocat i una urgència amagada. Serveixen per entrenar. Els quatre enunciats reals que tenim, del **2021** i del **2023**, no anaven així: descrivien una situació, sense pressupost, sense dades per calcular i sense cap urgència amagada. **Si l'enunciat no dona dades, no te les inventis.** Digues quina dada demanaries i amb què decidiries. **Si no hi ha cap urgència, no la busquis:** una línia per dir que l'has comprovat i passa al programa. El 2021, a més, hi havia preguntes de teoria: el col·lectiu, les causes o els professionals. I el 2023, la situació d'aprenentatge es demanava per a **una sola sessió**, no per a dotze hores.
 :::
 
+::: {custom-style="Memoria"}
+**◆ Una línia que hi ha d'anar sempre: coeducació.** La Llei 13/2025 (art. 33.7) mana que la coeducació i la diversitat sexual, de gènere i familiar surtin a les proves d'adquisició d'especialitats. Digues **qui fa què** al cas i a la teva SA, i com ho canviaràs (tema 7).
+:::
+
 ## 9.1 Un cas resolt en esquema: les cases tancades de Riudalba
 
 ::: {custom-style="Exemple"}
@@ -464,7 +468,7 @@ El mateix mòdul és al CFGS d'Animació Sociocultural i Turística. El tema tam
 Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb criteri i acceptar que ens podem equivocar, i per això deixar escrit com ho sabrem. Les tècniques canvien, però la pregunta és sempre la mateixa: **què serà diferent per a aquestes persones quan acabem?** Si l'alumnat del cicle surt sabent fer-se-la, sabrà fer projectes en qualsevol servei.
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes), 11 (gent gran) i 69 (pla de treball del TIS).
+**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes), 11 (gent gran), 69 (pla de treball del TIS) i 7 (coeducació).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

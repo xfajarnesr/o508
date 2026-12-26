@@ -64,7 +64,7 @@ El temari clàssic diu que és un pensament universal, homogeni i igual que l'ad
 
 1. **No és universal.** Molts adults no resolen problemes formals si el contingut els és estrany.
 2. **Depèn del contingut.** Qui no sap resoldre una proporció a classe potser calcula perfectament si li surt a compte una tarifa de mòbil.
-3. **S'aprèn.** **Vigotski** ho explica amb la **zona de desenvolupament pròxim**: el que avui es fa amb ajuda demà es farà sol. Discutir, justificar i equivocar-se en companyia ensenya a pensar.
+3. **S'aprèn.** **Vigotski** ho explica amb la **zona de desenvolupament pròxim**: el que avui es fa amb ajuda demà es farà sol (què se n'ha pogut demostrar, al tema 36). Discutir, justificar i equivocar-se en companyia ensenya a pensar.
 4. **Depèn del moment.** Es raona pitjor amb pressa, por, son o públic.
 
 El quart matís és el més útil. En un experiment amb **306 persones**, Gardner i Steinberg (2005) van fer jugar a un joc de conducció, sols o amb dos companys de la mateixa edat al davant. Els de 13 a 16 anys van arriscar aproximadament **el doble** quan els miraven. Els adults, igual. No els faltava informació ni lògica: els sobrava públic.
@@ -200,7 +200,7 @@ De petits, un amic és qui juga amb tu. A l'adolescència és qui **guarda un se
 | Un lloc on assajar rols, negociar i reparar | Demostrar lleialtat amb riscos o silencis |
 | Informació, referents i diversió | Excloure algú per sentir-se més units |
 
-La **influència** va en totes dues direccions. S'assemblen perquè s'influeixen, però també perquè **es trien** semblants. «Les males companyies» explica poc: sovint el grup és l'únic lloc on algú l'ha deixat entrar. I la mateixa mirada dels iguals que empeny al risc empeny també a ajudar, a estudiar o a fer voluntariat. En temes de futur i de valors de fons, la família continua pesant més que els amics. En roba, música o llenguatge, a l'inrevés.
+La **influència** va en totes dues direccions. S'assemblen perquè s'influeixen, però també perquè **es trien** semblants. «Les males companyies» explica poc: l'efecte mesurat és petit (tema 7), i sovint el grup és l'únic lloc on algú l'ha deixat entrar. I la mateixa mirada dels iguals que empeny al risc empeny també a ajudar, a estudiar o a fer voluntariat. En temes de futur i de valors de fons, la família continua pesant més que els amics. En roba, música o llenguatge, a l'inrevés.
 
 ## 5.4 La cara que no es veu: la soledat
 
@@ -222,7 +222,7 @@ Per això l'amistat no es pot donar per feta. Un servei no fabrica amics, però 
 | **Dilema moral** | Situació oberta, sense resposta correcta. Vegeu 6.1 | Convivència, lleialtat, diners |
 | **Línia de vida futura** | Es dibuixen fets passats i tres desitjos a cinc anys. Es busca el pas més petit | Identitat i projecte |
 | **Mapa de la xarxa personal** | Tres cercles: a qui trucaria a les tres de la matinada, qui m'ajuda sovint, qui conec | Detectar soledat i cercles buits |
-| **Sociograma** | Preguntes confidencials sobre amb qui faries una tasca. Es mira el patró. Els resultats no es mostren al grup | Aïllament i subgrups (Moreno) |
+| **Sociograma** | Preguntes confidencials sobre amb qui faries una tasca. Es mira el patró. Els resultats no es mostren al grup. Amb més detall, al tema 6 | Aïllament i subgrups (Moreno) |
 | **Cercle restauratiu** | Torn de paraula per ordre. Vegeu 6.2 | Reparar després d'un fet |
 | **Assemblea** | Ordre del dia obert, moderació rotativa, acords amb responsable i data | Normes i vida quotidiana |
 | **Mentoria** | Una persona adulta voluntària i formada, dues trobades al mes, un any | Xarxa fora del servei |
@@ -263,7 +263,7 @@ El mapa de la xarxa mira **una persona**. Si el cas és d'una casa sencera, l'ei
 Al centre educatiu, tot això es concreta en el **projecte de convivència** (Resolució ENS/585/2017) i en els **protocols** del Departament davant de qualsevol violència (DOIGC, *Convivència i clima escolar*, versió del 12/11/2025).
 
 ::: {custom-style="Alerta"}
-**⚠ El Decret 279/2006 no es pot citar sencer.** La part de mediació encara es fa servir, però el **règim disciplinari** està derogat: per a faltes i sancions, LEC i Decret 102/2010. I als pisos per a majors de 18 anys **no hi ha tutela**: són persones adultes que han signat un acord. No se'ls pot tractar com a menors.
+**⚠ El Decret 279/2006 no es pot citar sencer.** La part de mediació escolar encara es fa servir (la de la Llei 15/2009 és una altra, i demana títol universitari i formació específica: tema 6), però el **règim disciplinari** està derogat: per a faltes i sancions, LEC i Decret 102/2010. I als pisos per a majors de 18 anys **no hi ha tutela**: són persones adultes que han signat un acord. No se'ls pot tractar com a menors.
 :::
 
 # 8 · Cas pràctic breu: la Jana ★
@@ -330,7 +330,7 @@ Al centre educatiu, tot això es concreta en el **projecte de convivència** (Re
 
 **Calendari:** *gener*, urgència, cercle i mapes · *febrer*, plans i formació · *març*, pacte · *abril-maig*, xarxa i sortida de la Naima · *juny*, comiat i avaluació. **Pressupost:** mentoria i assegurança, 1.600 €. Quotes i transport per a activitats del barri, 1.400. Formació i supervisió, 1.000. Sopars i materials, 500. Taller de diners i habitatge, 400. Imprevistos, 300. Total, **5.200 €**.
 
-**Avalua.** *Inicial:* mapa de xarxa, plans i registre de conflictes. *De procés:* un punt fix a l'assemblea i un control al març. Si la Naima encara no té habitatge, es demana la reunió amb l'ASJTET i serveis socials aquella setmana. *Final:* els indicadors, una entrevista amb cada jove i una trucada a la Naima al cap de tres mesos. Els joves llegeixen l'informe abans que l'entitat.
+**Avalua.** *Inicial:* mapa de xarxa, plans i registre de conflictes. *De procés:* un punt fix a l'assemblea i un control al març. Si la Naima encara no té habitatge, es demana la reunió amb l'ASJTET i serveis socials aquella setmana. *Final:* els indicadors, una entrevista amb cada jove i una trucada a la Naima al cap de tres mesos. Els joves llegeixen l'informe abans que l'entitat. **Coeducació:** la caixa, la cuina i la neteja giren entre els cinc nois i les tres noies, i el cercle i els dilemes parlen també de parella, control i respecte a qualsevol orientació (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «Buscaven un culpable de 90 € i no van veure que cinc joves no tenen a qui trucar un diumenge. **El forat gros no era a la caixa.**»

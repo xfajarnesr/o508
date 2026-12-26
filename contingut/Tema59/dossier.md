@@ -436,7 +436,7 @@ El pla el van escriure fa dinou anys, amb la mare. Cada gener algú hi canviava 
 El temari antic mesurava aquestes persones i després decidia per elles. La llei d'ara diu el contrari: **primer es pregunta, després s'acompanya**. L'Elvira tenia vuit carpetes de mandales i cap pàgina seva. La nostra feina és formar professionals que, davant d'un pla impecable, facin la pregunta més senzilla: **«i tu, què en dius?»**.
 :::
 
-**Enllaços amb altres temes:** 65 (autonomia, escala d'ajudes, EHS, conducta i productes de suport), 66 (modificació de conducta), 55 (estigma, portes i itinerari), 63 (Cartera i qui presta els serveis), 64 (família i casa), 8 i 9 (adolescència), 11 (envelliment), 40 (0-6 i inclusió), 57 (entrevista i valoració), 62 (planificació) i 1 (models i principis).
+**Enllaços amb altres temes:** 65 (autonomia, escala d'ajudes, EHS, conducta i productes de suport), 66 (modificació de conducta), 55 (estigma, portes i itinerari), 63 (Cartera i qui presta els serveis), 64 (família i casa), 8 i 9 (adolescència), 11 (envelliment), 40 (0-6 i inclusió), 57 (entrevista i valoració), 62 (planificació), 1 (models i principis), 12 (salut) i 14 (deliberació ètica).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

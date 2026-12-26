@@ -103,7 +103,7 @@ El **mètode científic** dona l'actitud que comparteixen tots: formular una hip
 L'ordre correcte és aquest. Preguntar una cosa que l'administració ja té no és rigor, és desgast. I és un dret no haver-la de tornar a portar (**Llei 39/2015, art. 28**, a l'apartat 7).
 
 ::: {custom-style="Memoria"}
-**◆ Les tres escales.** **Persona i família**, **grup o servei** i **territori**. Cada escala té les seves eines: genograma i ecomapa (tema 64), sociograma i mapa de xarxa (tema 9), radiografia d'un servei (tema 63) i mapa del barri (tema 20). Abans de començar, pregunta't de quina escala parla l'encàrrec.
+**◆ Les tres escales.** **Persona i família**, **grup o servei** i **territori**. Cada escala té les seves eines: genograma i ecomapa (tema 64), sociograma (tema 6), mapa de xarxa (tema 9), radiografia d'un servei (tema 63) i mapa del barri (tema 20). Abans de començar, pregunta't de quina escala parla l'encàrrec.
 :::
 
 ## 3.3 El pla, en set passos
@@ -268,7 +268,7 @@ El Col·legi de Treball Social de Catalunya recomana **revisar l'informe amb la 
 **◆ «DORMIR»: D**efinir què s'ha de decidir, buscar **O**pcions, mirar-ne els **R**iscos, parlar-ho amb la persona (**M**irar-ho junts), **I**niciar i **R**evisar. Tret d'una urgència, gairebé cap decisió no empitjora per dormir-hi una nit.
 :::
 
-Si hi ha **perill immediat**, l'ordre canvia: primer es protegeix i després es valora. Els indicis de violència, un menor en risc o un perill per a la vida no esperen cap matriu. S'avisa i es comunica (tema 31).
+Si hi ha **perill immediat**, l'ordre canvia: primer es protegeix i després es valora. Els indicis de violència, un menor en risc o un perill per a la vida no esperen cap matriu. S'avisa i es comunica (tema 31). I si el que xoca no són dues dades sinó **dos valors**, l'eina és la deliberació ètica, i l'equip pot portar el cas a un ERESS (tema 14).
 
 ## 6.2 Una eina: la matriu de decisió
 
@@ -454,7 +454,7 @@ El **secret professional** té, doncs, un límit. Es comparteix amb l'equip el q
 Una fitxa plena tranquil·litza molt. Sembla que ja ho sabem tot d'algú. Però la informació que canvia una vida gairebé mai no té casella: és en un calaix, al dors d'un full o en un silenci de cinc segons. **La nevera la van mirar tots. Preguntar «què vas dinar ahir?», només un.** Formem professionals que facin aquesta pregunta.
 :::
 
-**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (sociograma i mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària) i 6 (dinàmica de grups).
+**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària) 6 (sociograma i dinàmica de grups) i 14 (deliberació ètica).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

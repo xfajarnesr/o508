@@ -396,7 +396,7 @@ El consentiment no és un tràmit del primer dia. Una persona que no parla tamb�
 Una estrella daurada pot enganxar-se a un calendari durant vint-i-dos dies sense que ningú sàpiga què està premiant. Modificar conductes és fàcil. **Saber què reforcem, per a qui i fins quan** és l'ofici. Formem professionals que preparin bé el primer dia i, sobretot, l'últim: aquell en què ja no fan falta.
 :::
 
-**Enllaços amb altres temes:** 65 (escala d'ajudes, EHS, registre ABC, crisi i economia de fitxes mal feta), 59 (suports, consentiment i dolor abans que conducta), 42 (hàbits en la infància), 40 (0-6), 31 (maltractament i protecció), 9 (cercle restauratiu i mediació), 13 (família i expectatives), 19 (avaluació i indicadors), 57 (observació i registre) i 62 (planificació).
+**Enllaços amb altres temes:** 65 (escala d'ajudes, EHS, registre ABC, crisi i economia de fitxes mal feta), 59 (suports, consentiment i dolor abans que conducta), 42 (hàbits en la infància), 40 (0-6), 31 (maltractament i protecció), 9 (cercle restauratiu i mediació), 13 (família i expectatives), 19 (avaluació i indicadors), 57 (observació i registre), 62 (planificació), 36 (teories de l'aprenentatge i motivació) i 12 (hàbits de salut).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

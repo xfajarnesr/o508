@@ -20,7 +20,7 @@
 | 8 Marc normatiu | Decret 21/2023: art. 3, 4 i 11, i eixos 1 i 4 | 10 |
 | 9 Cas pràctic | La Bruna: set hores sense fer pipí | 11 |
 | 10 Del tema al supòsit | Vilagrau: disset infants i molta pressa | 11 |
-| 11 Aplicació a l'aula de cicle | 0016 Desenvolupament socioafectiu, RA2 i RA5 | 13 |
+| 11 Aplicació a l'aula de cicle | 0016 Desenvolupament socioafectiu, RA2 i RA5 | 14 |
 | 12 Conclusió i bibliografia | Frase de tancament i fonts | 14 |
 
 ![Mapa del tema: del que fa cada dia a qui l'ajuda a fer-ho.](img/mapa_D.png){width=16.6cm}
@@ -165,7 +165,7 @@ L'infant 2 és el més interessant. Sembla que va bé i està **encallat**: ha a
 | **Hem canviat nosaltres?** | Segons d'espera abans d'ajudar | Una companya cronometra cinc rutines |
 | **Es juga millor?** | Conflictes resolts sense adult. Infants que juguen sols | Registre de pati, dos dies fixos |
 
-Als infants també se'ls pregunta, amb dues cares dibuixades o deixant-los triar una foto: què t'agrada fer sol? Què et costa? El **sociograma** (tema 9) no serveix en els més petits, perquè els amics canvien d'un dia per l'altre. L'observació del joc diu molt més.
+Als infants també se'ls pregunta, amb dues cares dibuixades o deixant-los triar una foto: què t'agrada fer sol? Què et costa? El **sociograma** (tema 6) no serveix en els més petits, perquè els amics canvien d'un dia per l'altre. L'observació del joc diu molt més.
 
 El procés segueix l'ordre de sempre: què es vol saber, amb quins indicadors, amb quins instruments, recollir, analitzar i **explicar-ho**. L'avaluació d'un programa a fons és al tema 19.
 
@@ -308,6 +308,7 @@ De vegades **no falta l'hàbit, falta la condició**. Un nen que arriba brut pot
 | **Decret 21/2023, eix 4** | «Un infant que forma part de la diversitat del món»: iniciar-se en la resolució de conflictes amb l'ajuda de l'adult. Jugar sense estereotips de gènere |
 | **Decret 150/2017, art. 15.1** | Mestres, educadors i tècnics d'educació infantil **detecten** aviat les dificultats, amb l'EAP |
 | **Decret 261/2003** | Atenció precoç: CDIAP, gratuït i fins als 6 anys |
+| **RD 315/2025** | Menjadors i fonts d'aigua als centres, des del segon cicle d'infantil. Al 0-3, a partir del 6/11/2027 (tema 12) |
 | **LDOIA (Llei 14/2010)** | Interès superior de l'infant (art. 5) i dret a ser escoltat (art. 7) |
 | **LOPIVI (LO 8/2021)** | Els càstigs físics, humiliants o denigrants són violència (art. 1.2). Deure de comunicar (art. 16) |
 | **Codi civil de Catalunya, art. 236-17.4** | Els progenitors poden corregir els fills de manera proporcionada i amb respecte a la dignitat |
@@ -458,7 +459,7 @@ La **Muntsa**, la tècnica d'educació infantil, no hi està d'acord ni en desac
 La cremallera de la nena de l'entrada puja en dos segons si ho fem nosaltres i en quaranta si ho fa ella. **Aquests trenta-vuit segons són el programa.** Formem tècnics i tècniques que sàpiguen preparar el lloc, mirar què passa de debò i esperar amb les mans quietes.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu i sociograma), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu).
+**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu), 36 (aprenentatge i retirada d'ajudes), 12 (hàbits de salut), 6 (dinàmica de grups) i 7 (normes i coeducació).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

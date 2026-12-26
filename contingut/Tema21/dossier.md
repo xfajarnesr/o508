@@ -282,7 +282,7 @@ Tancar una cosa que ja ha fet el seu servei no és cap fracàs. A l'estudi de NO
 | **5 Dependència de la tècnica** | Si està de baixa, no es fa res | Les tres C. Encàrrecs petits |
 | **6 Subvenció anual** | Al gener no hi ha ningú | Conveni plurianual, partida pròpia, bossa petita |
 | **7 Expectatives falses** | «Vam omplir papers i res» | El mentrestant. Tornar també quan és que no |
-| **8 Conflicte** | Dos bàndols, o silenci | Posar-hi nom. Mediació si tots dos la volen |
+| **8 Conflicte** | Dos bàndols, o silenci | Posar-hi nom. Servei de mediació, si tots dos ho volen (tema 6) |
 
 El tercer problema és clàssic. El temari antic posa l'exemple d'una associació de veïns de tota la vida i un grup de dones joves feministes. No tenen per què pensar igual. En tenen prou amb **necessitar la mateixa sala**. Les condicions perquè el contacte entre grups funcioni són al tema 55.
 
@@ -457,7 +457,7 @@ El cinquè sovint és el resultat d'una bona professional. Si tothom la truca a 
 A la Farinera hi havia catorze cadires, i cap no era del barri. A Salabruna hi ha una porta i tothom en vol la clau. **Un projecte comunitari és això: una clau que passa de mà en mà.** La nostra feina és tenir-la el temps just. I el dia que arribem i ja han obert, **no fer cara de sorpresa**.
 :::
 
-**Enllaços amb altres temes:** 20 (comunitat, principis i anàlisi de l'entorn), 62 (planificació, marc lògic i pressupost), 19 (avaluació i investigació-acció), 18 (graus de participació, tràmits i subvencions), 57 (entrevista i observació), 55 (contacte entre grups i exclusió), 63 (serveis socials i gestió), 1 (principis i tercer sector), 6 (dinàmica de grups) i 56 (psicologia comunitària).
+**Enllaços amb altres temes:** 20 (comunitat, principis i anàlisi de l'entorn), 62 (planificació, marc lògic i pressupost), 19 (avaluació i investigació-acció), 18 (graus de participació, tràmits i subvencions), 57 (entrevista i observació), 55 (contacte entre grups i exclusió), 63 (serveis socials i gestió), 1 (principis i tercer sector), 6 (dinàmica de grups), 56 (psicologia comunitària) i 14 (aprenentatge servei).
 
 ## 13.1 El que diu el temari antic i com s'ha de dir ara
 

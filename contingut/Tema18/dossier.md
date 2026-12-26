@@ -476,7 +476,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li la porta i preparar-ho tan bé que un dia pugui obrir-la sense nosaltres. Els permisos, les assegurances i els números no són el contrari de la participació: són el que la fa possible sense prendre mal. La pregunta que l'alumnat s'ha d'endur és aquesta: **qui té les claus, i qui les hauria de tenir?**
 :::
 
-**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència) i 11 (gent gran).
+**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència), 11 (gent gran), 14 (valors al lleure) i 7 (coeducació i medi rural).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -334,7 +334,7 @@ I l'equip s'ha de cuidar. Escoltar dolor cada setmana desgasta, i la **supervisi
 
 **Calendari:** *octubre*, urgència, revisió de les notes i registre inicial · *novembre*, full nou, circuit i formació · *desembre-gener*, ajuts i simulació de tot l'equip · *febrer-maig*, tallers amb infants i trobades de famílies · *juny*, avaluació. Els tallers van **després** de la formació: no es pot demanar a un infant que parli si encara no hi ha qui l'escolti. **Pressupost:** formació i supervisió, 2.800 €. Hores de reunió de l'equip, 2.000. Tallers a les tres escoles, 1.500. Trobades de famílies, 900. Intèrpret, 600. Espai tranquil i material, 500. Imprevistos, 400. Avaluació, 300. Total, **9.000 €**.
 
-**Avalua.** *Inicial:* les 46 notes, classificades en fets i opinions. *De procés:* revisió mensual del circuit i un control al gener. Si les notes baixen de cop, no es dona per bo: potser l'equip ha deixat d'apuntar. *Final:* els indicadors, separats per edat i sexe, i una pregunta als infants: «si et passés una cosa que no t'agrada, a qui ho diries?». Les dades de l'Abril **no surten** a cap informe.
+**Avalua.** *Inicial:* les 46 notes, classificades en fets i opinions. *De procés:* revisió mensual del circuit i un control al gener. Si les notes baixen de cop, no es dona per bo: potser l'equip ha deixat d'apuntar. *Final:* els indicadors, separats per edat i sexe, i una pregunta als infants: «si et passés una cosa que no t'agrada, a qui ho diries?». Les dades de l'Abril **no surten** a cap informe. **Coeducació:** els tallers parlen del cos i del consentiment a nens i a nenes. I en repassar les notes es mira si dels nens s'apunta sobretot com es porten i de les nenes, que callen (tema 7).
 
 ::: {custom-style="Memoria"}
 **◆ La frase que fa pujar nota:** «L'ajuntament vol que els infants aprenguin a parlar. Però en aquest servei ja han parlat **quaranta-sis vegades**. Qui ha d'aprendre alguna cosa som nosaltres.»
@@ -389,7 +389,7 @@ I l'equip s'ha de cuidar. Escoltar dolor cada setmana desgasta, i la **supervisi
 La protecció no comença en un despatx de la DGPPIA. Comença en un menjador, en un pati o en un canvi de bolquers, quan algú veu una cosa que no encaixa i no la deixa passar. No li demanem que n'estigui segur, ni que ho resolgui. Li demanem que miri, que escolti, que ho digui a qui toca i que **l'endemà hi torni a ser**.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 66 (contencions i mesures correctores), 42 (quan es perd un hàbit), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat) i 63 (serveis socials).
+**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 66 (contencions i mesures correctores), 42 (quan es perd un hàbit), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat), 63 (serveis socials), 6 (quedar-se fora del grup) i 7 (coeducació).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
