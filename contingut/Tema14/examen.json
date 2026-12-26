@@ -1,0 +1,387 @@
+[
+ {
+  "id": "14.1",
+  "part": "Què és un valor",
+  "t": "tria",
+  "q": "Què representa l'adhesiu del seient de l'autobús?",
+  "o": [
+   "La norma, que obliga en uns casos concrets",
+   "El valor, que fa aixecar la gent de tot arreu",
+   "El càstig que rep qui no deixa seure",
+   "L'actitud de la persona que s'aixeca"
+  ],
+  "per": "L'adhesiu reserva quatre seients. El valor els reserva tots.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "14.2",
+  "part": "Què és un valor",
+  "t": "num",
+  "q": "Quin percentatge de la població de Catalunya tria la tolerància i el respecte com a qualitat important per als infants (CEO, 2023)?",
+  "r": 88.3,
+  "tol": 1,
+  "u": "%",
+  "per": "És la primera. La segona és la responsabilitat, amb el 84,6 %.",
+  "on": "els-mateixos-valors-gairebé-a-tot-arreu"
+ },
+ {
+  "id": "14.3",
+  "part": "Què és un valor",
+  "t": "tria",
+  "q": "Quins valors surten més amunt a gairebé tots els països, segons Schwartz i Bardi?",
+  "o": [
+   "Benevolència, autodirecció i universalisme",
+   "Poder, tradició i estimulació personal",
+   "Seguretat, obediència i èxit econòmic",
+   "Fe religiosa, estalvi, esforç i obediència"
+  ],
+  "per": "Per això no cal començar pensant que una família d'un altre origen té uns altres valors.",
+  "on": "els-mateixos-valors-gairebé-a-tot-arreu"
+ },
+ {
+  "id": "14.4",
+  "part": "Què és un valor",
+  "t": "tria",
+  "q": "Un dilema ètic de debò sol ser un xoc entre…",
+  "o": [
+   "dos valors que són bons tots dos",
+   "un valor bo i un de clarament dolent",
+   "la norma escrita i la mandra de complir-la",
+   "el que vol l'equip i el que diu el sou"
+  ],
+  "per": "La seguretat d'una àvia i la seva llibertat de sortir sola són dos béns.",
+  "on": "els-valors-xoquen-entre-ells"
+ },
+ {
+  "id": "14.5",
+  "part": "Què és un valor",
+  "t": "tria",
+  "q": "En quina situació un equip públic NO ha de ser neutral?",
+  "o": [
+   "Quan hi ha un dret vulnerat",
+   "Quan es tria el model de festa major",
+   "Quan algú explica quina religió té",
+   "Quan es reparteixen uns diners públics"
+  ],
+  "per": "Els drets es defensen. Els debats s'obren, i les opcions personals es respecten.",
+  "on": "quins-valors-es-poden-ensenyar-des-dun-servei-públic"
+ },
+ {
+  "id": "14.6",
+  "part": "Què és un valor",
+  "t": "tria",
+  "q": "Què distingeix l'ètica de mínims de la de màxims?",
+  "o": [
+   "Els mínims s'exigeixen a tothom i els màxims els tria cadascú",
+   "Els mínims són per a infants i els màxims, per a persones adultes",
+   "Els mínims els diu la família i els màxims, sempre l'escola",
+   "Els mínims són opinions i els màxims són lleis que obliguen"
+  ],
+  "per": "La distinció és d'Adela Cortina. Els mínims permeten conviure.",
+  "on": "quins-valors-es-poden-ensenyar-des-dun-servei-públic"
+ },
+ {
+  "id": "14.7",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "Com es nota que els valors són un eix metodològic?",
+  "o": [
+   "En com es decideix i es reparteix la feina cada dia",
+   "En el nombre de jornades temàtiques que es fan cada curs",
+   "En el mural de valors que hi ha pintat a l'entrada",
+   "En la xerrada que fa un expert de fora cada mes"
+  ],
+  "per": "Un programa d'autonomia on cal permís per obrir la nevera ensenya el valor de la nevera.",
+  "on": "tema-activitat-o-eix"
+ },
+ {
+  "id": "14.8",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "«Cadascú descobreix els seus valors, i tots valen igual.» Quin model és?",
+  "o": [
+   "Clarificació",
+   "Transmissió",
+   "Construcció",
+   "Deliberació"
+  ],
+  "per": "De Raths i altres. Té poca recerca a favor (Leming, 1981) i no diu què és just.",
+  "on": "tres-maneres-deducar-en-valors"
+ },
+ {
+  "id": "14.9",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "Què vol dir que un valor ha de ser VIU?",
+  "o": [
+   "Vist, interrogat i usat",
+   "Vàlid, íntegre i universal",
+   "Votat, imposat i unànime",
+   "Visible, intens i urgent"
+  ],
+  "per": "Elaboració pròpia. Si en falta un, el valor es queda a la paret.",
+  "on": "un-valor-ha-de-ser-viu"
+ },
+ {
+  "id": "14.10",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "Què va trobar van Goethem (2014) sobre el servei a la comunitat?",
+  "o": [
+   "Que sense reflexió gairebé no té efecte",
+   "Que la reflexió no hi afegeix res de nou",
+   "Que només funciona amb persones adultes",
+   "Que fa baixar la implicació dels joves"
+  ],
+  "per": "Efecte de 0,41 amb reflexió i de 0,05 sense. 49 estudis.",
+  "on": "un-valor-ha-de-ser-viu"
+ },
+ {
+  "id": "14.11",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "A l'experiment de Rushton amb 140 infants, l'exemple de l'adult…",
+  "o": [
+   "va comptar de seguida i també dos mesos després",
+   "va comptar de seguida, però als dos mesos ja no",
+   "no va comptar gens, ni de seguida ni més endavant",
+   "va comptar menys que les paraules al primer moment"
+  ],
+  "per": "Les paraules soles no es van notar al moment, tot i que sí més endavant.",
+  "on": "un-valor-ha-de-ser-viu"
+ },
+ {
+  "id": "14.12",
+  "part": "Eix metodològic",
+  "t": "tria",
+  "q": "Amb joves que han comès delictes, treballar el judici moral…",
+  "o": [
+   "millora com raonen, i no redueix la reincidència",
+   "redueix la reincidència, però no millora com raonen",
+   "millora totes dues coses de manera molt clara",
+   "empitjora totes dues coses en gairebé tots"
+  ],
+  "per": "Heynen i altres (2023): d = 0,39 i d = 0,03. Raonar millor no és actuar millor.",
+  "on": "què-no-hem-de-prometre"
+ },
+ {
+  "id": "14.13",
+  "part": "Eix metodològic",
+  "t": "num",
+  "q": "Quantes hores té el servei comunitari a l'ESO, segons el Decret 175/2022?",
+  "r": 20,
+  "tol": 0,
+  "u": "hores",
+  "per": "Almenys 10 han de ser de servei actiu (art. 11).",
+  "on": "els-temes-transversals-posats-al-dia"
+ },
+ {
+  "id": "14.14",
+  "part": "Valors i FP",
+  "t": "tria",
+  "q": "Què diu l'article 13.1 de la Llei orgànica 3/2022?",
+  "o": [
+   "Que el currículum d'FP ha d'incloure valors cívics",
+   "Que els valors són només cosa de l'ESO",
+   "Que cada centre d'FP ha de tenir un codi ètic",
+   "Que la tutoria d'FP és el lloc dels valors"
+  ],
+  "per": "Hi són al costat de la digitalització, la igualtat i la responsabilitat professional.",
+  "on": "no-és-un-extra-ho-mana-la-llei"
+ },
+ {
+  "id": "14.15",
+  "part": "Valors i FP",
+  "t": "tria",
+  "q": "Dutxen un home seguint tot el protocol, mentre parlen per sobre seu. Què falla?",
+  "o": [
+   "La mirada ètica: l'han tractat malament",
+   "La mirada tècnica: el protocol és dolent",
+   "Cap de les dues: la feina s'ha fet",
+   "La ràtio, i per tant no hi ha res a dir"
+  ],
+  "per": "Dues preguntes: ho he fet bé? L'he tractat bé? Calen totes dues.",
+  "on": "dues-preguntes-per-a-una-mateixa-feina"
+ },
+ {
+  "id": "14.16",
+  "part": "Valors i FP",
+  "t": "tria",
+  "q": "Què és un ERESS?",
+  "o": [
+   "Un espai on un equip porta un cas ètic perquè l'aconsellin",
+   "Un tribunal que sanciona els professionals que s'equivoquen",
+   "Un registre d'entitats que tenen un codi ètic aprovat",
+   "Un curs obligatori d'ètica per a l'alumnat dels cicles"
+  ],
+  "per": "Espai de reflexió ètica en serveis d'intervenció social. Aconsella, i no mana.",
+  "on": "on-saprèn-lètica-dun-ofici"
+ },
+ {
+  "id": "14.17",
+  "part": "Valors i FP",
+  "t": "tria",
+  "q": "Quina formació en ètica funciona millor, segons Katsarov (2022)?",
+  "o": [
+   "La que fa preguntar-se «què faria jo?» en un cas pràctic",
+   "La que debat els problemes de manera només intel·lectual",
+   "La que explica els codis professionals article per article",
+   "La que es fa tota per escrit i de manera individual"
+  ],
+  "per": "30 estudis. Per això l'estada a l'empresa necessita una pregunta de tornada.",
+  "on": "on-saprèn-lètica-dun-ofici"
+ },
+ {
+  "id": "14.18",
+  "part": "Currículum i tècniques",
+  "t": "ordre",
+  "q": "Ordena l'escala d'un valor, de dalt a baix.",
+  "o": [
+   "Llei",
+   "Currículum del títol",
+   "Projecte educatiu de centre",
+   "Programació del mòdul",
+   "Manera de parlar a l'aula"
+  ],
+  "per": "Si se salta un graó, el valor arriba a baix convertit en una frase bonica.",
+  "on": "lescala-amb-un-sol-valor"
+ },
+ {
+  "id": "14.19",
+  "part": "Currículum i tècniques",
+  "t": "ordre",
+  "q": "Ordena els quatre temps de l'aprenentatge servei.",
+  "o": [
+   "Detectar una necessitat amb una entitat",
+   "Preparar el que cal aprendre",
+   "Servir, amb un encàrrec de debò",
+   "Pensar-hi i donar les gràcies"
+  ],
+  "per": "Pensar-hi es fa també abans i durant. És el que es retalla quan falta temps, i sense això gairebé no hi ha efecte.",
+  "on": "aprenentatge-servei-en-quatre-temps"
+ },
+ {
+  "id": "14.20",
+  "part": "Currículum i tècniques",
+  "t": "tria",
+  "q": "Com s'avalua el respecte en un mòdul d'FP?",
+  "o": [
+   "Amb una conducta en una tasca i un criteri conegut",
+   "Amb una nota sobre el caràcter de cada alumne",
+   "Amb un test de valors a principi i a final de curs",
+   "Amb l'opinió del grup sobre cada company o companya"
+  ],
+  "per": "Per exemple, el CA 3.9 del 0017, en conduir una reunió. No es posa nota a la persona.",
+  "on": "el-tercer-nivell-com-es-programa-un-valor"
+ },
+ {
+  "id": "14.21",
+  "part": "Currículum i tècniques",
+  "t": "ordre",
+  "q": "Ordena els passos de la deliberació ètica.",
+  "o": [
+   "Fets",
+   "Valors que xoquen",
+   "Opcions, més de dues",
+   "Prova",
+   "Revisió"
+  ],
+  "per": "La prova té tres preguntes: és legal, ho explicaríem en públic, decidiríem igual demà?",
+  "on": "la-deliberació-ètica-en-cinc-passos"
+ },
+ {
+  "id": "14.22",
+  "part": "Currículum i tècniques",
+  "t": "tria",
+  "q": "Com es tradueix «hospitalitat» a un gest?",
+  "o": [
+   "Algú surt a la porta quan arriba una persona nova",
+   "Es treballa l'amabilitat amb una sessió mensual",
+   "Es fomenta l'obertura i la generositat del grup",
+   "Es penja un cartell de benvinguda en deu llengües"
+  ],
+  "per": "Un gest és una cosa que es veu fer. Cap paraula acabada en -tat.",
+  "on": "de-la-paraula-al-gest"
+ },
+ {
+  "id": "14.23",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quins són els cinc valors de l'article 2.1.b de la LEC?",
+  "o": [
+   "Llibertat, responsabilitat, solidaritat, respecte i igualtat",
+   "Esforç, disciplina, puntualitat, honestedat i mèrit",
+   "Pau, salut, consum responsable, sostenibilitat i seguretat viària",
+   "Tolerància, fe, família, treball i cooperació"
+  ],
+  "per": "El mateix article exclou l'adoctrinament (2.1.q).",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "14.24",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quina norma reconeix als infants el dret a l'educació en el lleure i en valors cívics?",
+  "o": [
+   "LDOIA, article 57",
+   "LOE, article 121",
+   "LEC, article 91",
+   "Decret 27/2025, art. 2"
+  ],
+  "per": "És la Llei 14/2010. És la norma clau per a un supòsit de lleure com El Cobert.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "14.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Què decideix l'equip de la Palmira?",
+  "o": [
+   "Anar al que hi ha a sota: «La trobes a faltar?»",
+   "Dir-li sempre que la mare és morta, sigui com sigui",
+   "Continuar igual, perquè mentir la tranquil·litza",
+   "Canviar-la de residència perquè no pregunti més"
+  ],
+  "per": "És una tercera opció, tan a prop de la veritat com es pot. S'escriu i es revisa.",
+  "on": "dossier-cas-practic-breu-que-vindra-la-mare"
+ },
+ {
+  "id": "14.26",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "A El Cobert, què no s'ha de fer votar a l'assemblea?",
+  "o": [
+   "La rampa de l'entrada",
+   "La música dels divendres",
+   "El torn de la cuina",
+   "Els tres valors del curs"
+  ],
+  "per": "L'accés és un dret. Els drets no es voten, es garanteixen.",
+  "on": "un-cas-resolt-en-esquema-el-cobert"
+ },
+ {
+  "id": "14.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quin mòdul de la 508 encaixa millor amb El Cobert?",
+  "o": [
+   "1130, Intervenció socioeducativa amb joves",
+   "Activitats d'oci i temps lliure",
+   "0016, Desenvolupament socioafectiu",
+   "0212, Característiques i necessitats"
+  ],
+  "per": "RA2, CA 2.3 i 2.4. Activitats d'oci i temps lliure és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ },
+ {
+  "id": "14.28",
+  "part": "Pràctic i aula",
+  "t": "num",
+  "q": "Quin número de RA del mòdul 0016 està dedicat tot sencer a l'educació en valors?",
+  "r": 3,
+  "tol": 0,
+  "u": "(RA)",
+  "per": "Planifica intervencions per afavorir el desenvolupament en valors dels infants. És on va la SA del tema.",
+  "on": "situació-daprenentatge-del-cartell-al-gest"
+ }
+]
