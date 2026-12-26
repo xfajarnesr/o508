@@ -1,0 +1,383 @@
+[
+ {
+  "id": "36.1",
+  "part": "Aprendre i créixer",
+  "t": "tria",
+  "q": "La nena de les rodetes no cau mai. Què havia après, en realitat?",
+  "o": [
+   "A pedalar, però no a mantenir l'equilibri",
+   "A mantenir l'equilibri, però no a pedalar",
+   "A anar amb bicicleta sense cap mena d'ajuda",
+   "A no tenir por de caure quan li treuen l'ajuda"
+  ],
+  "per": "Les rodetes feien l'equilibri per ella. La pregunta és què tapa cada ajuda.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "36.2",
+  "part": "Aprendre i créixer",
+  "t": "tria",
+  "q": "Quina diferència hi ha entre maduració i creixement?",
+  "o": [
+   "La maduració és biològica i de qualitat, i el creixement, de quantitat",
+   "La maduració s'aprèn a l'escola i el creixement s'aprèn a casa",
+   "La maduració acaba als dos anys i el creixement dura tota la vida",
+   "La maduració depèn de l'esforç de cadascú i el creixement, només de l'alimentació"
+  ],
+  "per": "Créixer és fer més alçada o més pes. Madurar és, per exemple, controlar el tronc.",
+  "on": "quatre-paraules-que-es-confonen"
+ },
+ {
+  "id": "36.3",
+  "part": "Aprendre i créixer",
+  "t": "num",
+  "q": "Segons l'OMS (2006), a partir de quants mesos comença la finestra normal per caminar sol?",
+  "r": 8.2,
+  "tol": 0.3,
+  "u": "mesos",
+  "per": "Va de 8,2 a 17,6 mesos: gairebé deu mesos de diferència entre infants sans.",
+  "on": "caminar-madurar-i-practicar-alhora"
+ },
+ {
+  "id": "36.4",
+  "part": "Aprendre i créixer",
+  "t": "num",
+  "q": "Quantes caigudes per hora fan, de mitjana, els infants de 12 a 19 mesos en joc lliure (Adolph, 2012)?",
+  "r": 17,
+  "tol": 1,
+  "u": "caigudes",
+  "per": "I 2.368 passes. La biologia obre la porta, i la pràctica la fa passar.",
+  "on": "caminar-madurar-i-practicar-alhora"
+ },
+ {
+  "id": "36.5",
+  "part": "Aprendre i créixer",
+  "t": "tria",
+  "q": "Què vol dir una heretabilitat mitjana del 49 %?",
+  "o": [
+   "Que part de les diferències dins d'una població són genètiques",
+   "Que la meitat del que és cada infant li ve dels seus pares",
+   "Que la meitat dels trets no es poden canviar amb educació",
+   "Que un de cada dos infants hereta les dificultats que tenien a casa"
+  ],
+  "per": "Parla de poblacions i no d'una persona. I heretable no vol dir que no es pugui canviar.",
+  "on": "herència-o-medi-la-pregunta-mal-feta"
+ },
+ {
+  "id": "36.6",
+  "part": "Aprendre i créixer",
+  "t": "tria",
+  "q": "«Un bon ensenyament va una mica per davant del desenvolupament.» Qui ho defensa?",
+  "o": [
+   "Vigotski",
+   "Piaget",
+   "Skinner",
+   "Ausubel"
+  ],
+  "per": "Per a Piaget, el desenvolupament obre camí. Per a Vigotski, l'aprenentatge l'estira.",
+  "on": "què-va-primer-el-desenvolupament-o-laprenentatge"
+ },
+ {
+  "id": "36.7",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "Quina peça de l'aprenentatge afegeix el dossier a les tres del temari clàssic?",
+  "o": [
+   "La tasca",
+   "La família",
+   "L'avaluació",
+   "La memòria"
+  ],
+  "per": "Educand, educador, ambient i tasca. És la que es canvia més de pressa.",
+  "on": "les-quatre-peces"
+ },
+ {
+  "id": "36.8",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "Una alumna diu «soc visual» i demana aprendre només amb esquemes. Què li respons?",
+  "o": [
+   "Que no hi ha proves que això faci aprendre més",
+   "Que li faràs un test per confirmar el seu estil",
+   "Que tothom és visual, i que per això hi ha pantalles",
+   "Que els estils serveixen a infantil i no a l'FP"
+  ],
+  "per": "Hi creu el 89,1 % dels docents (Newton i Salvi, 2020). Diversos canals per a tothom, sí. Encasellar, no.",
+  "on": "tècniques-destudi-que-sí-que-funcionen-per-al-cicle"
+ },
+ {
+  "id": "36.9",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "Què ensenya més, per preparar un examen?",
+  "o": [
+   "Fer-se preguntes en dies diferents",
+   "Rellegir els apunts moltes vegades",
+   "Subratllar amb un color per tema",
+   "Fer totes les preguntes de cop la nit abans"
+  ],
+  "per": "Recuperar i espaiar (Adesope, 2017; Latimier, 2021). Per això un tiquet de sortida fa aprendre.",
+  "on": "tècniques-destudi-que-sí-que-funcionen-per-al-cicle"
+ },
+ {
+  "id": "36.10",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "«Aprendre és lligar el que és nou amb el que ja se sap.» De qui és?",
+  "o": [
+   "Ausubel",
+   "Bandura",
+   "Pavlov",
+   "Bronfenbrenner"
+  ],
+  "per": "Amb la bicicleta: «és com el patinet». Es comença per què saben.",
+  "on": "una-bicicleta-i-set-mirades"
+ },
+ {
+  "id": "36.11",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "Què és la zona de desenvolupament pròxim?",
+  "o": [
+   "La distància entre el que fa sol i el que fa amb ajuda",
+   "L'edat en què el cervell aprèn més de pressa",
+   "L'espai de l'aula on l'infant se sent més segur",
+   "La diferència entre l'edat que té i la que aparenta tenir"
+  ],
+  "per": "Per sota s'avorreix i per sobre s'espanta. És on val la pena ensenyar.",
+  "on": "vigotski-bruner-i-la-bastida"
+ },
+ {
+  "id": "36.12",
+  "part": "Teories i ajuda",
+  "t": "ordre",
+  "q": "Ordena els quatre passos de RODA.",
+  "o": [
+   "Repte a mida",
+   "Observa abans d'ajudar",
+   "Dona l'ajuda mínima",
+   "Aparta't"
+  ],
+  "per": "Si no s'arriba mai a l'últim pas, l'ajuda fa de rodetes. Elaboració pròpia.",
+  "on": "vigotski-bruner-i-la-bastida"
+ },
+ {
+  "id": "36.13",
+  "part": "Teories i ajuda",
+  "t": "tria",
+  "q": "Què va passar quan el 2025 es va repetir l'estudi clàssic sobre la bastida?",
+  "o": [
+   "No es va trobar cap diferència entre maneres d'ajudar",
+   "Es va confirmar, amb un efecte encara més gran que abans",
+   "Es va veure que l'ajuda fa aprendre menys",
+   "No es va poder acabar per falta d'infants"
+  ],
+  "per": "Smit i altres, 285 infants de tres anys. La idea no queda descartada, però no és una recepta.",
+  "on": "i-funciona-la-bastida-una-resposta-honesta"
+ },
+ {
+  "id": "36.14",
+  "part": "Motivació",
+  "t": "tria",
+  "q": "Quina necessitat prediu més la motivació, segons Bureau i altres (2022)?",
+  "o": [
+   "La competència",
+   "L'autonomia",
+   "La relació",
+   "La recompensa"
+  ],
+  "per": "144 estudis. Per això es comença per una cosa que surti bé i que sigui difícil de debò.",
+  "on": "tres-necessitats-que-shan-de-cuidar"
+ },
+ {
+  "id": "36.15",
+  "part": "Motivació",
+  "t": "tria",
+  "q": "Quina frase cuida l'autonomia d'un infant?",
+  "o": [
+   "«Vols començar per les sabates o per la jaqueta?»",
+   "«Fes-ho ara mateix, perquè ho dic jo i prou»",
+   "«Ja t'ho faig jo, que així acabem més de pressa»",
+   "«Si ho fas bé, a la tarda tindràs un adhesiu»"
+  ],
+  "per": "Triar entre dues opcions de debò, i saber el perquè.",
+  "on": "tres-necessitats-que-shan-de-cuidar"
+ },
+ {
+  "id": "36.16",
+  "part": "Motivació",
+  "t": "num",
+  "q": "Quin efecte mitjà tenen els tallers de mentalitat de creixement sobre les notes (Macnamara i Burgoyne, 2023)?",
+  "r": 0.05,
+  "tol": 0.01,
+  "u": "(d)",
+  "per": "63 estudis. Un cartell que digui «tu pots» no substitueix una bona ajuda.",
+  "on": "quatre-idees-més-en-una-línia"
+ },
+ {
+  "id": "36.17",
+  "part": "Models didàctics",
+  "t": "ordre",
+  "q": "Ordena els models, de més decisió de l'adult a més decisió de l'infant.",
+  "o": [
+   "Dirigit",
+   "Guiat",
+   "Cooperatiu i per projectes",
+   "Lliure"
+  ],
+  "per": "La pregunta que els ordena és qui decideix.",
+  "on": "una-línia-amb-dos-extrems"
+ },
+ {
+  "id": "36.18",
+  "part": "Models didàctics",
+  "t": "tria",
+  "q": "Què diu Alfieri (2011) de la descoberta?",
+  "o": [
+   "Sense ajuda perd, i amb ajuda supera les altres formes",
+   "Sense ajuda guanya, i amb ajuda es fa malbé l'aprenentatge",
+   "Dona els mateixos resultats amb ajuda i sense",
+   "Només serveix per a persones adultes amb estudis"
+  ],
+  "per": "d = −0,38 sense ajuda i 0,30 amb retorn, exemples i bastida. 164 estudis.",
+  "on": "què-en-sabem"
+ },
+ {
+  "id": "36.19",
+  "part": "Models didàctics",
+  "t": "num",
+  "q": "Quin percentatge suspenia amb metodologia activa, a la revisió de Freeman (2014)?",
+  "r": 21.8,
+  "tol": 0.5,
+  "u": "%",
+  "per": "Amb classe magistral, el 33,8 %. Són 225 estudis universitaris de ciències.",
+  "on": "què-en-sabem"
+ },
+ {
+  "id": "36.20",
+  "part": "Models didàctics",
+  "t": "tria",
+  "q": "Un ambient preparat, un material que es corregeix sol i un adult que mostra un cop i s'aparta. Qui és?",
+  "o": [
+   "Montessori",
+   "Freinet",
+   "Decroly",
+   "Malaguzzi"
+  ],
+  "per": "Avui es veu sobretot en les activitats de vida pràctica.",
+  "on": "models-propis-de-leducació-infantil"
+ },
+ {
+  "id": "36.21",
+  "part": "Models didàctics",
+  "t": "tria",
+  "q": "Tens un grup que no sap res del tema i hi ha un cert perill. Per on comences?",
+  "o": [
+   "Mostrant-ho amb força guia, i retirant-la després",
+   "Deixant que ho descobreixin sols des del principi",
+   "Donant-los un projecte obert de tres setmanes, per equips",
+   "Fent-los llegir la teoria sencera a casa seva"
+  ],
+  "per": "Dues de les quatre preguntes per triar model: què en saben i si hi ha perill.",
+  "on": "com-es-tria-quatre-preguntes"
+ },
+ {
+  "id": "36.22",
+  "part": "Sistema i normes",
+  "t": "tria",
+  "q": "En què s'han de basar les experiències a l'infantil, segons el Decret 21/2023 (art. 3.2.a)?",
+  "o": [
+   "En el joc, l'experimentació i el moviment",
+   "En les fitxes, la lectura i el càlcul inicial",
+   "En els hàbits, l'ordre, el silenci i la bona conducta",
+   "En les àrees, els llibres i les proves"
+  ],
+  "per": "I el joc té prioritat a la vida quotidiana (3.2.h).",
+  "on": "dossier-models-predominants-en-el-sistema-educat"
+ },
+ {
+  "id": "36.23",
+  "part": "Sistema i normes",
+  "t": "tria",
+  "q": "Què planteja una situació d'aprenentatge, segons l'article 6.6 del Decret 21/2023?",
+  "o": [
+   "Un repte, una pregunta o un problema en un context",
+   "Una llista de continguts ordenats per dificultat",
+   "Una prova per saber el nivell inicial del grup",
+   "Una sortida fora del centre un cop per trimestre"
+  ],
+  "per": "No és una fitxa amb un títol simpàtic.",
+  "on": "dossier-models-predominants-en-el-sistema-educat"
+ },
+ {
+  "id": "36.24",
+  "part": "Sistema i normes",
+  "t": "tria",
+  "q": "A l'FP, si es treballa per reptes sense separar els mòduls, què exigeix el RD 659/2023?",
+  "o": [
+   "Que la programació reculli tots els RA que s'avaluen",
+   "Que cada mòdul conservi el seu examen final escrit",
+   "Que el Departament autoritzi cada repte abans de començar",
+   "Que els reptes es facin sempre dins de l'empresa"
+  ],
+  "per": "Article 13.3. És la resposta a «i això, com ho qualifica?».",
+  "on": "dossier-models-predominants-en-el-sistema-educat"
+ },
+ {
+  "id": "36.25",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "La Zoe retalla pitjor els dies que li retiren l'ajuda. Què vol dir?",
+  "o": [
+   "Que és el que sol passar al principi, i cal aguantar-ho",
+   "Que l'ajuda s'ha de tornar a posar de seguida",
+   "Que encara no està madura per fer servir tisores",
+   "Que la Rut li ha ensenyat malament la tècnica des del novembre"
+  ],
+  "per": "El cinquè dia el paper ja gira amb la mà. Si l'equip no ho sap, torna a ajudar el tercer dia.",
+  "on": "dossier-cas-practic-breu-les-tisores"
+ },
+ {
+  "id": "36.26",
+  "part": "Pràctic i aula",
+  "t": "ordre",
+  "q": "Ordena una sessió de pràctica psicomotriu vivencial.",
+  "o": [
+   "Ritual d'entrada",
+   "Joc sensoriomotor",
+   "Joc simbòlic",
+   "Representació",
+   "Ritual de sortida"
+  ],
+  "per": "L'infant tria, dins d'un marc molt clar. No és deixar-los sols.",
+  "on": "el-que-cal-saber-de-la-pràctica-psicomotriu"
+ },
+ {
+  "id": "36.27",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "Quina proposta resol millor el banc de La Teulada?",
+  "o": [
+   "Posar-lo a tres alçades i mirar quina trien",
+   "Treure'l, perquè dos infants no hi volen pujar",
+   "Fer-hi passar tothom, amb l'adult donant la mà",
+   "Reservar-lo per als que ja en saben prou"
+  ],
+  "per": "Un repte a mida per a cadascú, també per a l'infant amb hipotonia, sense separar-lo.",
+  "on": "un-cas-resolt-en-esquema-la-teulada"
+ },
+ {
+  "id": "36.28",
+  "part": "Pràctic i aula",
+  "t": "tria",
+  "q": "On ubicaries la SA d'un cas de pràctica psicomotriu?",
+  "o": [
+   "0015, Desenvolupament cognitiu i motriu, RA4",
+   "El joc infantil i la seva metodologia, RA2",
+   "0017, Habilitats socials, RA3 (també a Integració Social)",
+   "0342, Promoció de l'autonomia personal, RA1"
+  ],
+  "per": "El RA4 anomena la psicomotricitat. El joc infantil és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
