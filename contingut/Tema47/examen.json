@@ -1,0 +1,385 @@
+[
+ {
+  "id": "47.1",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Una nena de quinze mesos s'allunya deu passes al parc, s'atura i mira enrere. Què vol dir?",
+  "o": [
+   "Que comprova que té algú a qui tornar i pot continuar",
+   "Que té por i encara no està preparada per allunyar-se de l'adult",
+   "Que demana permís perquè coneix la norma",
+   "Que s'avorreix i vol que l'adult jugui amb ella"
+  ],
+  "per": "La seguretat és la condició de l'autonomia. Als 18 mesos és una de les fites dels CDC.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "47.2",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Un nadó que somreia a tothom ara, als nou mesos, plora amb la veïna. Com s'interpreta?",
+  "o": [
+   "Ha après a distingir qui és dels seus",
+   "Ha fet un pas enrere que cal consultar amb pediatria",
+   "Està massa enganxat a la mare",
+   "Té un vincle insegur amb la família"
+  ],
+  "per": "La por dels desconeguts és una fita que els CDC esperen als 9 mesos.",
+  "on": "les-etapes"
+ },
+ {
+  "id": "47.3",
+  "part": "Etapes i fites",
+  "t": "ordre",
+  "q": "Ordena aquests moments, del més primerenc al més tardà.",
+  "o": [
+   "El somriure social",
+   "La por dels desconeguts",
+   "El «no» i el «jo sol»",
+   "El primer amic triat"
+  ],
+  "per": "Cap als dos mesos, entre els 6 i els 12, entre els 2 i els 3 anys i a partir dels 4. Les edats són orientatives.",
+  "on": "les-etapes"
+ },
+ {
+  "id": "47.4",
+  "part": "Etapes i fites",
+  "t": "num",
+  "q": "Segons les fites dels CDC per als 3 anys, en quants minuts es calma la majoria quan l'adult marxa, per exemple a l'escola?",
+  "r": 10,
+  "tol": 0,
+  "u": "minuts",
+  "per": "No vol dir que no plorin. Vol dir que es deixen ajudar i se'n surten.",
+  "on": "fites-per-orientar-se"
+ },
+ {
+  "id": "47.5",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Quins són els tres coneixements que creixen alhora en el desenvolupament social?",
+  "o": [
+   "De si mateix, dels altres i de com es viu junts",
+   "Del cos, de l'espai i del temps",
+   "De la família, de l'escola i del barri on viu l'infant",
+   "De les emocions, de les normes i de les paraules"
+  ],
+  "per": "Conèixer-se, conèixer els altres i conèixer la vida en comú. A la vida real no se separen.",
+  "on": "tres-coneixements-que-creixen-alhora"
+ },
+ {
+  "id": "47.6",
+  "part": "Tres processos",
+  "t": "tria",
+  "q": "En Quirze passa davant de tots al tobogan. Sap que hi ha cua i li sap greu, però no es pot aturar. Quin procés falla?",
+  "o": [
+   "El conductual",
+   "El mental",
+   "L'afectiu",
+   "Tots tres alhora"
+  ],
+  "per": "Ho entén i li importa, però encara no frena. S'hi ajuda esperant amb ell i fent cues curtes.",
+  "on": "dossier-processos-mentals-afectius-i-conductuals"
+ },
+ {
+  "id": "47.7",
+  "part": "Tres processos",
+  "t": "tria",
+  "q": "I si no sap que hi ha una cua, què l'ajuda més?",
+  "o": [
+   "Pintar petjades a terra",
+   "Demanar-li que es posi en el lloc dels altres",
+   "Fer-li esperar el doble la propera vegada",
+   "Explicar-ho a la família a la sortida"
+  ],
+  "per": "És un problema d'informació (procés mental): cal fer la norma visible.",
+  "on": "dossier-processos-mentals-afectius-i-conductuals"
+ },
+ {
+  "id": "47.8",
+  "part": "Tres processos",
+  "t": "tria",
+  "q": "Què es pot dir al tribunal de si els infants «neixen bons»?",
+  "o": [
+   "Que neixen preparats per relacionar-se, però un sentit moral innat no està demostrat",
+   "Que sí, perquè els nadons trien sempre el titella que ajuda els altres personatges",
+   "Que no, perquè abans dels tres anys no ajuden mai ningú",
+   "Que depèn només del temperament amb què neixen"
+  ],
+  "per": "Als 18 mesos ajuden espontàniament (Warneken, 2006). La preferència dels nadons no es va repetir: 49 % (Lucca, 2024).",
+  "on": "dossier-processos-mentals-afectius-i-conductuals"
+ },
+ {
+  "id": "47.9",
+  "part": "El vincle",
+  "t": "tria",
+  "q": "Quines dues feines fa la figura d'aferrament?",
+  "o": [
+   "Base segura per explorar i refugi per tornar-hi",
+   "Alimentar i posar límits",
+   "Ensenyar normes i corregir els errors de conducta",
+   "Donar afecte i evitar qualsevol plor"
+  ],
+  "per": "Un bon vincle també es veu en qui se'n va tranquil, no només en qui demana braços.",
+  "on": "dossier-el-vincle-daferrament"
+ },
+ {
+  "id": "47.10",
+  "part": "El vincle",
+  "t": "tria",
+  "q": "Què va mostrar Harlow amb les cries de mico?",
+  "o": [
+   "Que el vincle no és només pel menjar",
+   "Que les cries prefereixen sempre qui té el biberó",
+   "Que sense mare no hi ha cap mena d'aprenentatge possible",
+   "Que el vincle es forma en les primeres hores de vida"
+  ],
+  "per": "Passaven el dia amb la «mare» de roba, que no donava menjar.",
+  "on": "don-surt-la-idea"
+ },
+ {
+  "id": "47.11",
+  "part": "El vincle",
+  "t": "tria",
+  "q": "A la situació estranya d'Ainsworth, què informa més?",
+  "o": [
+   "Com actua l'infant quan l'adult torna",
+   "Quants minuts plora l'infant quan es queda sol a la sala",
+   "Quina joguina tria primer",
+   "Si parla amb la persona desconeguda"
+  ],
+  "per": "El retrobament, més que el plor de la separació.",
+  "on": "don-surt-la-idea"
+ },
+ {
+  "id": "47.12",
+  "part": "El vincle",
+  "t": "ordre",
+  "q": "Ordena les fases de formació del vincle.",
+  "o": [
+   "Qualsevol adult amable el calma",
+   "Es calma abans amb qui coneix",
+   "Busca persones concretes i protesta si marxen",
+   "Entén «torno després de dinar»"
+  ],
+  "per": "Sense preferència, preferència, vincle clar i relació amb acords.",
+  "on": "com-es-forma"
+ },
+ {
+  "id": "47.13",
+  "part": "El vincle",
+  "t": "num",
+  "q": "Quin percentatge d'infants té un patró segur, segons la revisió de les primeres 20.000 situacions estranyes?",
+  "r": 51.6,
+  "tol": 0.6,
+  "u": "%",
+  "per": "Gairebé la meitat no el té. Un patró insegur no és cap malaltia (Madigan, 2023).",
+  "on": "els-patrons-i-quants-nhi-ha"
+ },
+ {
+  "id": "47.14",
+  "part": "El vincle",
+  "t": "tria",
+  "q": "Al pati, una educadora diu que un nen «té un aferrament desorganitzat». Què li recomanes?",
+  "o": [
+   "Que descrigui què fa i no hi posi etiqueta",
+   "Que ho escrigui a l'informe per a la família",
+   "Que ho comprovi separant-lo de la mare i observant com torna",
+   "Que ho comuniqui a la DGPPIA perquè és un indicador"
+  ],
+  "per": "Aquestes proves no tenen prou precisió per a un sol infant (Forslund, 2021).",
+  "on": "els-patrons-i-quants-nhi-ha"
+ },
+ {
+  "id": "47.15",
+  "part": "El vincle",
+  "t": "tria",
+  "q": "Quina relació hi ha entre el vincle segur i la competència social amb els companys?",
+  "o": [
+   "Existeix, i és de petita a mitjana",
+   "És tan forta que permet predir la conducta de cada infant",
+   "No n'hi ha cap, segons les revisions",
+   "Només es troba en les nenes"
+  ],
+  "per": "d = 0,39 amb 80 mostres (Groh, 2014). Hi influeix, però no ho decideix.",
+  "on": "fins-on-arriba"
+ },
+ {
+  "id": "47.16",
+  "part": "Família, escola i iguals",
+  "t": "tria",
+  "q": "Què diu la recerca sobre tenir vincles segurs amb més d'una persona?",
+  "o": [
+   "Que és possible i que protegeix l'infant",
+   "Que debilita el vincle principal",
+   "Que només és possible a partir dels tres anys",
+   "Que confon l'infant si les persones no viuen a la mateixa casa"
+  ],
+  "per": "Pares, mares, avis, acollidors, educadores. Parlar només de «la mare» és inexacte.",
+  "on": "la-família-més-duna-figura"
+ },
+ {
+  "id": "47.17",
+  "part": "Família, escola i iguals",
+  "t": "num",
+  "q": "Quantes setmanes té el permís per naixement de cada progenitor per als nascuts des del 26 de novembre de 2026?",
+  "r": 20,
+  "tol": 0,
+  "u": "setmanes",
+  "per": "Reial decret llei 42/2026. En una família monoparental, 34.",
+  "on": "la-família-més-duna-figura"
+ },
+ {
+  "id": "47.18",
+  "part": "Família, escola i iguals",
+  "t": "tria",
+  "q": "En un centre, què pesa més perquè un infant faci un vincle segur amb l'educadora?",
+  "o": [
+   "Com tracta tot el grup",
+   "L'estona que li dedica a ell sol",
+   "Que tingui fills de la mateixa edat",
+   "Que l'escola sigui a prop de casa i hi hagi germans"
+  ],
+  "per": "Metaanàlisi d'Ahnert (2006), 40 estudis. L'infant mira com consoles els altres.",
+  "on": "lescola-el-primer-grup"
+ },
+ {
+  "id": "47.19",
+  "part": "Família, escola i iguals",
+  "t": "tria",
+  "q": "Un nen no sap com entrar en un joc. Quin consell li va millor?",
+  "o": [
+   "«Agafa una pala i posa't aquí al costat»",
+   "«Demana'ls si pots jugar»",
+   "«Digues-los que han de jugar amb tothom»",
+   "«Espera que acabin i després hi vas tu»"
+  ],
+  "per": "Mirar, posar-se al costat i entrar-hi: el joc en paral·lel fa de porta.",
+  "on": "els-iguals-jugar-al-costat-també-és-jugar"
+ },
+ {
+  "id": "47.20",
+  "part": "Família, escola i iguals",
+  "t": "tria",
+  "q": "Com s'ha d'explicar avui la classificació de Parten?",
+  "o": [
+   "Les formes surten en ordre, però conviuen",
+   "Cada forma substitueix l'anterior i marca el nivell de maduresa",
+   "Ja no serveix, perquè es va fer als anys trenta",
+   "Només val per als infants que van a l'escola bressol"
+  ],
+  "per": "A cinc anys encara es juga sol i en paral·lel, i no és cap retard.",
+  "on": "els-iguals-jugar-al-costat-també-és-jugar"
+ },
+ {
+  "id": "47.21",
+  "part": "Familiarització i normes",
+  "t": "ordre",
+  "q": "Ordena els quatre passos de la familiarització.",
+  "o": [
+   "Entrevista i visita",
+   "L'adult de casa seu a l'aula",
+   "Separació curta, amb adeu",
+   "Dinar i dormir a l'escola"
+  ],
+  "per": "Conèixer, amb tu, una estona i m'hi quedo.",
+  "on": "quatre-passos-i-un-senyal"
+ },
+ {
+  "id": "47.22",
+  "part": "Familiarització i normes",
+  "t": "tria",
+  "q": "Quin és el senyal per allargar les estones sense la família?",
+  "o": [
+   "Es deixa consolar per la referent",
+   "Ha passat una setmana sencera",
+   "Ja no plora en cap moment",
+   "La família diu que a casa està bé"
+  ],
+  "per": "Qui no plora, no juga i no demana res preocupa més que qui plora deu minuts.",
+  "on": "quatre-passos-i-un-senyal"
+ },
+ {
+  "id": "47.23",
+  "part": "Familiarització i normes",
+  "t": "tria",
+  "q": "A l'estudi de Trondheim, quan pujava l'estrès dels infants?",
+  "o": [
+   "Quan es quedaven sense la família",
+   "El primer dia, amb la família a dins",
+   "Al cap de tres mesos, quan ja coneixien tothom",
+   "Cada vegada que canviaven de joc"
+  ],
+  "per": "Baix amb la família a dins, alt les dues primeres setmanes sense ella. Als tres mesos, com al principi (Drugli, 2023).",
+  "on": "què-en-sabem"
+ },
+ {
+  "id": "47.24",
+  "part": "Familiarització i normes",
+  "t": "tria",
+  "q": "Què diu el Decret 21/2023, article 11.4?",
+  "o": [
+   "Que cal una entrevista individual abans de començar el curs",
+   "Que l'adaptació ha de durar com a mínim quatre setmanes",
+   "Que la família ha de poder ser a l'aula els primers dies",
+   "Que cada infant ha de tenir dues educadores de referència"
+  ],
+  "per": "És per generar confiança i una bona adaptació. La durada no la fixa cap dels documents consultats.",
+  "on": "la-resta-de-normes"
+ },
+ {
+  "id": "47.25",
+  "part": "Familiarització i normes",
+  "t": "tria",
+  "q": "Quina llei demana mètodes que afavoreixin un vincle segur?",
+  "o": [
+   "La LOE, a l'article 14.6",
+   "La LEC, a l'article 20",
+   "El Reial decret 1630/2006, a l'article 2",
+   "La LOPIVI, a l'article 16"
+  ],
+  "per": "Redacció de la LO 3/2020: afecte, confiança, autoestima, integració social i vincle segur.",
+  "on": "la-resta-de-normes"
+ },
+ {
+  "id": "47.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "El pare d'en Nael només pot quedar-se dos matins. Què fa l'equip?",
+  "o": [
+   "Salva l'essencial: algú de casa, una referent i un senyal",
+   "Li aplica el mateix calendari que als altres, perquè és el just",
+   "Retarda l'entrada fins que torni la mare",
+   "Fa els dos dies i després el deixa l'horari sencer"
+  ],
+  "per": "Qui sap per què fa les coses sap què pot retallar. L'àvia fa els tres matins següents.",
+  "on": "dossier-cas-practic-breu-en-nael"
+ },
+ {
+  "id": "47.27",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Al Ginjoler, quina mesura no pot faltar abans d'allargar els dies d'adaptació?",
+  "o": [
+   "Que cada infant tingui la mateixa cara a la porta",
+   "Que totes les famílies signin que hi seran quatre setmanes",
+   "Que els infants d'I2 comencin una setmana més tard",
+   "Que es prohibeixi portar objectes de casa"
+  ],
+  "per": "Allargar sense canviar qui rep no arregla res. La graella de torns es fa a partir dels infants.",
+  "on": "un-cas-resolt-en-esquema-el-ginjoler"
+ },
+ {
+  "id": "47.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "On va la situació d'aprenentatge d'un cas sobre l'acollida a l'escola bressol?",
+  "o": [
+   "0016, RA1",
+   "0016, RA5",
+   "0015, RA3",
+   "El joc infantil i la seva metodologia"
+  ],
+  "per": "El CA 1.7 parla del període d'adaptació. El mòdul del joc és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
