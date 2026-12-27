@@ -1,0 +1,381 @@
+[
+ {
+  "id": "41.1",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "L'alumna de pràctiques pregunta a quina hora comença l'activitat mentre l'educadora canvia un bolquer. Quina és la resposta?",
+  "o": [
+   "Que ja ha començat",
+   "Que comença quan tots estiguin nets",
+   "Que avui no n'hi haurà, perquè falta material preparat",
+   "Que l'ha de preparar ella mateixa"
+  ],
+  "per": "La cura és educació: hi ha llenguatge, autonomia i vincle. És la idea que lliga tot el tema.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "41.2",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "Com agrupa Félix López les necessitats de la infància?",
+  "o": [
+   "Físiques, cognitives, i emocionals i socials",
+   "De dèficit, de creixement i d'autorealització",
+   "Primàries, secundàries i terciàries",
+   "Normatives, sentides, expressades i comparades entre grups"
+  ],
+  "per": "És la classificació del temari, pensada per a la infància i no per a persones adultes.",
+  "on": "del-llistat-al-dret"
+ },
+ {
+  "id": "41.3",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "Què passa quan es comprova la piràmide de Maslow amb dades de 123 països?",
+  "o": [
+   "Que cada necessitat compta amb força independència de les altres",
+   "Que sense menjar resolt l'afecte no té cap efecte",
+   "Que l'ordre es compleix igual a tots els països estudiats",
+   "Que les necessitats bàsiques no hi compten"
+  ],
+  "per": "Tay i Diener (2011), amb persones adultes. Les necessitats no fan cua.",
+  "on": "del-llistat-al-dret"
+ },
+ {
+  "id": "41.4",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "Quina d'aquestes NO és una de les cinc peces de la cura segons l'OMS i UNICEF?",
+  "o": [
+   "Hàbits de disciplina",
+   "Nutrició",
+   "Cura sensible",
+   "Oportunitats d'aprendre"
+  ],
+  "per": "Són salut, nutrició, seguretat, cura sensible i oportunitats d'aprendre.",
+  "on": "del-llistat-al-dret"
+ },
+ {
+  "id": "41.5",
+  "part": "Necessitats i eix metodològic",
+  "t": "ordre",
+  "q": "Ordena els quatre gestos d'una cura.",
+  "o": [
+   "Avisar",
+   "Esperar",
+   "Fer-ho amb ell",
+   "Acabar-ho"
+  ],
+  "per": "Serveixen per a un bolquer, una cullerada, un mocador o una jaqueta.",
+  "on": "una-tècnica-la-cura-en-quatre-gestos"
+ },
+ {
+  "id": "41.6",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "Segons l'estudi de Nova Zelanda (2024), què feien més les educadores durant el canvi de bolquer?",
+  "o": [
+   "Frases per dirigir l'infant",
+   "Preguntes obertes",
+   "Cançons i jocs de falda",
+   "Estar en silenci tota l'estona del canvi"
+  ],
+  "per": "És una estona a soles amb un adult, i sovint es gasta donant ordres. Les preguntes obertes eren al conte.",
+  "on": "una-tècnica-la-cura-en-quatre-gestos"
+ },
+ {
+  "id": "41.7",
+  "part": "Necessitats i eix metodològic",
+  "t": "tria",
+  "q": "Què canvia quan les cures són l'eix de la jornada?",
+  "o": [
+   "Tenen temps propi i l'infant hi col·labora",
+   "Es fan amb tot el grup alhora per guanyar temps",
+   "Les fa qui està lliure en aquell moment",
+   "S'hi afegeix una activitat preparada"
+  ],
+  "per": "De dos en dos o en grups petits, i tant com es pot amb la persona de referència.",
+  "on": "què-canvia-quan-són-leix"
+ },
+ {
+  "id": "41.8",
+  "part": "Menjar, higiene i son",
+  "t": "num",
+  "q": "Per sota de quina edat, en mesos, no s'ha de començar mai l'alimentació complementària?",
+  "r": 4,
+  "tol": 0,
+  "u": "mesos",
+  "per": "Es comença cap als 6 mesos i mai abans dels 4 (ASPCAT, 2022).",
+  "on": "lalimentació"
+ },
+ {
+  "id": "41.9",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "Què diu la guia de l'ASPCAT (2022) sobre l'ordre dels aliments nous?",
+  "o": [
+   "Que no és rellevant",
+   "Que primer va la fruita i, al cap d'un mes, la verdura",
+   "Que l'ou es deixa per a després de l'any",
+   "Que el gluten és sempre l'últim"
+  ],
+  "per": "Tampoc no hi ha cap raó per endarrerir els aliments al·lergènics.",
+  "on": "lalimentació"
+ },
+ {
+  "id": "41.10",
+  "part": "Menjar, higiene i son",
+  "t": "num",
+  "q": "Fins a quants mesos s'ha d'evitar la mel?",
+  "r": 12,
+  "tol": 0,
+  "u": "mesos",
+  "per": "Pel risc de botulisme (ASPCAT, 2022).",
+  "on": "lalimentació"
+ },
+ {
+  "id": "41.11",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "En un àpat, què decideix l'infant?",
+  "o": [
+   "Quant menja",
+   "Què hi ha a taula",
+   "A quina hora es dina",
+   "En quin lloc es menja cada dia"
+  ],
+  "per": "L'adult decideix què, on i quan. Obligar a acabar el plat no ajuda.",
+  "on": "lalimentació"
+ },
+ {
+  "id": "41.12",
+  "part": "Menjar, higiene i son",
+  "t": "num",
+  "q": "Quantes hores sense febre calen per tornar a l'escola bressol, segons l'ASPCAT?",
+  "r": 24,
+  "tol": 0,
+  "u": "hores",
+  "per": "És el criteri general. Un refredat lleu, en canvi, no és motiu per no venir.",
+  "on": "la-higiene"
+ },
+ {
+  "id": "41.13",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "Quanta pasta de dents amb fluor es posa abans dels 3 anys?",
+  "o": [
+   "Com un gra d'arròs",
+   "Com un pèsol",
+   "Tot el raspall",
+   "Cap, fins que surtin totes les dents de llet"
+  ],
+  "per": "Des de la primera dent i amb 1.000 ppm. A partir dels 3 anys, com un pèsol (SEOP, 2019).",
+  "on": "la-higiene"
+ },
+ {
+  "id": "41.14",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "A tres anys, quants infants encara fan migdiada, segons la revisió de Staton (2020)?",
+  "o": [
+   "Dos de cada tres",
+   "Gairebé cap",
+   "Un de cada deu",
+   "Tots, tret dels qui dormen malament a la nit"
+  ],
+  "per": "Un 33 % ja l'ha deixada. Per això a I3 conviuen els qui dormen i els qui no.",
+  "on": "el-son"
+ },
+ {
+  "id": "41.15",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "Què trobava l'estudi australià sobre la migdiada obligatòria de més d'una hora?",
+  "o": [
+   "Uns 24 minuts menys de son a la nit",
+   "Un comportament més tranquil a la tarda",
+   "Més hores de son en total entre dia i nit",
+   "Cap diferència amb la resta"
+  ],
+  "per": "168 infants de 4 a 6 anys. És una relació, no una causa. Descansar s'ofereix, dormir no s'ordena.",
+  "on": "el-son"
+ },
+ {
+  "id": "41.16",
+  "part": "Menjar, higiene i son",
+  "t": "tria",
+  "q": "Una família demana que el seu fill de sis mesos dormi amb coixí. Què feu?",
+  "o": [
+   "Dir que no i explicar per què",
+   "Acceptar-ho, perquè és un costum de casa",
+   "Posar-n'hi un de més prim que el de casa",
+   "Acceptar-ho si ho signa"
+  ],
+  "per": "Fins als 12 mesos: panxa enlaire, superfície ferma i plana, i res al bressol. Aquí no hi ha «així sí».",
+  "on": "el-son"
+ },
+ {
+  "id": "41.17",
+  "part": "Rutines i afecte",
+  "t": "tria",
+  "q": "El temari antic diu que les rutines són rígides. Què s'ha de dir ara?",
+  "o": [
+   "Que són previsibles, i que l'hora i la durada es poden moure",
+   "Que no en calen fins als tres anys",
+   "Que cada educadora té les seves",
+   "Que han de ser rígides només a l'hora de dinar i de dormir"
+  ],
+  "per": "El Decret 21/2023 (9.3) vol una jornada flexible, segons ritmes i descansos.",
+  "on": "dossier-les-rutines-diaries"
+ },
+ {
+  "id": "41.18",
+  "part": "Rutines i afecte",
+  "t": "num",
+  "q": "En l'horari d'exemple d'I1, quants minuts de les vuit hores ocupen les cures?",
+  "r": 285,
+  "tol": 0,
+  "u": "minuts",
+  "per": "4 hores i 45 minuts: gairebé cinc de les vuit hores.",
+  "on": "dossier-les-rutines-diaries"
+ },
+ {
+  "id": "41.19",
+  "part": "Rutines i afecte",
+  "t": "tria",
+  "q": "Una rutina s'encalla. Què es mira primer?",
+  "o": [
+   "Si hi ha massa espera, massa gent o massa pressa",
+   "Quins infants no tenen hàbits a casa",
+   "Si cal un sistema de premis per a tothom",
+   "Qui comença a moure's abans d'hora"
+  ],
+  "per": "Es miren primer les decisions dels adults.",
+  "on": "dossier-les-rutines-diaries"
+ },
+ {
+  "id": "41.20",
+  "part": "Rutines i afecte",
+  "t": "tria",
+  "q": "Un nadó tanca la boca i gira la cara davant la cullera. Com s'interpreta?",
+  "o": [
+   "Com una resposta que cal escoltar",
+   "Com un caprici que no s'ha de deixar passar",
+   "Com un signe de mal vincle",
+   "Com un endarreriment motor de la boca i del coll"
+  ],
+  "per": "El «no» del cos també és comunicació. Es para i es torna a oferir més tard o un altre dia.",
+  "on": "dossier-la-importancia-dels-factors-afectius-i-d"
+ },
+ {
+  "id": "41.21",
+  "part": "Família i adaptació",
+  "t": "tria",
+  "q": "Quina pregunta sovint s'oblida a la primera entrevista?",
+  "o": [
+   "Què voldríeu que féssim igual que a casa?",
+   "A quina hora s'adorm?",
+   "Té alguna al·lèrgia?",
+   "Qui el vindrà a buscar els dies de cada dia?"
+  ],
+  "per": "La col·laboració va en els dos sentits. L'entrevista és abans de començar (Decret 21/2023, 11.4).",
+  "on": "dossier-collaboracio-familia-centre"
+ },
+ {
+  "id": "41.22",
+  "part": "Família i adaptació",
+  "t": "ordre",
+  "q": "Ordena el que se li demana a un infant nou, del més fàcil al que demana més confiança.",
+  "o": [
+   "Jugar",
+   "Menjar",
+   "Dormir"
+  ],
+  "per": "Dormir lluny de casa és el que més confiança demana, i per això va al final.",
+  "on": "dossier-ladaptacio-als-centres-infantils"
+ },
+ {
+  "id": "41.23",
+  "part": "Família i adaptació",
+  "t": "tria",
+  "q": "Què diu el document «Organització de les escoles bressol» (2026-2027) sobre els primers dies?",
+  "o": [
+   "Que la família s'hi pot quedar el temps necessari",
+   "Que l'adaptació dura una setmana",
+   "Que l'adult s'ha d'acomiadar a la porta des del primer dia",
+   "Que no hi pot haver horaris especials"
+  ],
+  "per": "Horari especial, entrada esglaonada i família a dins. No fixa cap nombre de dies.",
+  "on": "dossier-ladaptacio-als-centres-infantils"
+ },
+ {
+  "id": "41.24",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quines ràtios fixa el Reial decret 1052/2026 per al primer cicle?",
+  "o": [
+   "4, 6 i 8 infants per professional",
+   "8, 13 i 20 infants per professional",
+   "4, 8 i 12 infants per grup, segons l'edat",
+   "6, 10 i 15 infants per grup"
+  ],
+  "per": "El 8, 13 i 20 és el màxim per grup del Decret 282/2006.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "41.25",
+  "part": "Normes",
+  "t": "tria",
+  "q": "Quan s'aplicaran a tot el 0-3 les ràtios estatals noves?",
+  "o": [
+   "Al curs 2029-2030",
+   "Al gener de 2027",
+   "Al curs 2027-2028",
+   "Quan cada comunitat ho decideixi"
+  ],
+  "per": "Comencen el 2027-2028 pel primer curs del cicle. El decret, però, és vigent des del 2/01/2027.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "41.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Què ensenya el cas de l'Ot?",
+  "o": [
+   "Que respectar el ritme no és defensar l'horari del centre",
+   "Que la migdiada s'ha de suprimir a partir dels dos anys",
+   "Que la família sempre té la raó en temes de son",
+   "Que l'escola no ha de negociar mai"
+  ],
+  "per": "És un «així sí»: es va avançar i escurçar la migdiada, i dorm el mateix.",
+  "on": "dossier-cas-practic-breu-lot-i-la-migdiada"
+ },
+ {
+  "id": "41.27",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Quin és el nucli del problema a La Masoveria?",
+  "o": [
+   "Hi ha horari, però no hi ha rutina",
+   "Els infants no portaven cap hàbit de casa",
+   "Falten activitats de lleure a la tarda",
+   "Les famílies hi van massa sovint i alteren els infants"
+  ],
+  "per": "Vuit adults fan vuit maneres d'anar a dormir. L'hora és fixa i el que passa canvia cada vespre.",
+  "on": "un-cas-resolt-en-esquema-la-masoveria"
+ },
+ {
+  "id": "41.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "En quin mòdul de la 508 va una SA sobre la vida diària en un centre de protecció per a infants petits?",
+  "o": [
+   "Al 0018, RA3",
+   "Al 0012, Autonomia personal i salut infantil",
+   "Al 0013, El joc infantil i la seva metodologia",
+   "Al 0011, RA1"
+  ],
+  "per": "El CA 3.6 parla de conciliar les rutines del centre amb els ritmes individuals. El 0012 i el 0013 són de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
