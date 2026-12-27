@@ -243,6 +243,9 @@ def main():
     families = {f[0] for f in json.loads((ARREL / "practic.json").read_text(encoding="utf-8"))["families"]}
     for n, v in valoracions.items():
         assert set(v["practic"]["fam"]) <= families, f"valoracions.json, tema {n}: família desconeguda"
+        for camp, parts in (("facil", {"perfil": 4, "fil": 3, "lleugeresa": 3}), ("practic", {"abast": 4, "pes": 4, "propi": 2})):
+            x = v[camp]
+            assert all(0 <= x[p] <= m for p, m in parts.items()) and x["nota"] == sum(x[p] for p in parts), f"valoracions.json, tema {n}: la nota de {camp} no és la suma de les parts"
 
     # Els 69 temes oficials: triats (30), reserva (8) i la resta, que va al final per número
     tots = [(t["n"], t["bloc"], t["titol"], t["ordre"], t["cercle"]) for t in temari["temes"]]
@@ -447,11 +450,11 @@ def main():
 <div class="escala" id="s-escala"></div>
 <div class="nivprob" id="s-prob"></div></section>
 <div id="v-facil" hidden>
-<p class="peu-g">Valoració subjectiva de Claude, del més fàcil al més difícil: fins a quin punt algú que comença de zero pot aprendre el tema en 2-5 hores. <b>8 o més</b>: 2-3 h · <b>6-7,5</b>: 3-4 h · <b>5-5,5</b>: unes 5 h · <b>per sota de 5</b>: en 5 h es queda curt. ▲▼ és un ajust de mig punt pel perfil d'orientació educativa. No té en compte si el tema és útil per al pràctic: això ho diu l'altra nota.</p>
+<p class="peu-g">Què costa portar el tema a l'oral, amb els papers al davant, <b>comparat amb els altres 37</b>. Surt de sumar tres coses. <b>Perfil</b> (0-4): què en sap ja una orientadora. <b>Fil</b> (0-3): si el títol s'explica com una sola història. <b>Lleugeresa</b> (0-3): com menys autors, normes i llistes, més punts. <b>7 o més</b>: comença per aquí · <b>5-6</b>: feina normal · <b>4 o menys</b>: demana més temps. És el criteri de Claude: si no hi estàs d'acord, mana la teva experiència.</p>
 <ol id="s-facil" class="s-taula"></ol>
 </div>
 <div id="v-practic" hidden>
-<p class="peu-g">Valoració de Claude: quina part del que estudies al tema pots fer servir tal qual al supòsit, tant al cas com a la SA o a la diversitat. <b>8 o més</b>: et resol una part sencera · <b>6-7,5</b>: dona models, tècniques o normes que hi has de citar · <b>4-5,5</b>: alguna definició o dada · <b>per sota de 4</b>: només serveix per a l'oral. Les lletres són les <a href="practic.html">famílies de supòsits</a>.</p>
+<p class="peu-g">Què et dona el tema el dia del supòsit, que es fa <b>sense papers</b>. Surt de sumar tres coses. <b>Abast</b> (0-4): en quants tipus de cas serveix. <b>Pes</b> (0-4): quina part de la resposta et fa. <b>Propi</b> (0-2): si no ho dona cap altre tema i si té mòdul de la 508 per a la SA. <b>8 o més</b>: imprescindible, de memòria · <b>6-7</b>: resol un tipus de cas · <b>4-5</b>: una tècnica o un col·lectiu · <b>3 o menys</b>: gairebé només per a l'oral. Les lletres són les <a href="practic.html">famílies de supòsits</a>.</p>
 <ol id="s-practic" class="s-taula"></ol>
 </div>
 <div id="blocs" hidden></div>

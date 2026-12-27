@@ -21,9 +21,9 @@ El repositori és públic: només hi va contingut redactat de nou. No s'hi puja 
 2. `python3 build.py` (cal pandoc) i `python3 comprova_examen.py --apartats N` per veure les àncores del dossier.
 3. Escriu `contingut/TemaNN/examen.json` (24-30 preguntes; a `tria`, la primera opció és la correcta) i comprova'l amb `python3 comprova_examen.py N`.
 4. Afegeix el tema a `valoracions.json`:
-   - `facil`: `general` (1-10), `ajust` (-0.5, 0 o 0.5, segons el perfil d'orientació educativa), `nota` (la suma) i `per` (el perquè, en dues frases).
-   - `practic`: `nota` (1-10), `fam` (famílies A-E de `practic.json`, la principal primer) i `per`.
-     - 8 o més: resol una part sencera del supòsit. 6-7,5: dona models, tècniques o normes que s'han de citar. 4-5,5: alguna definició o dada. Per sota de 4: només serveix per a l'oral.
+   - Cada nota és la **suma de tres parts** (nombres enters; `build.py` comprova que quadri). Fes servir tota l'escala, comparant amb els temes que ja hi ha.
+   - `facil` (portar-lo a l'oral, amb material): `perfil` 0-4 (què en sap ja una orientadora), `fil` 0-3 (el títol s'explica com una sola història), `lleugeresa` 0-3 (3 = pocs autors, normes i llistes), `nota` i `per` (el perquè, en dues frases).
+   - `practic` (el supòsit, sense material): `abast` 0-4 (en quants tipus de cas serveix), `pes` 0-4 (quina part de la resposta fa: 1 cita, 2 peça, 3 qüestió, 4 cas sencer), `propi` 0-2 (cap altre tema no ho dona; té mòdul 508 per a la SA), `nota`, `fam` (famílies A-E de `practic.json`, la principal primer) i `per`.
    Escriu «tema N» tal qual quan remetis a un altre tema: si ja és publicat, `build.py` hi posa l'enllaç sol. També enllaça els números del paràgraf «Enllaços amb altres temes».
 5. Commit i push a `main`. GitHub Actions la publica en un parell de minuts.
 

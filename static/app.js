@@ -145,7 +145,7 @@
   const N_TEMES = 69;                                  // temari oficial de la 508
   const DIES = [4, 2, 2, 4, 8, 15, 25];               // dies fins al repàs següent, segons el nivell
   const NOM_CERCLE = { tria: "Triat", reserva: "Reserva", fora: "No triat" };
-  // Facilitat i connexió amb el pràctic (valoracions de Claude, valoracions.json): nota = general ± mig punt
+  // Facilitat i connexió amb el pràctic (valoracions de Claude, valoracions.json): nota = suma de tres parts, vegeu el README
   const num1 = (v) => String(v).replace(".", ",");
   const colorF = (v) => (v >= 8 ? 5 : v >= 6.5 ? 4 : v >= 5 ? 3 : v >= 4 ? 2 : 1);
   const xipVal = (x) => (x.facil ? `<span class="fac fa${colorF(x.facil.nota)}" title="${esc(x.facil.per)}">Facilitat ${num1(x.facil.nota)}</span>` : "") + (x.practic ? ` <span class="fac fa${colorF(x.practic.nota)}" title="${esc(x.practic.per)}">Pràctic ${num1(x.practic.nota)}</span>` : "");
@@ -296,11 +296,12 @@
         }).join("");
         // vistes per valoració: facilitat i connexió amb el pràctic
         const buit = `<li class="buit">Encara no hi ha cap tema valorat amb aquest filtre. La nota es posa quan el tema està elaborat.</li>`;
-        const llistaVal = (camp, extra) => ord.filter((x) => x[camp] && passa(x)).sort((a, b) => b[camp].nota - a[camp].nota || a.n - b.n).map((x) =>
+        const altra = (x, camp) => (x[camp === "facil" ? "practic" : "facil"] || { nota: 0 }).nota;  // desempat: l'altra nota
+        const llistaVal = (camp, extra) => ord.filter((x) => x[camp] && passa(x)).sort((a, b) => b[camp].nota - a[camp].nota || altra(b, camp) - altra(a, camp) || a.n - b.n).map((x) =>
           `<li class="fila-f bloc-${x.bloc}"><b class="fac fa${colorF(x[camp].nota)}">${num1(x[camp].nota)}</b><span class="tt-n">${x.n}</span>
             <${x.fet ? `a href="${urlTema(x.n)}"` : "span"} class="f-t">${esc(x.titol)}<small>${esc(x[camp].per)} ${extra(x[camp])}</small></${x.fet ? "a" : "span"}></li>`).join("") || buit;
-        $("#s-facil").innerHTML = llistaVal("facil", (v) => (v.ajust > 0 ? '<em class="puja">▲ ½ punt</em>' : v.ajust < 0 ? '<em class="baixa">▼ ½ punt</em>' : ""));
-        $("#s-practic").innerHTML = llistaVal("practic", (v) => `<em>Família ${v.fam.join(" i ")}</em>`);
+        $("#s-facil").innerHTML = llistaVal("facil", (v) => `<em>Perfil ${v.perfil}/4 · Fil ${v.fil}/3 · Lleugeresa ${v.lleugeresa}/3</em>`);
+        $("#s-practic").innerHTML = llistaVal("practic", (v) => `<em>Abast ${v.abast}/4 · Pes ${v.pes}/4 · Propi ${v.propi}/2 · Famílies ${v.fam.join("")}</em>`);
         $("#v-facil").hidden = vista !== "facil"; $("#v-practic").hidden = vista !== "practic";
         $("#v-ordre").hidden = vista !== "ordre"; $("#blocs").hidden = vista !== "blocs"; $("#v-prob").hidden = vista !== "prob"; $("#s-filtre").hidden = vista === "prob";
         $$("[data-vista]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.vista === vista));

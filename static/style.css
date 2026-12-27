@@ -535,8 +535,7 @@ a.f-t:hover { color: var(--dossier); }
 .fila-f:first-child { border-top: 0; }
 .fila-f .tt-n { position: static; box-shadow: none; text-align: center; padding: .25rem 0; }
 .fila-f > .fac { font-size: 1rem; text-align: center; padding: .3rem 0; border-radius: 8px; }
-.fila-f em { font-style: normal; font-weight: 700; white-space: nowrap; } .puja { color: var(--fitxa); } .baixa { color: #b8431c; }
-@media (prefers-color-scheme: dark) { .baixa { color: #ff9a76; } }
+.fila-f em { font-style: normal; font-weight: 700; display: block; }
 
 /* ===== Exàmens ===== */
 .hero-pag.lila { background: radial-gradient(circle at 90% -10%, rgba(122,92,208,.6), transparent 55%), #2b1d3a; }
