@@ -70,7 +70,7 @@ Les dues files de la salut, llegides juntes, donen la millor frase del tema. Les
 | **Relacions** | Es jubilen, moren amistats, els fills viuen lluny | Vincles pocs i profunds | Llocs on trobar-se sense haver d'apuntar-se |
 | **Rol social** | S'acaben la feina i la criança | Transmetre, cuidar, decidir | Encàrrecs de debò |
 
-En la memòria també pesen l'ansietat («ja no recordo res»), l'oïda i la **falta d'ocasió**. Qui no ha d'anar enlloc tampoc no ha de recordar a quina hora.
+En la memòria també pesen l'ansietat («ja no recordo res»), l'oïda i la **falta d'ocasió**. Qui no ha d'anar enlloc tampoc no ha de recordar a quina hora. Què fer quan fallen la **vista** o l'**oïda** és al tema 60, i a quina edat fa el cim cada capacitat, al 10.
 
 ::: {custom-style="Alerta"}
 **⚠ «És l'edat.»** És la frase que més problemes amaga. Caure, estar trist, no menjar o desorientar-se de cop **no són normals a cap edat**. Es deriven al centre d'atenció primària. L'envelliment és lent. Si el canvi és ràpid, hi ha una altra cosa.
@@ -113,7 +113,7 @@ La tercera fila és la més silenciosa. En un estudi dels Estats Units, les pers
 
 ## 3.1 Què dona la feina: «DRETS» ★
 
-**Marie Jahoda** va estudiar l'atur als anys trenta i va veure que, a més del sou, la feina té **funcions amagades**. Val igual per a la jubilació.
+**Marie Jahoda** va estudiar l'atur als anys trenta i va veure que, a més del sou, la feina té **funcions amagades**. Val igual per a la jubilació. Què fa l'atur a mitja vida és al tema 10, i com se'n surt, al 67.
 
 ![«DRETS»: les cinc coses que dona la feina i que s'acaben el mateix divendres.](img/drets_D.png){width=12.6cm}
 
@@ -488,7 +488,7 @@ L'Evarist es lleva **a dos quarts de tres**, com sempre. S'asseu a la cuina i es
 Hi ha una pregunta que serveix per a una persona, per a un casal i per a una residència: **«si demà no hi fossis, qui et trobaria a faltar, i per què?»**. Envellir bé és poder-la contestar. La nostra feina no és omplir la tarda de ningú. És formar professionals que, davant d'una persona de vuitanta anys, preguntin **què sap fer** i no què feia.
 :::
 
-**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa), 6 (dinàmica de grups), 12 (educació per a la salut), 7 (socialització i canvi de rol), 24 (cultura), 29 (acompanyar algú a trobar el seu oci), 48 (autoconcepte abans dels sis anys) i 56 (suport social i ajuda mútua).
+**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa), 6 (dinàmica de grups), 12 (educació per a la salut), 7 (socialització i canvi de rol), 24 (cultura), 29 (acompanyar algú a trobar el seu oci), 48 (autoconcepte abans dels sis anys), 56 (suport social i ajuda mútua), 10 (vida adulta i atur), 60 (vista i oïda) i 67 (inserció laboral).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

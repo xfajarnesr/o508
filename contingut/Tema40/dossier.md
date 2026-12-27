@@ -411,7 +411,7 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes), 69 (el TIS i la CAEI a primària i secundària), 36 (aprenentatge i models didàctics), 51 (joc i observació), 29 (ludoteques) i 56 (suport social i famílies nouvingudes).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes), 69 (el TIS i la CAEI a primària i secundària), 36 (aprenentatge i models didàctics), 51 (joc i observació), 29 (ludoteques), 56 (suport social i famílies nouvingudes), 49 (normes i reparació) i 60 (discapacitat sensorial).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -18,7 +18,7 @@
 | 6 Dues tècniques | Grup d'ajuda mútua i mentoria social | 8 |
 | 7 Marc normatiu | Llei 12/2007, art. 7. Llei 19/2020. Llei 10/2010 | 9 |
 | 8 Cas pràctic | La Souad i onze cites en un mes | 10 |
-| 9 Del tema al supòsit | Puigmoreta: gent que ha arribat i no coneix ningú | 10 |
+| 9 Del tema al supòsit | Puigmoreta: gent que ha arribat i no coneix ningú | 11 |
 | 10 Aplicació a l'aula de cicle | 0337 Context de la intervenció social, RA4 i RA5 | 13 |
 | 11 Conclusió i bibliografia | Frase de tancament i fonts | 13 |
 
@@ -37,7 +37,7 @@ L'ajuntament ha rebut queixes i peticions sobre el banc. La dels jubilats va ana
 Qui ho proposa hi veu **cinc col·lectius**. Aquest tema ensenya a veure-hi també **un sol banc**: el lloc on tota aquesta gent té algú a prop.
 
 ::: {custom-style="Memoria"}
-**◆ Què es deixa per a altres temes.** Cada sector ja té el seu tema: gent gran (**11**), famílies (**13** i **64**), infància en risc (**31**), adolescència (**8** i **9**), discapacitat intel·lectual i salut mental (**59**), exclusió i estigma (**55**), serveis (**63**), barri (**20** i **21**). Aquí hi ha les **dues lents** i els sectors que no són enlloc més: **migració**, discapacitat **física i sensorial**, **addiccions**, **presó**, **poble gitano** i **prostitució i tràfic**.
+**◆ Què es deixa per a altres temes.** Cada sector ja té el seu tema: gent gran (**11**), famílies (**13** i **64**), infància en risc (**31**), adolescència (**8** i **9**), discapacitat intel·lectual i salut mental (**59**), exclusió i estigma (**55**), serveis (**63**), barri (**20** i **21**). Aquí hi ha les **dues lents** i els sectors que no són enlloc més: **migració**, discapacitat **física** (la sensorial, a fons, al **60**), **addiccions**, **presó**, **poble gitano** i **prostitució i tràfic**.
 :::
 
 # 2 · La psicologia comunitària ★
@@ -181,9 +181,9 @@ El 2025 hi havia **757.490** persones amb discapacitat reconeguda. Més de la me
 |----------------|--------------------------------------|----------------------------------------|
 | **Física** | Graons, taulells alts, lavabos, transport, presses | Preguntar abans d'ajudar. La cadira és part del seu espai: no s'hi repenja ningú |
 | **Auditiva** | Informació només parlada, soroll, megafonia | Parlar de cara, subtítols, bucle magnètic, intèrpret de llengua de signes. Cridar, no |
-| **Visual** | Pantalles tàctils, obstacles, papers | Presentar-se, oferir el braç, dir «a la teva dreta». «Allà», no |
+| **Visual** | Pantalles tàctils, obstacles, papers | Presentar-se, oferir el **colze**, dir «a la teva dreta». «Allà», no |
 
-No tothom que és sord signa, ni tothom que és cec llegeix braille. Es pregunta. Els models de discapacitat, la Llei 4/2026 i els suports són al **59** i al **65**.
+No tothom que és sord signa, ni tothom que és cec llegeix braille. Es pregunta. La discapacitat sensorial té tema propi, el **60**: com es guia, com es parla i com es treballa amb un intèrpret. Els models de discapacitat, la Llei 4/2026 i els suports són al **59** i al **65**. I quan la discapacitat arriba a mitja vida, com a la Souad, la llei demana que es tingui en compte de manera específica (RDLeg 1/2013, art. 7.5).
 
 ## 5.4 Addiccions ★
 
@@ -203,7 +203,7 @@ Les presons catalanes tenien **9.159** persones internes el 2025, el **5,6 %** d
 
 De 3.814 persones que van sortir el 2015, el **21,1 %** hi havia tornat en cinc anys. Per tant, **gairebé vuit de cada deu, no** (CEJFE, 2023). Entre les que havien passat pel **medi obert**, la taxa era 12 punts més baixa. Compte: al medi obert hi arriba qui ja anava millor, i no tota la diferència és mèrit seu. I les persones estrangeres hi tornaven gairebé igual que les altres (22,2 %), contra el que es diu sovint.
 
-El moment fràgil és la **sortida**: sense telèfon al dia, sense feina i amb els amics d'abans. Es prepara des del primer dia i amb algú a fora que esperi (tema 65).
+El moment fràgil és la **sortida**: sense telèfon al dia, sense feina i amb els amics d'abans. Es prepara des del primer dia i amb algú a fora que esperi (tema 65). La feina, i què s'explica a l'empresa i què no, és al **67**.
 
 ## 5.6 Poble gitano
 
@@ -401,7 +401,7 @@ Una persona **voluntària i formada** i una altra que ho demana es troben una es
 Tornem a la plaça. El banc continua allà. N'hi han posat un altre, a l'ombra, i una taula. L'home que hi dormia té una habitació, i alguns matins hi baixa a seure. Els cinc expedients encara fan el seu camí. Però algú, abans de treure'l, s'hi va asseure i va preguntar. **Formem professionals que sàpiguen veure el col·lectiu, i que després mirin qui hi ha assegut.**
 :::
 
-**Enllaços amb altres temes:** 1 (models d'intervenció), 7 (socialització i gènere), 8 i 9 (adolescència, mapa de xarxa), 11 (gent gran), 12 (determinants de la salut), 13 i 64 (famílies), 20 i 21 (barri i projectes comunitaris), 31 (infància en risc), 55 (exclusió, estigma i contacte), 57 (com es recull la informació), 59 (discapacitat i salut mental), 62 (programació), 63 (serveis i referent), 65 (autonomia i sortida de la presó), 69 (alumnat migrat i aculturació).
+**Enllaços amb altres temes:** 1 (models d'intervenció), 7 (socialització i gènere), 8 i 9 (adolescència, mapa de xarxa), 11 (gent gran), 12 (determinants de la salut), 13 i 64 (famílies), 20 i 21 (barri i projectes comunitaris), 31 (infància en risc), 55 (exclusió, estigma i contacte), 57 (com es recull la informació), 59 (discapacitat i salut mental), 62 (programació), 63 (serveis i referent), 65 (autonomia i sortida de la presó), 69 (alumnat migrat i aculturació), 10 (papers i vida adulta), 60 (discapacitat sensorial) i 67 (inserció laboral).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

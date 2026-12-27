@@ -211,7 +211,7 @@ Els **serveis socials bàsics** són el primer nivell del sistema. La llei els v
 | **Llei 14/2017**, renda garantida | Dret subjectiu amb **dues prestacions** (art. 2) i requisits (art. 7) |
 | **Llei 19/2021**, ingrés mínim vital | Prestació estatal de la Seguretat Social. Es complementa amb la catalana |
 | **Llei 19/2020**, igualtat de tracte | Art. 1.3.h i 4.d: condició social i aporofòbia |
-| **Llei 44/2007**, empreses d'inserció | Contracte amb acompanyament cap a l'empresa ordinària. Actualitzada per la **Llei 1/2026**, de 8 d'abril, d'economia social |
+| **Llei 44/2007**, empreses d'inserció, refeta per la **Llei 1/2026** | Itinerari i contracte de **sis mesos a tres anys** cap a l'empresa ordinària. L'exclusió l'acrediten els serveis socials o els d'ocupació, i els socials acompanyen **també després** (art. 2, 3, 4 i 12; tema 67) |
 | **Llei 10/2010**, d'acollida | Primera acollida: llengua, feina i coneixement de l'entorn |
 | **Llei 6/2026**, del tercer sector social | Les entitats que gestionen bona part d'aquesta feina (tema 1) |
 | **Pilar europeu de drets socials** (2017) | Renda mínima, habitatge i ajuda a les persones sense llar |
@@ -225,7 +225,7 @@ Els requisits generals (art. 7.1) són tenir **més de 23 anys** (18 amb menors 
 Torna a llegir-ho pensant en les portes. Qui no té padró no té renda. I qui no té casa sovint no té padró. **La norma que ha d'obrir una porta en pot tancar una altra**, i el professional ha de saber on és la clau.
 
 ::: {custom-style="Alerta"}
-**⚠ Lleis pendents.** Una **nova llei de renda garantida** és en tràmit al Parlament (dictamen 10/2025 del CTESC). I la **llei contra el sensellarisme**, que hi va tornar a entrar el febrer del 2025, encara no estava aprovada el juliol de 2026. El desembre de 2026 no s'ha trobat que cap de les dues s'hagi aprovat: no les citis com a vigents sense comprovar-ho. També està a punt la **llei catalana d'economia social i solidària**: la comissió en va aprovar el dictamen el 10/12/2026 i el Ple l'ha de votar, previsiblement, a final de gener de 2027 (*Jornal.cat*).
+**⚠ Lleis pendents.** Una **nova llei de renda garantida** és en tràmit al Parlament (dictamen 10/2025 del CTESC). I la **llei contra el sensellarisme**, que hi va tornar a entrar el febrer del 2025, encara no estava aprovada el juliol de 2026. El desembre de 2026 no s'ha trobat que cap de les dues s'hagi aprovat: no les citis com a vigents sense comprovar-ho. També està a punt la **llei catalana d'economia social i solidària**: la comissió en va aprovar el dictamen el 10/12/2026 i el Ple l'ha de votar, previsiblement, el **27 o 28 de gener de 2027** (*InfoXES*, 14/12/2026).
 :::
 
 # 7 · Contextos, organització i models a Espanya i a la Unió Europea ★
@@ -255,7 +255,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 
 ## 7.3 L'itinerari d'inclusió, pas a pas ★
 
-És l'eina que uneix els models i la que es pot simular en un supòsit de tècniques. Un itinerari **no és una llista de cursos**:
+És l'eina que uneix els models i la que es pot simular en un supòsit de tècniques. Un itinerari **no és una llista de cursos**. Quan la porta és la **feina**, les fases, els recursos i les primeres setmanes són al tema 67:
 
 | Pas | Què es fa | Error freqüent |
 |---------------------|------------------------------------------|---------------------------------|
@@ -391,7 +391,7 @@ La novetat és del **6 de maig de 2026**: la Comissió va presentar la **primera
 Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi. La intervenció social li dona la volta a la pregunta: **què hem fet nosaltres perquè no pugui entrar?** De vegades la resposta és un curs. Però moltes vegades és un autobús, un full de padró o una trucada sense adreça. Formem professionals que sàpiguen veure la diferència.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats), 69 (models d'aculturació), 59 (estigma en salut mental), 7 (socialització i aculturació) i 12 (desigualtats en salut).
+**Enllaços amb altres temes:** 1 (història, principis, règims de benestar i primera trobada), 63 (serveis socials), 62 (planificació), 20 i 21 (desenvolupament comunitari), 56 (psicologia comunitària i col·lectius), 57 (recollida d'informació), 19 (avaluació i comparació), 64 (unitats de convivència), 65 (habilitats socials), 31 (infància en risc), 9 (joves extutelats), 69 (models d'aculturació), 59 (estigma en salut mental), 7 (socialització i aculturació), 12 (desigualtats en salut), 10 (vida adulta i atur), 60 (portes i discapacitat sensorial) i 67 (inserció laboral).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -406,7 +406,7 @@ Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa llegida al BOE (text consolidat, desembre de 2026):** Llei 14/2017, art. 2, 3 i 7 · Llei 19/2020, art. 1 i 4 · Llei 12/2007, art. 7 i 16 · Constitució, art. 148 · Llei 7/1985, de bases del règim local, art. 25 · fitxa de la Llei 1/2026 · Carta dels drets fonamentals de la UE, art. 34 (FRA).
+**Normativa llegida al BOE (text consolidat, desembre de 2026):** Llei 14/2017, art. 2, 3 i 7 · Llei 19/2020, art. 1 i 4 · Llei 12/2007, art. 7 i 16 · Constitució, art. 148 · Llei 7/1985, de bases del règim local, art. 25 · fitxa de la Llei 1/2026 · Llei 44/2007, art. 2 a 5 i 12 (per al tema 67) · Carta dels drets fonamentals de la UE, art. 34 (FRA).
 
 **Dades:** Càritas Catalunya i FOESSA, nota de premsa de l'informe sobre exclusió a Catalunya (27/11/2025) i *Nació* (27/11/2025) · Idescat, *Enquesta de condicions de vida 2025* · Eurostat, AROPE 2024 (30/04/2025) i 2025 (30/04/2026, a través de premsa) · Arrels Fundació, recompte del 10/12/2026 (*Catalan News*, 18/12/2026) i informe del 2025 (*VilaWeb*, 07/07/2026) · Comissió Europea, paquet del 06/05/2026 · Ajuntament de Barcelona, *La clau pot ser un nom* (2020) · 3CatInfo, segona part de l'estudi (2021) · XTEC, mòduls d'Integració Social (04/07/2024).
 
@@ -415,5 +415,5 @@ Durant segles, la societat ha preguntat a qui era fora què havia fet per ser-hi
 **Referents:** Castel, *Les métamorphoses de la question sociale* (1995) · Goffman, *Stigma* (1963) · Becker, *Outsiders* (1963) · Allport, *The Nature of Prejudice* (1954) · Lenoir, *Les exclus* (1974).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Les **lleis històriques** (1933, 1954, 1970, PIRMI i Llei 10/1997), la **Llei 19/2021**, l'articulat de les lleis **44/2007** i **1/2026**, la **Llei 10/2010** i els articles 9.2 i 149 de la Constitució, no rellegits ara. L'**empadronament sense domicili**, que surt de les instruccions tècniques del padró. Les xifres d'**Arrels**, de premsa. Els exemples de **Dinamarca i Finlàndia** i les formulacions de **Lenoir, Castel, Goffman, Becker, Parsons i Merton**, que són coneixement general. I la **quantia** de la renda garantida, que canvia cada any: no la donis de memòria.
+**⚠ Pendent de contrastar.** Les **lleis històriques** (1933, 1954, 1970, PIRMI i Llei 10/1997), la **Llei 19/2021**, l'articulat de la **Llei 1/2026** que no toca les empreses d'inserció, la **Llei 10/2010** i els articles 9.2 i 149 de la Constitució, no rellegits ara. L'**empadronament sense domicili**, que surt de les instruccions tècniques del padró. Les xifres d'**Arrels**, de premsa. Els exemples de **Dinamarca i Finlàndia** i les formulacions de **Lenoir, Castel, Goffman, Becker, Parsons i Merton**, que són coneixement general. I la **quantia** de la renda garantida, que canvia cada any: no la donis de memòria.
 :::

@@ -56,7 +56,7 @@ Totes dues han tingut ajuda. La diferència és **què tapava** cada ajuda i qu�
 | **Aprenentatge** | Canvi força estable en el que se sap o se sap fer, degut a l'experiència | Ha caigut, ha corregit, ja no cau |
 | **Desenvolupament** | El procés sencer: canvis ordenats de cos, pensament, emoció i relació | Ara pot anar sola al parc, i es veu gran |
 
-El desenvolupament és **global**: un canvi en estira d'altres. És **ordenat**, però no igual per a tothom. I dura **tota la vida**, no s'acaba als divuit (temes 8, 9 i 11).
+El desenvolupament és **global**: un canvi en estira d'altres. És **ordenat**, però no igual per a tothom. I dura **tota la vida**, no s'acaba als divuit (temes 8, 9, 10 i 11).
 
 ## 2.2 Caminar: madurar i practicar, alhora ★
 
@@ -447,7 +447,7 @@ La **psicomotricitat** mira el cos, l'emoció i el pensament alhora. Hi ha dues 
 Tornem a la bicicleta. Les rodetes no són dolentes: hi ha dies que són l'única manera de començar. El que fa mal és **no treure-les mai**, i pensar que qui no cau ja en sap. Aprendre és el que passa entre l'última mà al seient i el primer tros sol. **Formem professionals que sàpiguen córrer al costat, deixar anar i no marxar gaire lluny.**
 :::
 
-**Enllaços amb altres temes:** 66 (reforç i retirada d'ajudes), 65 (escala d'ajudes i entrenament), 42 (hàbits de 0 a 6 anys), 40 (diversitat, DUA i teoria ecològica), 9 (pensament adolescent), 13 (expectatives i cooperació), 7 (coeducació i currículum ocult), 14 (educar en valors), 6 (grups), 57 (observació), 62 (programació), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joc), 29 (com s'explica un joc) i 41 (la cura com a aprenentatge).
+**Enllaços amb altres temes:** 66 (reforç i retirada d'ajudes), 65 (escala d'ajudes i entrenament), 42 (hàbits de 0 a 6 anys), 40 (diversitat, DUA i teoria ecològica), 9 (pensament adolescent), 13 (expectatives i cooperació), 7 (coeducació i currículum ocult), 14 (educar en valors), 6 (grups), 57 (observació), 62 (programació), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joc), 29 (com s'explica un joc), 41 (la cura com a aprenentatge), 10 (aprendre de gran), 49 (moral) i 67 (retirar el suport a la feina).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

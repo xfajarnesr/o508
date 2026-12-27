@@ -137,7 +137,7 @@ Per a l'alumnat migrant és útil el model de **Berry** (1997). Una persona pot 
 
 ## 3.3 Els moments fràgils
 
-L'adaptació es pot trencar en qualsevol moment, però n'hi ha quatre que es poden preveure: el **pas de 6è a 1r d'ESO**, la **incorporació a mig curs**, el **retorn després d'una absència llarga** i el **final de l'ESO**. El Decret 150/2017 (art. 16) obliga els centres a tenir protocols de transició i a acompanyar l'alumnat. És un terreny clar per al TIS, perquè coneix les dues bandes del canvi.
+L'adaptació es pot trencar en qualsevol moment, però n'hi ha quatre que es poden preveure: el **pas de 6è a 1r d'ESO**, la **incorporació a mig curs**, el **retorn després d'una absència llarga** i el **final de l'ESO**. El Decret 150/2017 (art. 16) obliga els centres a tenir protocols de transició i a acompanyar l'alumnat. És un terreny clar per al TIS, perquè coneix les dues bandes del canvi. Qui acaba **sense el graduat** té els programes de formació i inserció (**PFI**), de 17 a 21 anys, i des dels 16 si ha deixat els estudis (tema 67).
 
 # 4 · Intervenció i seguiment ★
 
@@ -417,7 +417,7 @@ El tema és gairebé el mòdul sencer. També es relaciona amb **0017** Habilita
 L'escola compta faltes, notes i incidències. El TIS mira què hi ha entre una dada i l'altra. La seva feina funciona quan té un **pla de treball** i no una llista d'urgències, quan intervé en el **context** i no només en l'alumne, i quan **casa, escola i barri** comparteixen un acord petit amb una data. L'acord de 2026 obre la porta a tenir aquesta mirada a més centres. Formar tècnics que sàpiguen el que els toca, el que no i a qui trucar és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 66 (conducta i contracte), 63 (serveis socials), 31 (risc, maltractament i com es rep una revelació), 8 i 9 (adolescència), 6 (sociograma i conflictes), 7 (coeducació) i 56 (migració, poble gitano i mentoria).
+**Enllaços amb altres temes:** 40 (diversitat i nivells de mesures), 57 (recollida d'informació), 62 (planificació), 64 (visita a casa, genograma i ecomapa), 13 (nivells de programes familiars, SIS i EAIA), 65 (habilitats socials i anàlisi funcional), 66 (conducta i contracte), 63 (serveis socials), 31 (risc, maltractament i com es rep una revelació), 8 i 9 (adolescència), 6 (sociograma i conflictes), 7 (coeducació), 56 (migració, poble gitano i mentoria), 60 (alumnat amb discapacitat sensorial) i 67 (PFI i primera feina).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

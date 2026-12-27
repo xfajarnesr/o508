@@ -18,7 +18,7 @@
 | 6 Tècniques | Deliberació en cinc passos i «de la paraula al gest» | 9 |
 | 7 Marc normatiu | LOE, LO 3/2022, LEC, LDOIA i Decret 27/2025 | 9 |
 | 8 Cas pràctic | «Que vindrà, la mare?»: veritat o consol | 10 |
-| 9 Del tema al supòsit | El Cobert: dotze valors pintats a la paret | 10 |
+| 9 Del tema al supòsit | El Cobert: dotze valors pintats a la paret | 11 |
 | 10 Aplicació a l'aula de cicle | 0016 Desenvolupament socioafectiu, RA3 | 12 |
 | 11 Conclusió i bibliografia | Frase de tancament i fonts | 13 |
 
@@ -37,7 +37,7 @@ L'adhesiu és la **norma**, i fa bona feina: sense ell, potser no hi hauria ni a
 I encara una altra cosa. Potser el noi que no s'ha mogut porta una pròtesi que no es veu. Educar en valors **no és repartir culpes** entre els que seuen. És aprendre a mirar, a preguntar i a decidir.
 
 ::: {custom-style="Memoria"}
-**◆ Què es deixa per a altres temes.** Norma, valor, actitud i rol, i com s'interioritzen: **tema 7**. Kohlberg, el dilema moral i el cercle restauratiu: **9**. Salut: **12**. Hàbits de 0 a 6 anys: **42**. Principis del treball social: **1**. Grups i conflictes: **6**.
+**◆ Què es deixa per a altres temes.** Norma, valor, actitud i rol, i com s'interioritzen: **tema 7**. Kohlberg, el dilema moral i el cercle restauratiu: **9**. La moral abans dels sis anys: **49**. Salut: **12**. Hàbits de 0 a 6 anys: **42**. Principis del treball social: **1**. Grups i conflictes: **6**.
 :::
 
 # 2 · Què és un valor, i per què costa ★
@@ -261,7 +261,7 @@ El pas 3 és el que ho canvia tot. Els dos extrems salten a la vista, i **la bon
 | Norma | Què n'has de dir |
 |------------------------------|--------------------------------------------------------------------|
 | **Constitució**, art. 27.2 i 27.3 | Finalitat de l'educació i dret de les famílies a la formació moral i religiosa |
-| **LO 2/2006 (LOE)**, text de la LO 3/2020 | El currículum prepara per als drets humans i la ciutadania activa (6.2). Objectius de l'FP (40.1.d i 40.1.e). Valors al **projecte educatiu** (121.1) |
+| **LO 2/2006 (LOE)**, text de la LO 3/2020 | A l'**educació infantil**, educació en valors als dos cicles (14.3) i normes socials per a la igualtat de gènere (13.h). El currículum prepara per als drets humans i la ciutadania activa (6.2). Objectius de l'FP (40.1.d i 40.1.e). Valors al **projecte educatiu** (121.1) |
 | **LO 3/2022**, d'FP | Centralitat de la persona (3.1.h), sense estereotips (3.1.j). **Valors cívics, igualtat i responsabilitat professional** al currículum (13.1) |
 | **Llei 12/2009 (LEC)** | **Llibertat personal, responsabilitat, solidaritat, respecte i igualtat** (2.1.b). Famílies (2.1.p). Sense adoctrinament (2.1.q). Formació ètica (2.2.a). Projecte educatiu (91) |
 | **Decret 175/2022**, educació bàsica | Sis vectors (3.1) i servei comunitari (11) |
@@ -405,7 +405,7 @@ A escala europea, el **Marc de referència de competències per a una cultura de
 Tornem a l'autobús. L'adhesiu ha de continuar allà, perquè hi ha dies que cal. Però el dia que un noi s'aixeca d'un seient **que no en porta cap**, algú li ha ensenyat alguna cosa. No va ser amb un cartell. Va veure com ho feia una altra persona, un dia en van parlar, i després ho va provar. **Formem professionals que s'aixequin sense adhesiu, i que sàpiguen ensenyar-ho.**
 :::
 
-**Enllaços amb altres temes:** 7 (normes, valors i coeducació), 9 (moral, dilema i assemblea), 6 (grups i conflictes), 12 (salut), 42 (hàbits i conflictes de 0 a 6 anys), 1 (principis i ètica de la intervenció), 18 (lleure), 21 (projectes amb la gent), 65 (autonomia i risc), 31 (infància), 59 (discapacitat), 62 (projecte), 19 (avaluació), 47, 48 (vincle i emocions), 24 (democràcia cultural) i 29 (projecte d'un espai de lleure per a totes les edats).
+**Enllaços amb altres temes:** 7 (normes, valors i coeducació), 9 (moral, dilema i assemblea), 6 (grups i conflictes), 12 (salut), 42 (hàbits i conflictes de 0 a 6 anys), 1 (principis i ètica de la intervenció), 18 (lleure), 21 (projectes amb la gent), 65 (autonomia i risc), 31 (infància), 59 (discapacitat), 62 (projecte), 19 (avaluació), 47, 48 (vincle i emocions), 24 (democràcia cultural), 29 (projecte d'un espai de lleure per a totes les edats), 49 (moral de 0 a 6 anys) i 67 (valors a la feina).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

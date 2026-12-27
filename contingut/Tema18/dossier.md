@@ -174,6 +174,8 @@ Una bona programació fa **camí**: algú ve a un concert, s'apunta a un taller 
 
 La pregunta de control és **«qui no hi podria venir, i per què?»**. Les barreres habituals són sis: física, de comunicació, de preu, d'horari, de llengua i **de sentir-se convidat**. L'última és la més freqüent i la que no surt a cap plànol. Amb perspectiva de gènere cal mirar qui ocupa la pista i l'escenari, qui recull les cadires i qui parla a les reunions. Si les dones preparen el sopar i els homes fan el parlament, el projecte reprodueix el que volia canviar.
 
+Per a la barrera de comunicació hi ha una regla fàcil: la informació important surt per **dos canals**, un que es veu i un que se sent (tema 60). I als actes grans hi ha una obligació. Amb més de **1.000 persones**, o més de **500** si els organitza el sector públic, cal intèrpret de **llengua de signes catalana** i acompanyament per a persones amb discapacitat visual (Decret 209/2023, art. 121.7, en extracte).
+
 # 5 · Tècniques de programació ★
 
 ::: {custom-style="Clau"}
@@ -477,7 +479,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li la porta i preparar-ho tan bé que un dia pugui obrir-la sense nosaltres. Els permisos, les assegurances i els números no són el contrari de la participació: són el que la fa possible sense prendre mal. La pregunta que l'alumnat s'ha d'endur és aquesta: **qui té les claus, i qui les hauria de tenir?**
 :::
 
-**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència), 11 (gent gran), 14 (valors al lleure), 7 (coeducació i medi rural), 24 (cultura: models, formats i públics), 29 (oci, jocs i ludoteques) i 56 (persones migrades i entitats).
+**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència), 11 (gent gran), 14 (valors al lleure), 7 (coeducació i medi rural), 24 (cultura: models, formats i públics), 29 (oci, jocs i ludoteques), 56 (persones migrades i entitats) i 60 (actes accessibles).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

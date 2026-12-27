@@ -287,7 +287,7 @@ El pressupost es fa per activitats (tema 18). El que és propi de la cultura só
 
 ## 9.3 Espais i materials
 
-Abans de demanar un equipament nou, **inventari**: què hi ha, de qui és, quan és buit. Un local bo compleix cinc condicions: s'hi arriba, s'hi entra amb cadira de rodes, s'hi sent bé, es pot escalfar i algú en té la clau. L'**accessibilitat** es prepara amb el programa: bucle magnètic, lletra gran, lectura fàcil, una funció amb menys soroll i llum. I també la **seguretat**: una de cada tres persones (32,5 %) s'ha sentit en perill o alerta per violències masclistes en festes de cultura popular (Observatori de la Cultura, 2025). Punt lila, llum al camí de tornada i un protocol que coneguin les entitats.
+Abans de demanar un equipament nou, **inventari**: què hi ha, de qui és, quan és buit. Un local bo compleix cinc condicions: s'hi arriba, s'hi entra amb cadira de rodes, s'hi sent bé, es pot escalfar i algú en té la clau. L'**accessibilitat** es prepara amb el programa: bucle magnètic, lletra gran, lectura fàcil, una funció amb menys soroll i llum. Els actes grans demanen intèrpret de signes (temes 18 i 60). I també la **seguretat**: una de cada tres persones (32,5 %) s'ha sentit en perill o alerta per violències masclistes en festes de cultura popular (Observatori de la Cultura, 2025). Punt lila, llum al camí de tornada i un protocol que coneguin les entitats.
 
 ## 9.4 Drets
 
@@ -445,7 +445,7 @@ Abans de demanar un equipament nou, **inventari**: què hi ha, de qui és, quan 
 Tornem a la plaça. El concert s'ha acabat, i algú compta les cadires. Al costat, una noia que ha escoltat tota l'estona ajuda a plegar-ne una pila i pregunta qui tria els grups. Aquella pregunta és el millor indicador de la nit, i no surt a cap memòria. **Formem professionals que sàpiguen omplir una plaça, i que s'adonin de qui està a punt de canviar de lloc.**
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació, tràmits i pressupost), 62 (planificació general), 19 (avaluació), 57 (recollida d'informació), 20 i 21 (mapes i projectes comunitaris), 6 (grups), 7 (coeducació i medi rural), 11 (gent gran), 14 (valors), 56 (persones migrades i llaços), 59 (discapacitat), 1 (voluntariat i tercer sector), 29 (oci i jocs) i 55 (exclusió).
+**Enllaços amb altres temes:** 18 (planificació de l'animació, tràmits i pressupost), 62 (planificació general), 19 (avaluació), 57 (recollida d'informació), 20 i 21 (mapes i projectes comunitaris), 6 (grups), 7 (coeducació i medi rural), 11 (gent gran), 14 (valors), 56 (persones migrades i llaços), 59 (discapacitat), 1 (voluntariat i tercer sector), 29 (oci i jocs), 55 (exclusió) i 60 (dos canals i dues necessitats que xoquen).
 
 ## 14.1 El que diu el temari antic i com s'ha de dir ara
 

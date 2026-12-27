@@ -126,10 +126,12 @@ La **Convenció de l'ONU** (2006) explica la discapacitat com el resultat de la 
 |----------------|-----------------------------|--------------------------|----------------------------|
 | **Física** | Graons, portes, estris, transport | Transferències, vestir-se, demanar ajuda amb instruccions clares | Barres, cadira de rodes, grua, calçador llarg, coberts amb mànec gruixut |
 | **Visual** | Informació només escrita, obstacles, poca llum | Orientació i mobilitat, tasques amb el tacte | Bastó, lupa, lector de pantalla, braille, contrast de color |
-| **Auditiva** | Parlar d'esquena, soroll, avisos sonors | Lectura labiofacial, demanar que repeteixin, llengua de signes si és la seva | Audiòfon, bucle magnètic, avisadors de llum, subtítols |
+| **Auditiva** | Parlar d'esquena, soroll, avisos sonors | Lectura labial, demanar que repeteixin, llengua de signes si és la seva | Audiòfon, bucle magnètic, avisadors de llum, subtítols |
 | **Intel·lectual** | Textos difícils, massa opcions, sobreprotecció | Rutines, diners, transport, dir que no, relacions | Agenda visual, lectura fàcil, temporitzador, pictogrames |
 | **De la parla** | Interlocutors amb pressa | Iniciar, demanar, protestar | Tauler o tauleta amb **SAAC** |
 | **Trastorn mental** | Estigma, soledat, horaris rígids | Organitzar el dia, relacions, senyals de recaiguda | Pastiller, alarmes, suport entre iguals |
+
+Les files **visual** i **auditiva** tenen tema propi, el **60**: com es guia una persona cega i com es parla amb qui hi sent poc.
 
 ## 3.2 Els productes de suport: triar-los bé
 
@@ -152,7 +154,7 @@ Els límits d'edat ensenyen un buit que el tribunal agrairà sentir: qui perd o�
 
 ## 3.3 Comunicar-se és el primer suport
 
-Els **sistemes augmentatius i alternatius de comunicació (SAAC)** completen o substitueixen la parla. N'hi ha **sense ajuda** (gestos, signes) i **amb ajuda** (pictogrames, taulers, dispositius amb veu). Tres idees pràctiques: no frenen la parla, s'aprenen veient com **els altres també els fan servir**, i han de ser **sempre a l'abast**. Desar el comunicador perquè no es trenqui és com tapar la boca a algú. Ara també ho diu la llei: tothom té dret als productes de suport que necessita, i ningú no el pot obligar a prescindir-ne (RDLeg 1/2013, art. 7.6).
+Els **sistemes augmentatius i alternatius de comunicació (SAAC)** completen o substitueixen la parla. N'hi ha **sense ajuda** (gestos i signes solts) i **amb ajuda** (pictogrames, taulers, dispositius amb veu). Tres idees pràctiques: no frenen la parla, s'aprenen veient com **els altres també els fan servir**, i han de ser **sempre a l'abast**. Desar el comunicador perquè no es trenqui és com tapar la boca a algú. I un avís: la **llengua de signes catalana** no és cap SAAC. És una **llengua**, amb la seva llei (tema 60). Ara també ho diu la llei: tothom té dret als productes de suport que necessita, i ningú no el pot obligar a prescindir-ne (RDLeg 1/2013, art. 7.6).
 
 La **Llei 6/2022** reconeix l'accessibilitat **cognitiva**: lectura fàcil, pictogrames i espais que s'entenen. Quan es redacta un pla de treball que la persona no pot llegir, el pla no és seu.
 
@@ -398,7 +400,7 @@ L'equivalència automàtica entre dependència i discapacitat és d'actualitat: 
 Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: preguntar per què una persona no ho fa abans de decidir què li ensenyem. De vegades cal un entrenament. De vegades, una pila, una rampa o deu minuts més. Una bona professional es reconeix perquè, quan la seva feina surt bé, **cada cop se la veu menys**.
 :::
 
-**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació), 62 (planificació), 36 (bastida i retirada d'ajudes), 12 (hàbits de salut), 14 (llibertat o protecció), 41 (cura en quatre gestos) i 56 (presó i addiccions).
+**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació), 62 (planificació), 36 (bastida i retirada d'ajudes), 12 (hàbits de salut), 14 (llibertat o protecció), 41 (cura en quatre gestos), 56 (presó i addiccions), 60 (discapacitat sensorial i llengua de signes) i 67 (habilitats per a la feina).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -423,5 +425,5 @@ Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: pregunta
 **Llibres i referents:** Bandura, *Social Learning Theory* (1977) · Caballo, *Manual de evaluación y entrenamiento de las habilidades sociales* (Siglo XXI) · Goldstein i altres, *Skillstreaming the Adolescent* (1980) · Mahoney i Barthel (1965) · Lawton i Brody (1969) · Verdugo, *Programa de habilidades sociales* (Amarú) · Zabala, model SETT.
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021**, el **Decret 209/2023** ni la **Llei 17/2010**. De la **Llei 13/2026** s'ha fet servir un extracte per articles. El règim transitori és llegit i explicat al tema 59. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original.
+**⚠ Pendent de contrastar.** No s'ha llegit l'articulat de la **Llei 8/2021** ni del **Decret 209/2023**. La **Llei 17/2010** és llegida i explicada al tema 60. De la **Llei 13/2026** s'ha fet servir un extracte per articles. El règim transitori és llegit i explicat al tema 59. L'art. 7 de la **LO 5/2000** ve d'una web jurídica. L'any exacte de les dades de **reincidència** no surt a la nota consultada, i el límit de **26 anys** dels audiòfons s'ha de repassar al catàleg vigent. Les formulacions i els anys dels **autors clàssics** i les puntuacions del Barthel i el Lawton no s'han comprovat a l'original.
 :::

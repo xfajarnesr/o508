@@ -117,7 +117,7 @@ Els **adults** hi continuen comptant, però d'una altra manera. L'adolescent ja 
 
 ## 3.3 El desenvolupament moral ★
 
-**Piaget** va veure el pas d'una moral **heterònoma** (és dolent el que està prohibit) a una d'**autònoma** (compta la intenció i l'acord). **Lawrence Kohlberg** ho va ampliar amb dilemes com el d'en Heinz, que dubta si robar un medicament per salvar la seva dona. No importa si la resposta és sí o no, sinó **com s'argumenta**.
+**Piaget** va veure el pas d'una moral **heterònoma** (és dolent el que està prohibit) a una d'**autònoma** (compta la intenció i l'acord). Avui se sap que els petits ja miren la intenció, si se'ls pregunta bé (tema 49). **Lawrence Kohlberg** ho va ampliar amb dilemes com el d'en Heinz, que dubta si robar un medicament per salvar la seva dona. No importa si la resposta és sí o no, sinó **com s'argumenta**.
 
 ![Els tres nivells de Kohlberg, davant d'un mateix fet: un company ha agafat diners de la caixa comuna.](img/kohlberg_D.png){width=16.6cm}
 
@@ -178,13 +178,13 @@ Tres idees per no exagerar ni banalitzar:
 
 Es pot tenir molta autonomia de conducta i molt poca d'emocional: algú que cuina, treballa i paga, però que no pot dir que no a ningú. El contrari de dependre no és estar sol, sinó la **interdependència**: saber què pots fer tu i a qui pots demanar la resta.
 
-**No tothom surt del mateix lloc.** Hi ha noies a qui es controla més i a qui es carreguen més cures. Hi ha fills de famílies migrades que tradueixen, gestionen papers i fan d'adults abans d'hora. I hi ha un fre que no és psicològic: segons l'Observatori d'Emancipació del Consell de la Joventut d'Espanya, l'edat estimada per marxar de casa era de **30,2 anys** el 2025 (premsa, 22/05/2026). Dir-ne «immaduresa» és confondre un lloguer amb un caràcter. **Arnett** (2000) en diu **adultesa emergent**: dels 18 als 25 anys, exploració i inestabilitat, quan es pot pagar.
+**No tothom surt del mateix lloc.** Hi ha noies a qui es controla més i a qui es carreguen més cures. Hi ha fills de famílies migrades que tradueixen, gestionen papers i fan d'adults abans d'hora. I hi ha un fre que no és psicològic: segons l'Observatori d'Emancipació del Consell de la Joventut d'Espanya, l'edat estimada per marxar de casa era de **30,2 anys** el 2025 (premsa, 22/05/2026). Dir-ne «immaduresa» és confondre un lloguer amb un caràcter. **Arnett** (2000) en diu **adultesa emergent**: dels 18 als 25 anys, exploració i inestabilitat, quan es pot pagar. La resta de la vida adulta és al tema 10.
 
 ## 5.2 Emancipar-se sense xarxa: joves extutelats ★
 
 Quan un menor tutelat per la Generalitat fa divuit anys, la tutela s'acaba. La LDOIA preveu que el suport no s'acabi alhora: mesures de **transició** des dels 16 anys (art. 146), mesures **assistencials** fins als 21 (art. 151) i **programes** d'habitatge, formació, feina i suport personal (art. 152). Els gestiona l'**Àrea de Suport als Joves Tutelats i Extutelats** (ASJTET, que alguns documents anomenen ara servei).
 
-La demanda ha crescut molt: **6.541 joves** atesos el juny de 2025, per 2.023 el 2015. La Síndica de Greuges va alertar el setembre de 2025 que els programes cobreixen aproximadament la meitat dels qui fan divuit anys i que tramitar una prestació triga més de deu mesos de mitjana. El pressupost de 2026 preveu arribar a **1.133 places** d'habitatge. La capacitat tècnica (cuinar, fer una transferència) s'ensenya en unes setmanes. La **xarxa**, no: algú a qui trucar quan se't trenca la nevera o quan et deixa la parella.
+La demanda ha crescut molt: **6.541 joves** atesos el juny de 2025, per 2.023 el 2015. La Síndica de Greuges va alertar el setembre de 2025 que els programes cobreixen aproximadament la meitat dels qui fan divuit anys i que tramitar una prestació triga més de deu mesos de mitjana. El pressupost de 2026 preveu arribar a **1.133 places** d'habitatge. La capacitat tècnica (cuinar, fer una transferència) s'ensenya en unes setmanes. La **xarxa**, no: algú a qui trucar quan se't trenca la nevera o quan et deixa la parella. Per a la **feina** hi ha contractes d'un any per a joves tutelats i extutelats, de 17 a 25 anys (tema 67).
 
 ## 5.3 L'amistat: com canvia ★
 
@@ -383,7 +383,7 @@ Al centre educatiu, tot això es concreta en el **projecte de convivència** (Re
 Un adolescent aprèn a pensar en el que podria ser, a decidir què és just i a trobar els seus. Són tres feines, i en cap no li cal algú que la hi faci. Li cal algú que hi sigui. Perquè fer-se gran no és no necessitar ningú: **és tenir algú a qui trucar un diumenge**.
 :::
 
-**Enllaços amb altres temes:** 8 (teories, pubertat, estils educatius i edats legals), 6 (dinàmica de grups), 7 (socialització), 14 (educació en valors), 36 (aprenentatge), 13 i 64 (famílies i unitats de convivència), 31 (acolliments, centres i protecció), 55 (exclusió i les set portes), 65 (habilitats socials i autonomia), 69 (el TIS a l'institut), 62 (planificació), 45, 47 i 48 (pensament, vincle i autoestima abans dels sis anys) i 56 (mentoria i suport social).
+**Enllaços amb altres temes:** 8 (teories, pubertat, estils educatius i edats legals), 6 (dinàmica de grups), 7 (socialització), 14 (educació en valors), 36 (aprenentatge), 13 i 64 (famílies i unitats de convivència), 31 (acolliments, centres i protecció), 55 (exclusió i les set portes), 65 (habilitats socials i autonomia), 69 (el TIS a l'institut), 62 (planificació), 45, 47 i 48 (pensament, vincle i autoestima abans dels sis anys), 56 (mentoria i suport social), 10 (vida adulta), 49 (moral abans dels sis anys), 60 (adolescents amb discapacitat sensorial) i 67 (primera feina).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

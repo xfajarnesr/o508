@@ -66,7 +66,7 @@ D'aquí surten les dues grans posicions. Per a uns, socialitzar és **posar fre*
 | **Anticipada** | Abans d'entrar-hi | S'imita el grup on es vol ser | L'alumne de primer que ja parla com els de batxillerat |
 | **Resocialització** | Quan canvia tot | Cal desaprendre una part | Emigrar, jubilar-se, sortir de la presó, entrar en una residència |
 
-Les dues primeres són de **Berger i Luckmann** (1966). El temari antic les separa per edat, «fins als 8 anys». És més útil separar-les **pel tracte**: la primària la fa algú que t'estima i no pots triar. La quarta fila és la que troba més sovint un tècnic en integració social.
+Les dues primeres són de **Berger i Luckmann** (1966). El temari antic les separa per edat, «fins als 8 anys». És més útil separar-les **pel tracte**: la primària la fa algú que t'estima i no pots triar. La quarta fila és la que troba més sovint un tècnic en integració social. Els papers nous de la vida adulta són al tema 10.
 
 ## 2.3 Quan es canvia de cultura
 
@@ -138,7 +138,7 @@ Sí, i menys del que es pensa. Una metaanàlisi de **30 estudis d'11 països**, 
 
 La LEC diu que l'escola ha de transmetre els valors d'una societat democràtica: **llibertat personal, responsabilitat, solidaritat, respecte i igualtat** (art. 2.1.b). Això és el currículum **explícit**. Al costat n'hi ha un d'**ocult** (Philip Jackson, 1968): el que s'aprèn amb l'horari, amb qui seu davant, amb a qui es pregunta, amb qui surt a les fotografies del passadís.
 
-Els dos poden dir coses contràries. Es fa un taller de participació i les normes de l'aula ja venien impreses. **Si es contradiuen, guanya l'ocult**, perquè es repeteix cada dia. També per això l'escola pot compensar: hi ha infants que només hi troben allà algú que expliqui les normes que altres porten de casa.
+Els dos poden dir coses contràries. Es fa un taller de participació i les normes de l'aula ja venien impreses. **Si es contradiuen, guanya l'ocult**, perquè es repeteix cada dia. També per això l'escola pot compensar: hi ha infants que només hi troben allà algú que expliqui les normes que altres porten de casa. Una manera de fer visible l'ocult, apuntar les frases d'un matí, és al tema 49.
 
 ## 4.3 Associacions i institucions socioculturals ★
 
@@ -424,7 +424,7 @@ La intenció és bona i l'observació també. I surt malament. El segon dia el f
 La dona nova torna a la fleca el dissabte següent, i ara sí: «Qui és l'última?». Algú li somriu i s'aparta una mica. **Ja és de la cua.** Socialitzar-se és això, i dura tota la vida. Però hi ha cues que no són justes, on sempre s'espera la mateixa gent. Formem professionals que sàpiguen fer dues coses: **ensenyar la frase a qui no la sap**, i preguntar en veu alta **per què la cua va així**.
 :::
 
-**Enllaços amb altres temes:** 8 (pubertat i estils educatius), 9 (moral, identitat, amistat i mapa de xarxa), 6 (dinàmica de grups), 13 (famílies, expectatives i capital cultural), 42 (hàbits i normes de 0 a 6 anys), 55 (exclusió i condicions del contacte), 20 i 21 (comunitat), 18 (animació i lleure), 11 (jubilació), 66 (modelatge i reforç), 69 (el TIS a l'institut), 62 (programa), 19 (avaluació), 14 (educació en valors), 12 (educació per a la salut), 24 (cultura en pobles petits), 29 (oci i desigualtat), 41 (qui cuida), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joguines i gènere) i 56 (col·lectius i migració).
+**Enllaços amb altres temes:** 8 (pubertat i estils educatius), 9 (moral, identitat, amistat i mapa de xarxa), 6 (dinàmica de grups), 13 (famílies, expectatives i capital cultural), 42 (hàbits i normes de 0 a 6 anys), 55 (exclusió i condicions del contacte), 20 i 21 (comunitat), 18 (animació i lleure), 11 (jubilació), 66 (modelatge i reforç), 69 (el TIS a l'institut), 62 (programa), 19 (avaluació), 14 (educació en valors), 12 (educació per a la salut), 24 (cultura en pobles petits), 29 (oci i desigualtat), 41 (qui cuida), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joguines i gènere), 56 (col·lectius i migració), 10 (vida adulta), 49 (moral i normes de 0 a 6 anys) i 67 (oficis i gènere).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

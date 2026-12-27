@@ -248,7 +248,7 @@ Un **racó de calma** ajuda si l'infant hi va perquè vol i hi pot anar acompany
 
 ## 6.3 Resoldre un conflicte en cinc frases ★
 
-Dos infants estiren la mateixa galleda. L'adult **no decideix de qui és**. S'hi acosta, agafa la galleda si cal i fa de pont:
+Dos infants estiren la mateixa galleda. L'adult **no decideix de qui és**. S'hi acosta, agafa la galleda si cal i fa de pont. (Si ja hi ha un **dany**, algú ha pegat o ha trencat una cosa, no és un conflicte: es repara, en quatre passos, tema 49.)
 
 1. **«Parem.»** Tothom s'atura. Es comprova que ningú no s'ha fet mal.
 2. **«Què ha passat?»** Parla l'un i després l'altre. L'adult repeteix el que ha sentit.
@@ -259,7 +259,7 @@ Dos infants estiren la mateixa galleda. L'adult **no decideix de qui és**. S'hi
 Al principi, amb tres anys, l'adult hi posa gairebé totes les paraules. A cinc o sis, n'hi ha prou amb la primera i l'última. Aquesta **retirada** és l'indicador del programa. En infants més grans, el pas següent és el cercle restauratiu del tema 9.
 
 ::: {custom-style="Alerta"}
-**⚠ Tècniques del temari antic que no s'han de proposar.** El text rebut inclou el **«cachete en las manos»**. És violència: la LOPIVI (art. 1.2) hi posa els càstigs físics, humiliants o denigrants. Tampoc l'**aïllament** en un lloc a part, ni la **cadira de pensar**: un infant de tres anys no hi pensa, s'hi avorreix o hi plora. El «temps fora» entès com una pausa breu, avisada i amb l'adult a la vista encara surt en guies com la dels CDC, però no és la primera opció. **Demanar perdó per força** ensenya a dir una paraula. Portar aigua al company que plora ensenya a reparar.
+**⚠ Tècniques del temari antic que no s'han de proposar.** El text rebut inclou el **«cachete en las manos»**. És violència: la LOPIVI (art. 1.2) hi posa els càstigs físics, humiliants o denigrants. Tampoc l'**aïllament** en un lloc a part, ni la **cadira de pensar**: un infant de tres anys no hi pensa, s'hi avorreix o hi plora. El «temps fora» entès com una pausa breu, avisada i amb l'adult a la vista encara surt en guies com la dels CDC, però no és la primera opció. **Demanar perdó per força** ensenya a dir una paraula. Si surt de grat, sí que consola (tema 49). Portar aigua al company que plora ensenya a reparar.
 :::
 
 # 7 · Col·laboració de la família i altres agents ★
@@ -459,7 +459,7 @@ La **Muntsa**, la tècnica d'educació infantil, no hi està d'acord ni en desac
 La cremallera de la nena de l'entrada puja en dos segons si ho fem nosaltres i en quaranta si ho fa ella. **Aquests trenta-vuit segons són el programa.** Formem tècnics i tècniques que sàpiguen preparar el lloc, mirar què passa de debò i esperar amb les mans quietes.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu), 36 (aprenentatge i retirada d'ajudes), 12 (hàbits de salut), 6 (dinàmica de grups), 7 (normes i coeducació), 45 (pensament i llenguatge) i 51 (joc i conflictes).
+**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu), 36 (aprenentatge i retirada d'ajudes), 12 (hàbits de salut), 6 (dinàmica de grups), 7 (normes i coeducació), 45 (pensament i llenguatge), 51 (joc i conflictes) i 49 (reparar un dany i raonar les normes).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

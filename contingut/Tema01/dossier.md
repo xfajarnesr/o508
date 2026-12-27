@@ -428,7 +428,7 @@ Els termes també canvien per llei. Des del 10 de novembre de 2026, la **Llei 15
 En sis-cents anys hem passat de l'almoina a la llei. Però cap llei no entra sola a casa de ningú. La distància entre un dret escrit i una persona que passa fred l'escurça algú que hi va, que pregunta i que **torna l'endemà**. Aquesta és la feina que ensenyem: no a donar més, sinó a fer que cadascú rebi el que és seu i en pugui decidir.
 :::
 
-**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar), 56 (psicologia comunitària), 14 (valors i deliberació ètica) i 24 (cultura i amateurisme).
+**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar), 56 (psicologia comunitària), 14 (valors i deliberació ètica), 24 (cultura i amateurisme), 10 (vida adulta) i 67 (empreses d'inserció).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

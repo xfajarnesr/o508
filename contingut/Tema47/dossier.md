@@ -105,7 +105,7 @@ Renyar-lo («això no es fa!») només dona informació per al primer cas. Per a
 **◆ La resposta en una frase.** «Neixen **preparats per relacionar-se**, i ajuden molt aviat. Que ja portin a dins el sentit del bé i del mal, **no està demostrat**.»
 :::
 
-**L'empatia** també té el seu camí. El nadó plora quan en sent plorar un altre. El d'un any i mig porta al company **el seu propi** osset. El de quatre anys ja pensa quin és l'osset **de l'altre**. No es demana empatia a qui encara no pot. Es mostra.
+**L'empatia** també té el seu camí. El nadó plora quan en sent plorar un altre. El d'un any i mig porta al company **el seu propi** osset. El de quatre anys ja pensa quin és l'osset **de l'altre**. No es demana empatia a qui encara no pot. Es mostra. Com continua, fins als sis anys, és al tema 49.
 
 # 4 · El vincle d'aferrament ★
 
@@ -406,7 +406,7 @@ Al Ginjoler, la SA va a **0016, RA1**, amb el 0018 com a interrelació. *El joc 
 Tornem al parc. D'aquí a uns anys, la nena ja no mirarà enrere a cada deu passes. No serà perquè hagi deixat de necessitar ningú, sinó perquè **ho durà a dins**. Mentrestant, algú ha de ser al banc. **Formem professionals cap a qui un infant pugui mirar enrere, i trobar-los.**
 :::
 
-**Enllaços amb altres temes:** 7 (socialització i coeducació), 8 (estils educatius), 13 (programes amb famílies), 31 (maltractament i acolliment), 36 (joc guiat i models de l'infantil), 40 (diversitat, senyals d'alerta i CDIAP), 41 (jornada i necessitats bàsiques), 42 (hàbits, conflictes i retraïment), 45 (com pensa l'infant), 48 (emocions), 57 (observació i entrevista), 62 (programació), 64 (famílies) i 51 (el paper de l'adult en el joc).
+**Enllaços amb altres temes:** 7 (socialització i coeducació), 8 (estils educatius), 13 (programes amb famílies), 31 (maltractament i acolliment), 36 (joc guiat i models de l'infantil), 40 (diversitat, senyals d'alerta i CDIAP), 41 (jornada i necessitats bàsiques), 42 (hàbits, conflictes i retraïment), 45 (com pensa l'infant), 48 (emocions), 57 (observació i entrevista), 62 (programació), 64 (famílies), 51 (el paper de l'adult en el joc), 10 (vida adulta i criança) i 49 (desenvolupament moral).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -36,7 +36,7 @@ En una bugaderia, cada persona té una **taquilla**. A les dels veterans hi ha u
 Al servei que l'ha acompanyada, la Lídia ja consta com a «inserida». Per a ella, tot just comença. Aquest tema va del que hi ha **entre la cinta i la placa**: qui hi arriba, qui no, per què, i què hi pot fer una tècnica o un tècnic d'integració social (TIS).
 
 ::: {custom-style="Memoria"}
-**◆ Què es deixa per a altres temes.** Exclusió, set portes, itinerari general i visita a una empresa: **tema 55**. Què dona la feina a més del sou, i què es perd sense: **11**. Discapacitat intel·lectual, salut mental i model IPS: **59**. Migració, addiccions, presó i mentoria: **56**. Entrenar habilitats: **65**. El tema **68**, de projectes d'inserció, és el germà d'aquest i no l'hem preparat a part.
+**◆ Què es deixa per a altres temes.** Exclusió, set portes, itinerari general i visita a una empresa: **tema 55**. Què dona la feina a més del sou, i què es perd sense: **10** i **11**. Discapacitat intel·lectual, salut mental i model IPS: **59**. Migració, addiccions, presó i mentoria: **56**. Entrenar habilitats: **65**. El tema **68**, de projectes d'inserció, és el germà d'aquest i no l'hem preparat a part.
 :::
 
 # 2 · La intervenció social en la inserció ocupacional ★
@@ -444,7 +444,7 @@ Retirar-se forma part de la tècnica, com qualsevol bastida (RODA, tema 36). Un 
 A la taquilla catorze, un dia, algú arrenca la cinta i hi posa una placa. No hi ha cap acte ni cap foto. La Lídia ja sap on és el lavabo, i aquell matí l'hi ha ensenyat a un noi que començava. Entre una cosa i l'altra hi ha hagut una llei, una empresa, un horari de bus i algú que va trucar el segon dijous. **La inserció és tot això alhora**, i quan surt bé gairebé no es nota.
 :::
 
-**Enllaços amb altres temes:** 1 (tercer sector), 6 (conversa a tres), 7 (oficis i gènere), 8 i 9 (joves i transició a la vida adulta), 11 (què dona la feina), 14 (valors), 19 (avaluació), 36 (bastida i retirada), 55 (exclusió, itinerari i visita a una empresa), 56 (migració, addiccions, presó i mentoria), 57 (entrevista), 59 (treball amb suport, IPS i EIDIS), 62 (programa), 63 (serveis socials), 65 (habilitats socials) i 69 (abandonament).
+**Enllaços amb altres temes:** 1 (tercer sector), 6 (conversa a tres), 7 (oficis i gènere), 8 i 9 (joves i transició a la vida adulta), 11 (què dona la feina), 14 (valors), 19 (avaluació), 36 (bastida i retirada), 55 (exclusió, itinerari i visita a una empresa), 56 (migració, addiccions, presó i mentoria), 57 (entrevista), 10 (atur i vida adulta), 59 (treball amb suport, IPS i EIDIS), 60 (adaptar un lloc de treball), 62 (programa), 63 (serveis socials), 65 (habilitats socials) i 69 (abandonament).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -166,7 +166,7 @@ Pot ser **estructurada** (les mateixes preguntes i en el mateix ordre), **semies
 | «Tens problemes amb els papers?» | «Quan arriba una carta, què en fas?» | No posa cap etiqueta |
 | «Has entès el que t'he dit?» | «Com l'hi explicaries a la teva germana?» | Comprova si m'he explicat **jo** |
 
-Els **silencis** són part de la tècnica. Compta fins a cinc abans de tornar a parlar. Si cal intèrpret, **mai un fill ni un veí**: la persona callarà el més important.
+Els **silencis** són part de la tècnica. Compta fins a cinc abans de tornar a parlar. Si cal intèrpret, **mai un fill ni un veí**: la persona callarà el més important. Com es treballa amb un intèrpret de llengua de signes és al tema 60.
 
 ## 4.3 El qüestionari
 
@@ -454,7 +454,7 @@ El **secret professional** té, doncs, un límit. Es comparteix amb l'equip el q
 Una fitxa plena tranquil·litza molt. Sembla que ja ho sabem tot d'algú. Però la informació que canvia una vida gairebé mai no té casella: és en un calaix, al dors d'un full o en un silenci de cinc segons. **La nevera la van mirar tots. Preguntar «què vas dinar ahir?», només un.** Formem professionals que facin aquesta pregunta.
 :::
 
-**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària), 6 (sociograma i dinàmica de grups), 14 (deliberació ètica), 24 (inventari de qui fa què), 41 (entrevista amb famílies), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (observar el joc) i 56 (caracteritzar un col·lectiu).
+**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària), 6 (sociograma i dinàmica de grups), 14 (deliberació ètica), 24 (inventari de qui fa què), 41 (entrevista amb famílies), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (observar el joc), 56 (caracteritzar un col·lectiu), 10 (mapa dels papers), 49 (preguntar bé a un infant), 60 (entrevista amb intèrpret) i 67 (entrevista d'ocupabilitat).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

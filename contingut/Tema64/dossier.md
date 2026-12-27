@@ -253,7 +253,7 @@ El contracte o acord diu, en paraules planeres: què volem, què farà **cadasc�
 | **Teràpia familiar** | Tractament de la relació, amb professional clínic format | Patiment que no cedeix amb suport educatiu | No la fa l'integrador social: detecta i deriva |
 | **Educació familiar** | Aprendre a fer una cosa concreta | Consum, salut, criança, economia | Quan el que falta són diners |
 
-La mediació té una norma clara. La **Llei 15/2009** hi inclou els conflictes per la cura de persones grans o dependents i els de les convivències d'ajuda mútua (art. 2). El mediador facilita la comunicació, no pren partit i **no imposa** cap solució. Ha de tenir **títol universitari i formació específica** (art. 3): el tècnic en integració social hi deriva (tema 6). Si una dona ha patit o pateix violència masclista de parella, el procediment no s'inicia o s'interromp (art. 6).
+La mediació té una norma clara. La **Llei 15/2009** hi inclou els conflictes per la cura de persones grans o dependents i els de les convivències d'ajuda mútua (art. 2). El mediador facilita la comunicació, no pren partit i **no imposa** cap solució. Ha de tenir **títol universitari i formació específica** (art. 3): el tècnic en integració social hi deriva (tema 6). Si una dona ha patit o pateix violència masclista de parella, el procediment no s'inicia o s'interromp (art. 6). I quan una parella amb fills se separa, la llei demana un **pla de parentalitat**: on viuran, qui fa què i com es decidirà (Codi civil, art. 233-9; tema 10).
 
 ::: {custom-style="Alerta"}
 **⚠ El temari antic diu que el mediador «ofereix propostes de solució».** La llei catalana posa l'accent en una altra banda: la persona mediadora facilita la comunicació i l'acord **és de les parts**. I no confonguis **seure amb una família a pactar tasques**, que ho fa l'equip, amb una **mediació**, que té un procediment propi.
@@ -429,7 +429,7 @@ La unitat de convivència participa en l'avaluació i en rep els resultats. Tamb
 Una casa no es coneix amb una llista de punts d'ordre. Es coneix seient-hi, dibuixant-la amb qui hi viu i preguntant qui hi falta. D'aquí surt un projecte petit, amb noms i dates, que reparteix la càrrega i s'acaba. Perquè l'objectiu de la intervenció no és entrar a casa de la gent: és **poder-ne sortir**, i que la casa s'aguanti.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 59 (discapacitat i família), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes), 8 (estils educatius), 7 (rols de gènere), 6 (conflictes i mediació), 47 (vincle i més d'una figura) i 56 (suport social).
+**Enllaços amb altres temes:** 13 (programes familiars, nivells de serveis i sessió de grup), 62 (planificació), 31 (infància en risc), 65 (habilitats i autonomia), 11 (envelliment), 59 (discapacitat i família), 63 (serveis socials), 57 (recollida d'informació), 55 (exclusió i habitatge), 19 (avaluació), 9 (mapa de xarxa i conflictes), 8 (estils educatius), 7 (rols de gènere), 6 (conflictes i mediació), 47 (vincle i més d'una figura), 56 (suport social) i 10 (parella, separació i criança).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

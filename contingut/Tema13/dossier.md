@@ -429,7 +429,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 Una família que se sent capaç, un educador que pregunta i s'espera cinc segons, un company que et necessita per acabar. No són tres recursos cars, però cap no surt sol: es planifiquen, s'entrenen i s'avaluen. Perquè un infant arriba fins on arriba, però **surt de casa cap on algú l'espera**.
 :::
 
-**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 42 (hàbits en la infància), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats), 62 (planificació), 41 (peticions de les famílies), 45, 47 i 48 (pensament, vincle i emocions de 0 a 6 anys), 51 (espai familiar) i 56 (grup d'ajuda mútua).
+**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 42 (hàbits en la infància), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats), 62 (planificació), 41 (peticions de les famílies), 45, 47 i 48 (pensament, vincle i emocions de 0 a 6 anys), 51 (espai familiar), 56 (grup d'ajuda mútua), 10 (parella i primer any de criança) i 49 (normes a casa i a l'escola).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

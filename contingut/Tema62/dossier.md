@@ -468,7 +468,7 @@ El mateix mòdul és al CFGS d'Animació Sociocultural i Turística. El tema tam
 Planificar no és omplir una plantilla. És mirar abans d'actuar, triar amb criteri i acceptar que ens podem equivocar, i per això deixar escrit com ho sabrem. Les tècniques canvien, però la pregunta és sempre la mateixa: **què serà diferent per a aquestes persones quan acabem?** Si l'alumnat del cicle surt sabent fer-se-la, sabrà fer projectes en qualsevol servei.
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes), 11 (gent gran), 69 (pla de treball del TIS), 7 (coeducació), 24 (programa cultural), 29 (programa d'oci), 41 (vida diària d'un centre), 45, 47, 48 i 51 (projectes de 0 a 6 anys) i 56 (caracteritzar el col·lectiu).
+**Enllaços amb altres temes:** 18 (planificació de l'animació sociocultural, gairebé germà d'aquest), 64 (el projecte per a una sola casa), 65 (línia de base i pressupost d'un programa d'autonomia), 19 (avaluació), 57 (recollida d'informació), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 1 (models d'intervenció), 55 (anàlisi amb les set portes), 11 (gent gran), 69 (pla de treball del TIS), 7 (coeducació), 24 (programa cultural), 29 (programa d'oci), 41 (vida diària d'un centre), 45, 47, 48 i 51 (projectes de 0 a 6 anys), 56 (caracteritzar el col·lectiu), 10 (persones adultes), 49 (convivència de 3 a 6 anys), 60 (autonomia i vista) i 67 (programa d'inserció).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

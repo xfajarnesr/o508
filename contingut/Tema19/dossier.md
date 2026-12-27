@@ -492,7 +492,7 @@ A Catalunya hi ha un organisme propi, **Ivàlua**, un consorci públic que avalu
 Avaluar fa una mica de por, perquè pot sortir que no ha servit. Però la por no protegeix ningú: el projecte que no funciona continua sense funcionar, encara que ningú no ho digui. **Una enquesta amb cinc cares somrients ens deixa tranquils. Una trucada a qui va marxar ens fa millors.** I d'això va, al capdavall, aquesta feina.
 :::
 
-**Enllaços amb altres temes:** 62 (planificació, CIPP i esquelet del programa), 18 (avaluar l'animació sociocultural), 1 (el programa que va fer mal i les quatre preguntes), 57 (recollida d'informació), 65 (línia de base), 63 (radiografia d'un servei), 9 (dilema moral), 31 (deure de comunicar), 20 i 21 (desenvolupament comunitari), 6 (sociograma i dinàmica de grups), 69 (pla de treball del TIS), 24 i 29 (més casos).
+**Enllaços amb altres temes:** 62 (planificació, CIPP i esquelet del programa), 18 (avaluar l'animació sociocultural), 1 (el programa que va fer mal i les quatre preguntes), 57 (recollida d'informació), 65 (línia de base), 63 (radiografia d'un servei), 9 (dilema moral), 31 (deure de comunicar), 20 i 21 (desenvolupament comunitari), 6 (sociograma i dinàmica de grups), 69 (pla de treball del TIS), 10, 24, 29 i 67 (més casos).
 
 ## 13.1 El que diu el temari antic i com s'ha de dir ara
 

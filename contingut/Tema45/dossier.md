@@ -441,7 +441,7 @@ Al Saüc, la SA va a **0018, RA4**, amb 0015 com a interrelació. Si l'enunciat 
 Tornem al suc. D'aquí a dos o tres anys, la nena dirà que n'hi ha igual, i li semblarà evident. No haurà estat perquè algú l'hagi corregit. Haurà abocat molta aigua, en molts gots, amb algú a prop que li preguntava. **Formem professionals que, davant d'una resposta estranya, no diguin «no». Que diguin «ensenya-m'ho».**
 :::
 
-**Enllaços amb altres temes:** 36 (teories, bastida i models), 40 (diversitat, senyals d'alerta i CDIAP), 42 (hàbits, pantalles i son), 59 (discapacitat intel·lectual), 13 (famílies i expectatives), 7 (estereotips i coeducació), 57 (observació), 62 (programació), 66 (atenció i conducta), 9 (pensament adolescent), 47 i 48 (vincle i emocions), 51 (joc) i 41 (jornada i cures).
+**Enllaços amb altres temes:** 36 (teories, bastida i models), 40 (diversitat, senyals d'alerta i CDIAP), 42 (hàbits, pantalles i son), 59 (discapacitat intel·lectual), 13 (famílies i expectatives), 7 (estereotips i coeducació), 57 (observació), 62 (programació), 66 (atenció i conducta), 9 (pensament adolescent), 47 i 48 (vincle i emocions), 51 (joc), 41 (jornada i cures) i 49 (intenció, mentida i norma).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -250,7 +250,7 @@ Les dues primeres solen venir de qui l'estima i vol estalviar-li el mal. Per aix
 
 ## 6.3 Els iguals
 
-Amb els companys s'aprèn el que cap adult no pot ensenyar: que algú que t'estima també es pot enfadar amb tu, i que l'amistat s'arregla. A quatre anys ja consolen. Se'ls pot donar una **feina de veritat**: anar a buscar el drap mullat, portar el ninot, seure al costat. Ningú no està obligat a fer petons ni abraçades per demanar perdó.
+Amb els companys s'aprèn el que cap adult no pot ensenyar: que algú que t'estima també es pot enfadar amb tu, i que l'amistat s'arregla. A quatre anys ja consolen. Se'ls pot donar una **feina de veritat**: anar a buscar el drap mullat, portar el ninot, seure al costat. Ningú no està obligat a fer petons ni abraçades per demanar perdó. Com es repara un dany, pas a pas, és al tema 49.
 
 ## 6.4 Nenes i nens: qui té permís per a què ★
 
@@ -423,7 +423,7 @@ A La Cadernera, la SA va a **0016, RA6**, perquè l'àmbit demana **tècniques**
 Tornem al pati. La nena ja corre, amb una tireta que no tapa res. No recordarà la caiguda. Potser li quedarà una altra cosa: que quan et fas mal, algú s'ajup i mira. **Formem professionals que sàpiguen ajupir-se, i que tinguin tiretes.**
 :::
 
-**Enllaços amb altres temes:** 7 (coeducació), 8 (estils educatius), 9 (adolescència i identitat), 11 (autoestima dels grans), 13 (programes amb famílies), 14 (valors), 31 (maltractament emocional), 36 (ajuda que es retira i elogi concret), 40 (diversitat i CDIAP), 42 (rebequeries, conflictes i retraïment), 45 (com pensa l'infant), 47 (vincle i familiarització), 57 (observació), 62 (programació), 66 (reforç i premis), 41 (cura i afecte) i 51 (joc).
+**Enllaços amb altres temes:** 7 (coeducació), 8 (estils educatius), 9 (adolescència i identitat), 11 (autoestima dels grans), 13 (programes amb famílies), 14 (valors), 31 (maltractament emocional), 36 (ajuda que es retira i elogi concret), 40 (diversitat i CDIAP), 42 (rebequeries, conflictes i retraïment), 45 (com pensa l'infant), 47 (vincle i familiarització), 57 (observació), 62 (programació), 66 (reforç i premis), 41 (cura i afecte), 51 (joc) i 49 (culpa que repara).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

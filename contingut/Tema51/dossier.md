@@ -455,7 +455,7 @@ A la reunió, la Violeta ho diu clar: «El racó és per comptar. **Els torno a 
 Al vespre, la família recull. La cuina es queda en un racó, amb els llums encesos. La nena s'ha adormit a la vora de la capsa. Algú diu: «demà la llencem». La nostra feina és ser qui diu que no. **Formem professionals que, abans de comprar res, mirin a què juguen.**
 :::
 
-**Enllaços amb altres temes:** 7 (coeducació), 13 (famílies), 29 (oci, ludoteca i explicar un joc), 31 (senyals d'alarma), 36 (models didàctics i psicomotricitat), 40 (diversitat i DUA), 41 (jornada i cures), 42 (conflictes i hàbits), 45 (pensament i llenguatge), 47 (vincle i joc amb els altres), 48 (emocions i pors), 57 (observació), 62 (projecte).
+**Enllaços amb altres temes:** 7 (coeducació), 13 (famílies), 29 (oci, ludoteca i explicar un joc), 31 (senyals d'alarma), 36 (models didàctics i psicomotricitat), 40 (diversitat i DUA), 41 (jornada i cures), 42 (conflictes i hàbits), 45 (pensament i llenguatge), 47 (vincle i joc amb els altres), 48 (emocions i pors), 57 (observació), 62 (projecte) i 49 (joc de regles).
 
 ## 14.1 El que diu el temari antic i com s'ha de dir ara
 
