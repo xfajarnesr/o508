@@ -1,0 +1,383 @@
+[
+ {
+  "id": "67.1",
+  "part": "Ocupabilitat i intervenció",
+  "t": "tria",
+  "q": "Com defineix l'ocupabilitat la Llei 3/2023?",
+  "o": [
+   "Competències i qualificacions transferibles per trobar i conservar feina",
+   "Probabilitat que té una persona de cobrar una prestació d'atur",
+   "Nombre d'ofertes que hi ha en un territori per a cada persona aturada",
+   "Posar en contacte qui busca feina i qui n'ofereix"
+  ],
+  "per": "Article 3.b. També parla de progressar i d'adaptar-se als canvis.",
+  "on": "tres-paraules-que-cal-separar"
+ },
+ {
+  "id": "67.2",
+  "part": "Ocupabilitat i intervenció",
+  "t": "tria",
+  "q": "Quin d'aquests recursos és una política passiva d'ocupació?",
+  "o": [
+   "Un subsidi d'atur",
+   "Un taller de currículum",
+   "Un curs amb pràctiques",
+   "Un contracte bonificat"
+  ],
+  "per": "Les passives compensen la manca de sou. Les actives ajuden a entrar a la feina.",
+  "on": "tres-paraules-que-cal-separar"
+ },
+ {
+  "id": "67.3",
+  "part": "Ocupabilitat i intervenció",
+  "t": "tria",
+  "q": "Una persona no pot acceptar una feina perquè no hi ha cap bus a les sis. En quin cercle ho posem?",
+  "o": [
+   "La seva vida",
+   "La persona",
+   "El mercat",
+   "Cap dels tres cercles del model"
+  ],
+  "per": "Transport, cures, habitatge, papers i deutes són les circumstàncies. L'hora de l'oferta, en canvi, és del mercat.",
+  "on": "per-què-una-persona-no-troba-feina"
+ },
+ {
+  "id": "67.4",
+  "part": "Ocupabilitat i intervenció",
+  "t": "tria",
+  "q": "Quina pregunta ordena els tres cercles?",
+  "o": [
+   "Si et truquen per dilluns, què ho impediria?",
+   "Quina feina volies fer quan eres petit?",
+   "Per què no has trobat feina fins ara?",
+   "Quants currículums has enviat aquest mes?"
+  ],
+  "per": "La resposta diu per quin cercle s'ha de començar.",
+  "on": "per-què-una-persona-no-troba-feina"
+ },
+ {
+  "id": "67.5",
+  "part": "Ocupabilitat i intervenció",
+  "t": "tria",
+  "q": "Què van trobar Card, Kluve i Weber (2018) sobre els programes actius?",
+  "o": [
+   "Poc efecte al principi i més al cap de dos o tres anys",
+   "Molt efecte al principi, que desapareix al cap d'un any",
+   "Cap efecte en cap moment ni per a cap grup",
+   "Més efecte en homes joves que en dones"
+  ],
+  "per": "Més de 200 estudis. Els beneficis són més grans per a dones i atur de llarga durada.",
+  "on": "primer-formar-o-primer-treballar"
+ },
+ {
+  "id": "67.6",
+  "part": "Ocupabilitat i intervenció",
+  "t": "ordre",
+  "q": "Ordena les fases de l'itinerari d'inserció.",
+  "o": [
+   "Acollida i diagnosi",
+   "Objectiu i acord",
+   "Preparació",
+   "Recerca i prospecció",
+   "Entrada",
+   "Manteniment i sortida"
+  ],
+  "per": "El contracte és a la cinquena fase, i no al final.",
+  "on": "litinerari-i-qui-hi-fa-què"
+ },
+ {
+  "id": "67.7",
+  "part": "Món laboral i formatiu",
+  "t": "num",
+  "q": "Quina era la taxa d'atur a Catalunya el tercer trimestre de 2026, segons l'EPA?",
+  "r": 8.3,
+  "tol": 0.1,
+  "u": "%",
+  "per": "8,30 %: homes 8,34 i dones 8,24 (Idescat).",
+  "on": "la-fotografia"
+ },
+ {
+  "id": "67.8",
+  "part": "Món laboral i formatiu",
+  "t": "tria",
+  "q": "Què compta l'atur registrat?",
+  "o": [
+   "Qui s'ha apuntat a l'oficina de treball",
+   "Qui no treballa i diu que busca feina",
+   "Qui cobra una prestació per desocupació",
+   "Qui fa més d'un any que no cotitza"
+  ],
+  "per": "L'EPA és una enquesta. Són dues mesures diferents i no s'han de barrejar.",
+  "on": "la-fotografia"
+ },
+ {
+  "id": "67.9",
+  "part": "Món laboral i formatiu",
+  "t": "tria",
+  "q": "Al novembre de 2026, de cada cent persones aturades de llarga durada, quantes van sortir de l'atur registrat?",
+  "o": [
+   "Unes quatre",
+   "Unes dotze",
+   "Unes vint",
+   "Unes trenta-cinc"
+  ],
+  "per": "En el conjunt de l'atur registrat van ser gairebé dotze.",
+  "on": "la-fotografia"
+ },
+ {
+  "id": "67.10",
+  "part": "Món laboral i formatiu",
+  "t": "ordre",
+  "q": "Ordena els graus de l'FP, de l'A a l'E (LO 3/2022, art. 28).",
+  "o": [
+   "Acreditació parcial de competència",
+   "Certificat de competència",
+   "Certificat professional",
+   "Cicle formatiu",
+   "Curs d'especialització"
+  ],
+  "per": "Són acumulables: qui no pot fer un curs sencer en pot fer un tros i que consti.",
+  "on": "el-món-formatiu"
+ },
+ {
+  "id": "67.11",
+  "part": "Marc legislatiu",
+  "t": "tria",
+  "q": "Quina llei catalana reconeix el dret subjectiu a orientació, formació, intermediació i acompanyament?",
+  "o": [
+   "Llei 13/2015, art. 1.d",
+   "Llei 12/2007, art. 7",
+   "Llei 44/2007, art. 4.2",
+   "Llei 17/2015, art. 21"
+  ],
+  "per": "Ordena el sistema d'ocupació de Catalunya i el SOC.",
+  "on": "dossier-marc-legislatiu"
+ },
+ {
+  "id": "67.12",
+  "part": "Marc legislatiu",
+  "t": "tria",
+  "q": "Segons la Llei 3/2023, a qui obliga l'acord d'activitat?",
+  "o": [
+   "A la persona i al servei",
+   "Només a la persona",
+   "Només a l'empresa",
+   "Al servei i a l'empresa"
+  ],
+  "per": "El servei ha de donar les activitats que ha promès (art. 56).",
+  "on": "dossier-marc-legislatiu"
+ },
+ {
+  "id": "67.13",
+  "part": "Marc legislatiu",
+  "t": "num",
+  "q": "Quin és el termini màxim per tenir l'itinerari personalitzat un cop fet el perfil?",
+  "r": 1,
+  "tol": 0,
+  "u": "mes",
+  "per": "Llei 3/2023, art. 56.1.c.",
+  "on": "dossier-marc-legislatiu"
+ },
+ {
+  "id": "67.14",
+  "part": "Marc legislatiu",
+  "t": "tria",
+  "q": "Quina llei va refer el 2026 les empreses d'inserció?",
+  "o": [
+   "Llei 1/2026, d'economia social",
+   "Llei 4/2026, de discapacitat",
+   "Llei 6/2026, del tercer sector",
+   "Llei 15/2026, de terminologia"
+  ],
+  "per": "Vigent des del 10 d'abril de 2026. Modifica la Llei 44/2007.",
+  "on": "lempresa-dinserció-per-dins"
+ },
+ {
+  "id": "67.15",
+  "part": "Recursos",
+  "t": "tria",
+  "q": "En quin d'aquests recursos no hi ha contracte de treball?",
+  "o": [
+   "Centre ocupacional",
+   "EIDIS",
+   "Empresa d'inserció",
+   "Treball amb suport"
+  ],
+  "per": "És un servei social. A les altres portes hi ha contracte i sou.",
+  "on": "una-per-una"
+ },
+ {
+  "id": "67.16",
+  "part": "Recursos",
+  "t": "num",
+  "q": "Quants anys pot durar, com a màxim, l'itinerari en una empresa d'inserció?",
+  "r": 3,
+  "tol": 0,
+  "u": "anys",
+  "per": "De sis mesos a tres anys, acceptat expressament per la persona (Llei 44/2007, art. 4.2).",
+  "on": "lempresa-dinserció-per-dins"
+ },
+ {
+  "id": "67.17",
+  "part": "Recursos",
+  "t": "num",
+  "q": "El 2024, quin percentatge dels processos de les empreses d'inserció catalanes va acabar en abandonament?",
+  "r": 35,
+  "tol": 0,
+  "u": "%",
+  "per": "El mateix que d'inserides. La resta, un 13 % no inserides i un 17 % buscant feina.",
+  "on": "lempresa-dinserció-per-dins"
+ },
+ {
+  "id": "67.18",
+  "part": "Recursos",
+  "t": "tria",
+  "q": "Quan serveix un programa de recerca de feina, segons Liu i altres (2014)?",
+  "o": [
+   "Quan ajunta habilitats i motivació",
+   "Quan dura més de sis mesos seguits",
+   "Quan ensenya només a fer el currículum",
+   "Quan és obligatori per cobrar un ajut"
+  ],
+  "per": "47 avaluacions. Servia menys per a l'atur de llarga durada.",
+  "on": "què-fa-que-un-programa-de-recerca-de-feina-serveixi"
+ },
+ {
+  "id": "67.19",
+  "part": "Sectors",
+  "t": "tria",
+  "q": "A quins joves s'adrecen els PFI, segons l'Ordre EDF/34/2026?",
+  "o": [
+   "De 17 a 21 anys sense l'ESO",
+   "De 14 a 16 anys amb absentisme",
+   "De 18 a 30 anys sense feina",
+   "De 16 a 24 anys amb batxillerat"
+  ],
+  "per": "I també des dels 16 si han abandonat els estudis. Són 1.000 hores.",
+  "on": "menors-i-joves"
+ },
+ {
+  "id": "67.20",
+  "part": "Sectors",
+  "t": "tria",
+  "q": "En l'experiment de González i altres (2019), què va passar amb currículums iguals?",
+  "o": [
+   "Van trucar menys a les dones",
+   "Van trucar menys als homes",
+   "Van trucar igual a tothom",
+   "Només van trucar a qui no tenia fills"
+  ],
+  "per": "10,9 % dels homes i 7,7 % de les dones. Un altre estudi, en sis països, no hi coincideix.",
+  "on": "dones"
+ },
+ {
+  "id": "67.21",
+  "part": "Sectors",
+  "t": "num",
+  "q": "Quina quota de places han de reservar a persones amb discapacitat les empreses de 50 treballadors o més?",
+  "r": 2,
+  "tol": 0,
+  "u": "%",
+  "per": "RDLeg 1/2013, art. 42.",
+  "on": "discapacitat"
+ },
+ {
+  "id": "67.22",
+  "part": "Sectors",
+  "t": "tria",
+  "q": "Què és el treball personalitzat, que la Llei 4/2026 ha portat al RDLeg 1/2013?",
+  "o": [
+   "Negociar un lloc fet amb tasques que la persona fa bé",
+   "Treballar des de casa amb un horari triat per l'empresa",
+   "Un taller dins d'un centre ocupacional amb grups petits",
+   "Un contracte de sis mesos en una empresa d'inserció"
+  ],
+  "per": "Article 41. S'hi busca l'encaix al revés: el lloc s'adapta a la persona.",
+  "on": "discapacitat"
+ },
+ {
+  "id": "67.23",
+  "part": "Valors, actituds i tècniques",
+  "t": "tria",
+  "q": "Una empresa diu que algú «té mala actitud». Què fem primer?",
+  "o": [
+   "Demanar quina conducta s'ha vist",
+   "Apuntar-lo a un taller d'habilitats",
+   "Donar la raó a l'empresa i disculpar-nos",
+   "Explicar la situació familiar d'aquella persona"
+  ],
+  "per": "La paraula no diu res fins que es tradueix a un fet que es pot treballar.",
+  "on": "té-mala-actitud-què-vol-dir"
+ },
+ {
+  "id": "67.24",
+  "part": "Valors, actituds i tècniques",
+  "t": "tria",
+  "q": "Per a què serveix el full del lloc de treball?",
+  "o": [
+   "Per saber què hi ha a l'altra banda abans de presentar ningú",
+   "Per avaluar el rendiment de la persona cada trimestre",
+   "Per justificar la subvenció del programa davant del SOC",
+   "Per comunicar a l'empresa les dificultats personals de qui hi va"
+  ],
+  "per": "Tasques, hores, el que cansa, el que no diu l'oferta i què es pot ajustar.",
+  "on": "el-full-del-lloc-de-treball"
+ },
+ {
+  "id": "67.25",
+  "part": "Valors, actituds i tècniques",
+  "t": "ordre",
+  "q": "Ordena l'acompanyament de l'entrada a la feina.",
+  "o": [
+   "Trajecte junts, a l'hora de debò",
+   "Una cara coneguda a la porta",
+   "Dues visites curtes",
+   "Conversa a tres",
+   "Trucades i comiat"
+  ],
+  "per": "El suport és intens al principi i s'espaia amb dates. Elaboració pròpia.",
+  "on": "acompanyar-lentrada"
+ },
+ {
+  "id": "67.26",
+  "part": "Cas i aula",
+  "t": "tria",
+  "q": "La Meritxell rebutja una bona oferta. Què fa el servei?",
+  "o": [
+   "Manté el mateix suport",
+   "Li tanca l'expedient",
+   "La posa al final de la llista",
+   "Truca a la família perquè insisteixi"
+  ],
+  "per": "Decidir pot sortir car, i s'ha de dir abans. No es castiga un no amb menys servei.",
+  "on": "dossier-cas-practic-breu-una-bona-oferta"
+ },
+ {
+  "id": "67.27",
+  "part": "Cas i aula",
+  "t": "tria",
+  "q": "A L'Estenedor, quin actiu no fa servir ningú?",
+  "o": [
+   "Els clients, que també contracten",
+   "La furgoneta, que gairebé no surt",
+   "Els ajuts, que ningú no ha demanat",
+   "El voluntariat que ve de fora"
+  ],
+  "per": "Residències, hotels i escoles ja hi confien.",
+  "on": "un-cas-resolt-en-esquema-lestenedor"
+ },
+ {
+  "id": "67.28",
+  "part": "Cas i aula",
+  "t": "tria",
+  "q": "On s'ubica la situació d'aprenentatge «El primer dilluns»?",
+  "o": [
+   "0342, RA4, habilitats socials",
+   "0338, Inserció sociolaboral",
+   "0339, Unitats de convivència",
+   "0344, RA5, avaluació de projectes"
+  ],
+  "per": "El 0338 porta el títol del tema, però és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
