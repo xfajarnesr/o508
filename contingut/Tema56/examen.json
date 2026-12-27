@@ -1,0 +1,381 @@
+[
+ {
+  "id": "56.1",
+  "part": "Psicologia comunitària",
+  "t": "tria",
+  "q": "Què vol dir que hi ha «cinc col·lectius i un sol banc»?",
+  "o": [
+   "Que els serveis separen gent que comparteix un lloc",
+   "Que cada col·lectiu hauria de tenir el seu espai a la plaça",
+   "Que cinc expedients ho resolen millor que un",
+   "Que el banc s'ha de treure"
+  ],
+  "per": "Els departaments veuen sectors. La vida els barreja.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "56.2",
+  "part": "Psicologia comunitària",
+  "t": "tria",
+  "q": "Quina pregunta és més pròpia de la psicologia comunitària?",
+  "o": [
+   "«Amb qui i amb què compta?»",
+   "«Quins símptomes té i des de quan els té?»",
+   "«Quin diagnòstic li correspon?»",
+   "«Per què no s'esforça més?»"
+  ],
+  "per": "Mira la relació entre la persona i l'entorn, i no només el que li passa a dins.",
+  "on": "dossier-la-psicologia-comunitaria"
+ },
+ {
+  "id": "56.3",
+  "part": "Psicologia comunitària",
+  "t": "num",
+  "q": "En quin any es va fer la conferència de Swampscott, on neix la psicologia comunitària?",
+  "r": 1965,
+  "tol": 0,
+  "u": "(any)",
+  "per": "Prop de Boston. Volien sortir del despatx, prevenir i comptar amb la gent.",
+  "on": "don-ve"
+ },
+ {
+  "id": "56.4",
+  "part": "Psicologia comunitària",
+  "t": "tria",
+  "q": "Quines són les quatre peces del sentit de comunitat (McMillan i Chavis)?",
+  "o": [
+   "Pertinença, influència, necessitats i connexió emocional",
+   "Territori, població, demandes i recursos de la comunitat",
+   "Emoció, informació, instruments i valoració",
+   "Igualtat, cooperació, objectiu i suport"
+  ],
+  "per": "La segona opció són els quatre elements de Marchioni (tema 20), i la tercera, els tipus de suport.",
+  "on": "tres-idees-que-has-de-saber-fer-servir"
+ },
+ {
+  "id": "56.5",
+  "part": "Psicologia comunitària",
+  "t": "ordre",
+  "q": "Ordena els tres components de l'apoderament tal com els presenta el dossier.",
+  "o": [
+   "Creure que puc fer-hi alguna cosa",
+   "Entendre com funciona l'entorn",
+   "Actuar"
+  ],
+  "per": "Un curs d'autoestima només toca el primer (Zimmerman, 1995).",
+  "on": "tres-idees-que-has-de-saber-fer-servir"
+ },
+ {
+  "id": "56.6",
+  "part": "Psicologia comunitària",
+  "t": "tria",
+  "q": "Una veïna li guarda els nens una hora. Quin tipus de suport és?",
+  "o": [
+   "Instrumental",
+   "Emocional",
+   "De valoració",
+   "Informatiu"
+  ],
+  "per": "És una ajuda pràctica. En un cas, cal mirar quin dels quatre falta.",
+  "on": "tres-idees-que-has-de-saber-fer-servir"
+ },
+ {
+  "id": "56.7",
+  "part": "Psicologia comunitària",
+  "t": "tria",
+  "q": "Què es pot dir de l'estudi de Holt-Lunstad (2010)?",
+  "o": [
+   "Que tenir relacions més fortes va amb més supervivència",
+   "Que fer amics cura malalties cròniques a qualsevol edat",
+   "Que viure sol és pitjor que fumar",
+   "Que la soledat depèn sobretot del caràcter"
+  ],
+  "per": "148 estudis, 50 % més de probabilitat de sobreviure. És una relació.",
+  "on": "tres-idees-que-has-de-saber-fer-servir"
+ },
+ {
+  "id": "56.8",
+  "part": "Sociologia",
+  "t": "tria",
+  "q": "Una dona llicenciada neteja cases. Què hi afegeix la imaginació sociològica de Mills?",
+  "o": [
+   "Veure que li passa a molta gent com ella",
+   "Ajudar-la a refer el currículum amb un taller",
+   "Pensar que li falta motivació",
+   "Demanar-li que tingui paciència"
+  ],
+  "per": "Del problema personal a la qüestió pública. I la resposta canvia.",
+  "on": "problema-personal-o-qüestió-pública"
+ },
+ {
+  "id": "56.9",
+  "part": "Sociologia",
+  "t": "num",
+  "q": "Quin percentatge de persones estrangeres ocupades a Catalunya està sobrequalificat, segons el CTESC (2026)?",
+  "r": 38.5,
+  "tol": 1,
+  "u": "%",
+  "per": "Amb estudis superiors, el 49,1 %.",
+  "on": "problema-personal-o-qüestió-pública"
+ },
+ {
+  "id": "56.10",
+  "part": "Sociologia",
+  "t": "tria",
+  "q": "Què diferencia un vincle que fa pont d'un que uneix?",
+  "o": [
+   "Que connecta amb gent diferent",
+   "Que és més íntim i dura molts més anys",
+   "Que només es dona a la família",
+   "Que el crea sempre un professional"
+  ],
+  "per": "Capital social (Putnam). Calen tots dos.",
+  "on": "quatre-eines-sociològiques-per-a-un-cas"
+ },
+ {
+  "id": "56.11",
+  "part": "Sociologia",
+  "t": "tria",
+  "q": "Quins contactes ajudaven més a canviar de feina a l'experiment de LinkedIn?",
+  "o": [
+   "Els moderadament febles",
+   "Els amics íntims i la família més propera",
+   "Els desconeguts del tot",
+   "Tots per igual"
+  ],
+  "per": "20 milions de persones i cinc anys. Els molt llunyans no ajudaven tant.",
+  "on": "quatre-eines-sociològiques-per-a-un-cas"
+ },
+ {
+  "id": "56.12",
+  "part": "Sociologia",
+  "t": "tria",
+  "q": "Per què no es veia la discriminació de les treballadores negres, al cas de Crenshaw?",
+  "o": [
+   "Perquè es mirava cada motiu per separat",
+   "Perquè l'empresa no tenia cap llista del personal",
+   "Perquè elles no la van denunciar mai",
+   "Perquè n'hi havia poques"
+  ],
+  "per": "Contractaven dones (blanques) i persones negres (homes). La Llei 19/2020 en diu discriminació múltiple.",
+  "on": "quan-es-creuen-dues-desigualtats"
+ },
+ {
+  "id": "56.13",
+  "part": "Què és un sector",
+  "t": "tria",
+  "q": "Quina frase descriu bé un col·lectiu?",
+  "o": [
+   "«Troben molts pisos que no els lloguen»",
+   "«Són persones amb poca tolerància a la frustració i als canvis»",
+   "«Són molt tancats»",
+   "«No volen integrar-se»"
+  ],
+  "per": "Descriu una situació i un obstacle de fora, i no una manera de ser.",
+  "on": "dossier-que-es-un-sector-dintervencio"
+ },
+ {
+  "id": "56.14",
+  "part": "Què és un sector",
+  "t": "tria",
+  "q": "Què fa l'article 7 de la Llei 12/2007?",
+  "o": [
+   "Una llista de situacions",
+   "Una classificació de les persones per graus de risc",
+   "Una llista d'entitats",
+   "Un barem d'ingressos"
+  ],
+  "per": "Setze situacions, de la a a la p. Se'n pot tenir més d'una.",
+  "on": "dossier-que-es-un-sector-dintervencio"
+ },
+ {
+  "id": "56.15",
+  "part": "Què és un sector",
+  "t": "ordre",
+  "q": "Ordena les quatre primeres preguntes per caracteritzar un col·lectiu.",
+  "o": [
+   "Quina situació comparteixen",
+   "Quants són i d'on surt la dada",
+   "Quins obstacles troben a fora",
+   "Quin suport tenen i quin els falta"
+  ],
+  "per": "Després venen què hi aporten i quin dret i servei hi ha.",
+  "on": "com-es-caracteritza-un-collectiu-sis-preguntes"
+ },
+ {
+  "id": "56.16",
+  "part": "Els sectors",
+  "t": "tria",
+  "q": "Un noi nascut a Vic, de pares marroquins, és immigrant?",
+  "o": [
+   "No, perquè no ha migrat",
+   "Sí, fins que tingui la nacionalitat",
+   "Sí, perquè ho són els seus pares i comparteix la seva cultura",
+   "Només si parla àrab a casa"
+  ],
+  "per": "Estranger, nascut a l'estranger i migrat no són sinònims.",
+  "on": "persones-migrades"
+ },
+ {
+  "id": "56.17",
+  "part": "Els sectors",
+  "t": "tria",
+  "q": "Des de quan es té dret al servei de primera acollida, a Catalunya?",
+  "o": [
+   "Des de l'empadronament",
+   "Des que s'obté el permís de treball",
+   "Als dos anys de residència legal i continuada",
+   "Quan s'aprova un nivell bàsic de català"
+  ],
+  "per": "Llei 10/2010, article 7.4. L'ajuntament n'ha d'informar en empadronar (14.4).",
+  "on": "persones-migrades"
+ },
+ {
+  "id": "56.18",
+  "part": "Els sectors",
+  "t": "tria",
+  "q": "Una persona sorda ve al servei. Què ajuda?",
+  "o": [
+   "Preguntar-li com prefereix comunicar-se",
+   "Parlar molt més fort i a prop de l'orella",
+   "Donar per fet que signa",
+   "Parlar amb qui l'acompanya"
+  ],
+  "per": "No tothom que és sord signa. De cara, amb bona llum i sense cridar.",
+  "on": "discapacitat-física-i-sensorial"
+ },
+ {
+  "id": "56.19",
+  "part": "Els sectors",
+  "t": "tria",
+  "q": "Què diu la Llei 20/1985 sobre les dependències?",
+  "o": [
+   "Que són una malaltia comuna i que no s'ha d'etiquetar",
+   "Que el tractament és obligatori quan ho demana la família",
+   "Que només es poden tractar en règim d'ingrés",
+   "Que l'alcohol queda fora de la llei"
+  ],
+  "per": "Articles 8.b, 9.2 i 20.2. L'assistència és voluntària, tret de resolucions judicials.",
+  "on": "addiccions"
+ },
+ {
+  "id": "56.20",
+  "part": "Els sectors",
+  "t": "num",
+  "q": "De les persones que van sortir de la presó el 2015, quin percentatge hi havia tornat en cinc anys?",
+  "r": 21.1,
+  "tol": 1,
+  "u": "%",
+  "per": "Gairebé vuit de cada deu, no (CEJFE).",
+  "on": "presó-i-sortida"
+ },
+ {
+  "id": "56.21",
+  "part": "Els sectors",
+  "t": "tria",
+  "q": "Què ha de fer un TIS davant d'un indici de tràfic de persones?",
+  "o": [
+   "Comunicar-ho i protegir la persona",
+   "Fer algunes preguntes per comprovar si és veritat abans de dir-ho",
+   "Trucar a la persona que l'acompanya",
+   "Esperar que ella ho denunciï"
+  ],
+  "per": "No investiga. Equip, serveis especialitzats i Mossos.",
+  "on": "prostitució-i-tràfic-de-persones"
+ },
+ {
+  "id": "56.22",
+  "part": "Tècniques i normes",
+  "t": "tria",
+  "q": "Què fa diferent un grup d'ajuda mútua d'una teràpia de grup?",
+  "o": [
+   "Que l'ajuda ve d'iguals",
+   "Que només hi van persones amb el mateix diagnòstic mèdic",
+   "Que no té cap norma",
+   "Que és més llarg"
+  ],
+  "per": "El professional l'engega i se'n va retirant.",
+  "on": "el-grup-dajuda-mútua-pas-a-pas"
+ },
+ {
+  "id": "56.23",
+  "part": "Tècniques i normes",
+  "t": "tria",
+  "q": "Què n'han trobat els dotze estudis revisats per Pistrang (2008)?",
+  "o": [
+   "Resultats prometedors, i cap dany",
+   "Que curen millor que qualsevol professional",
+   "Que en la majoria de casos fan empitjorar",
+   "Que només funcionen amb persones joves"
+  ],
+  "per": "Cinc dels dotze no hi van veure diferències. És honest dir-ho.",
+  "on": "el-grup-dajuda-mútua-pas-a-pas"
+ },
+ {
+  "id": "56.24",
+  "part": "Tècniques i normes",
+  "t": "num",
+  "q": "A l'estudi alemany de mentoria hi havia 446 participants. Quants es van arribar a aparellar?",
+  "r": 85,
+  "tol": 5,
+  "u": "persones",
+  "per": "Va millorar la connexió social en les parelles més intenses. En feina, cap efecte clar al cap d'un any.",
+  "on": "la-mentoria-social"
+ },
+ {
+  "id": "56.25",
+  "part": "Tècniques i normes",
+  "t": "tria",
+  "q": "Què és la victimització secundària, a la Llei 19/2020?",
+  "o": [
+   "El mal que hi afegeixen els mateixos serveis",
+   "El segon delicte que comet la mateixa persona agressora",
+   "La discriminació dels familiars",
+   "Una denúncia que s'arxiva"
+  ],
+  "per": "Per dèficits, duplicitats o fragmentacions (art. 4.c').",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "56.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Què diu la Souad sobre el grup de dones?",
+  "o": [
+   "Que no, perquè el que li falta és temps",
+   "Que sí, si algú li guarda els nens",
+   "Que s'hi apuntarà quan camini millor",
+   "Que preferiria un grup mixt i més a prop de casa"
+  ],
+  "per": "Ja té amigues. Ningú no li havia preguntat quin suport li faltava.",
+  "on": "dossier-cas-practic-breu-la-souad-i-les-onze-cit"
+ },
+ {
+  "id": "56.27",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A Puigmoreta les entitats tenen «les portes obertes». Per què no n'hi ha prou?",
+  "o": [
+   "Perquè entrar sol on tothom es coneix costa",
+   "Perquè les entitats menteixen quan ho diuen",
+   "Perquè la gent nova no té cap interès a participar en la ciutat",
+   "Perquè les quotes són il·legals"
+  ],
+  "per": "Falta algú que digui «vine amb mi»: un vincle que faci pont.",
+  "on": "un-cas-resolt-en-esquema-puigmoreta"
+ },
+ {
+  "id": "56.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Quin mòdul és el parany del cas de Puigmoreta?",
+  "o": [
+   "Mediació comunitària, que és de la 625",
+   "Context de la intervenció social, que és de la 625",
+   "Metodologia de la intervenció social",
+   "Desenvolupament comunitari, perquè és d'un altre cicle"
+  ],
+  "per": "La SA va al 0337, RA4. No hi ha cap conflicte per mediar.",
+  "on": "situació-daprenentatge-de-qui-parlem"
+ }
+]
