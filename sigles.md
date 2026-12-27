@@ -1,6 +1,6 @@
 # Full de sigles i tècniques
 
-*On és cada truc per recordar i cada tècnica, als 36 temes. Dues cares.*
+*On és cada truc per recordar i cada tècnica, als 37 temes. Dues cares.*
 
 ::: {custom-style="Clau"}
 **★ No les aprenguis totes.** A l'oral pots mirar els papers. Al pràctic, no. Aquestes **vuit** són les que serveixen en més supòsits. La resta, només per al seu tema. I al tribunal es diu **la idea**, no la sigla: gairebé totes són nostres i ningú més no les coneix.
@@ -63,8 +63,8 @@
 
 | Si el cas és de… | Tècniques que tens pas a pas |
 |------------------------|-------------------------------------------------------------------------|
-| **Una persona o una casa** | Tres cercles i entrevista d'ocupabilitat (tema 67) · primera trobada (tema 1) · entrevista en embut (tema 57) · visita, genograma i ecomapa (tema 64) · mapa de la xarxa (tema 9) · com es fa una pregunta (tema 59) |
-| **Un grup** | Phillips 6/6, conversa a tres, revisió de deu minuts i sociograma (tema 6) · dilema i cercle restauratiu (tema 9) · trencaclosques (tema 13) · deliberació ètica (tema 14) · grup d'ajuda mútua (tema 56) |
+| **Una persona o una casa** | Mapa dels papers (tema 10) · tres cercles i entrevista d'ocupabilitat (tema 67) · primera trobada (tema 1) · entrevista en embut (tema 57) · visita, genograma i ecomapa (tema 64) · mapa de la xarxa (tema 9) · com es fa una pregunta (tema 59) |
+| **Un grup** | Trucar a qui ha faltat dues vegades (tema 10) · Phillips 6/6, conversa a tres, revisió de deu minuts i sociograma (tema 6) · dilema i cercle restauratiu (tema 9) · trencaclosques (tema 13) · deliberació ètica (tema 14) · grup d'ajuda mútua (tema 56) |
 | **Autonomia i conducta** | Encadenament, habilitats socials en sis passos i registre ABC (tema 65) · reforç, contracte i extinció (tema 66) · conversa del canvi en cinc frases (tema 12) · full del lloc de treball, acompanyar l'entrada a una feina i conversa de «plego» (tema 67) |
 | **Infants de 0 a 6 anys** | Cura en quatre gestos (tema 41) · conflicte en cinc frases (tema 42) · comiat i familiarització (tema 47) · acompanyar una emoció, conte amb parada (tema 48) · full de quatre preguntes i entrar en un joc (tema 51) · reparar en quatre passos i les frases d'un matí (tema 49) |
 | **Famílies** | Sessió de grup de 90 minuts (tema 13) · sessió familiar i contracte (tema 64) · tres respostes a una petició (tema 41) |

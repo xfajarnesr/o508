@@ -1,0 +1,380 @@
+[
+ {
+  "id": "10.1",
+  "part": "Models de desenvolupament",
+  "t": "tria",
+  "q": "Quina autora parla del rellotge social?",
+  "o": [
+   "Bernice Neugarten",
+   "Marie Jahoda",
+   "Elaine Wethington",
+   "Laura Carstensen"
+  ],
+  "per": "Fer les coses a l'hora o tard, segons el que s'espera a cada època. I el rellotge canvia.",
+  "on": "els-models-un-al-costat-de-laltre"
+ },
+ {
+  "id": "10.2",
+  "part": "Models de desenvolupament",
+  "t": "tria",
+  "q": "Segons Erikson, quina és la tasca de l'adultesa mitjana?",
+  "o": [
+   "Generativitat o estancament",
+   "Intimitat o aïllament",
+   "Identitat o confusió de papers",
+   "Integritat o desesperança"
+  ],
+  "per": "Deixar alguna cosa als altres. La intimitat és la tasca anterior.",
+  "on": "els-models-un-al-costat-de-laltre"
+ },
+ {
+  "id": "10.3",
+  "part": "Models de desenvolupament",
+  "t": "tria",
+  "q": "Quin límit té el model de Havighurst?",
+  "o": [
+   "Les seves tasques semblen deures obligatoris",
+   "Només estudia persones de més de 65 anys",
+   "Nega que hi hagi canvis després dels 18",
+   "No parla ni de feina ni de parella"
+  ],
+  "per": "Descriu què s'esperava als Estats Units de mitjan segle XX. Serveix per preguntar, no per avaluar.",
+  "on": "els-models-un-al-costat-de-laltre"
+ },
+ {
+  "id": "10.4",
+  "part": "Models de desenvolupament",
+  "t": "num",
+  "q": "Quina era l'edat mitjana de les mares al primer fill, a Catalunya, el 2025?",
+  "r": 31.8,
+  "tol": 0.2,
+  "u": "anys",
+  "per": "El 2013 eren 30,4 (Idescat).",
+  "on": "el-rellotge-social-sha-mogut"
+ },
+ {
+  "id": "10.5",
+  "part": "Models de desenvolupament",
+  "t": "tria",
+  "q": "Enviudar als trenta-vuit anys és un esdeveniment…",
+  "o": [
+   "que no toca per edat",
+   "esperat per edat",
+   "de l'època",
+   "propi de la maduresa"
+  ],
+  "per": "Baltes en distingeix tres menes. Aquests solen fer més mal perquè no hi ha companys de promoció.",
+  "on": "el-rellotge-social-sha-mogut"
+ },
+ {
+  "id": "10.6",
+  "part": "Intel·ligència i personalitat",
+  "t": "ordre",
+  "q": "Ordena aquestes capacitats segons l'edat del seu cim, de la més primerenca a la més tardana.",
+  "o": [
+   "Velocitat",
+   "Memòria visual curta",
+   "Llegir les emocions dels altres"
+  ],
+  "per": "No hi ha un sol cim: n'hi ha a l'institut, cap als trenta i entre els quaranta i els cinquanta (Hartshorne i Germine, 2015).",
+  "on": "dossier-les-habilitats-intellectuals"
+ },
+ {
+  "id": "10.7",
+  "part": "Intel·ligència i personalitat",
+  "t": "tria",
+  "q": "Què és la intel·ligència cristal·litzada?",
+  "o": [
+   "El que se sap i s'ha practicat",
+   "Resoldre de pressa una cosa nova",
+   "Acceptar més d'una resposta bona",
+   "Regular les pròpies emocions"
+  ],
+  "per": "La fluida és la rapidesa amb coses noves, i baixa abans. L'opció de més d'una resposta és el pensament postformal.",
+  "on": "dossier-les-habilitats-intellectuals"
+ },
+ {
+  "id": "10.8",
+  "part": "Intel·ligència i personalitat",
+  "t": "tria",
+  "q": "Una alumna de 52 anys diu «ja no tinc cap per a això». Què hi ajuda més?",
+  "o": [
+   "Més temps i una tasca que li surti bé avui",
+   "Dir-li que és clar que pot, i que només cal que s'hi esforci",
+   "Posar-la al grup dels més joves",
+   "Un informe sobre la seva memòria"
+  ],
+  "per": "Sol ser cansament, vergonya o anys sense practicar, i no una dada sobre el cap.",
+  "on": "aprendre-de-gran"
+ },
+ {
+  "id": "10.9",
+  "part": "Intel·ligència i personalitat",
+  "t": "tria",
+  "q": "Què diu la metaanàlisi de Bleidorn (2022) sobre la personalitat adulta?",
+  "o": [
+   "De mitjana es guanya estabilitat emocional",
+   "Queda fixada del tot als 25 anys",
+   "Canvia de cop cap als 40 anys",
+   "Es torna més inestable amb l'edat"
+  ],
+  "per": "L'ordre entre persones es manté, i el conjunt es mou.",
+  "on": "estabilitat-i-canvi"
+ },
+ {
+  "id": "10.10",
+  "part": "Intel·ligència i personalitat",
+  "t": "num",
+  "q": "Quin percentatge de persones enquestades als Estats Units deia haver tingut una crisi de la meitat de la vida?",
+  "r": 26,
+  "tol": 1,
+  "u": "%",
+  "per": "I més de la meitat explicava un fet estressant concret, no l'edat (Wethington, 2000).",
+  "on": "la-crisi-de-la-meitat-de-la-vida"
+ },
+ {
+  "id": "10.11",
+  "part": "Factors psicosocials",
+  "t": "tria",
+  "q": "Què s'escriu a la columna del relleu, al mapa dels papers?",
+  "o": [
+   "Qui ho faria si jo no hi fos",
+   "Quantes hores hi dedico",
+   "Si és un paper que he triat",
+   "Quin paper vull recuperar"
+  ],
+  "per": "Els buits d'aquesta columna són la informació més valuosa.",
+  "on": "una-tècnica-el-mapa-dels-papers"
+ },
+ {
+  "id": "10.12",
+  "part": "Factors psicosocials",
+  "t": "ordre",
+  "q": "Ordena els passos del mapa dels papers.",
+  "o": [
+   "Escriure els papers",
+   "Posar-hi hores",
+   "Marcar triats i repartibles",
+   "Anotar el relleu",
+   "Prendre dues decisions petites"
+  ],
+  "per": "Un paper per alleugerir i un per recuperar, amb dia i amb qui.",
+  "on": "una-tècnica-el-mapa-dels-papers"
+ },
+ {
+  "id": "10.13",
+  "part": "Factors psicosocials",
+  "t": "tria",
+  "q": "Fent el mapa, una dona explica que la parella li controla els horaris. Què fas?",
+  "o": [
+   "Deixo el full i activo el circuit de violència",
+   "Acabo el mapa i en tornem a parlar la setmana vinent",
+   "Proposo una sessió conjunta amb la parella",
+   "Ho poso com a paper per alleugerir"
+  ],
+  "per": "Primer, la seguretat. La mediació queda exclosa quan hi ha violència.",
+  "on": "una-tècnica-el-mapa-dels-papers"
+ },
+ {
+  "id": "10.14",
+  "part": "Factors psicosocials",
+  "t": "tria",
+  "q": "Segons l'estudi de la Cambra de Barcelona i Suara (2024), quina part de la generació sandvitx són dones?",
+  "o": [
+   "El 66 %",
+   "El 37 %",
+   "El 50 %",
+   "El 91 %"
+  ],
+  "per": "Gairebé 60.000 fills i filles de 45 a 64 anys cuiden pares grans amb dependència.",
+  "on": "papers-que-se-sumen-i-que-xoquen"
+ },
+ {
+  "id": "10.15",
+  "part": "Amistat, parella i fills",
+  "t": "num",
+  "q": "Aproximadament, quantes hores junts calen per passar de conegut a amic ocasional, segons Hall?",
+  "r": 50,
+  "tol": 10,
+  "u": "hores",
+  "per": "Unes 90 per dir-ne amic i més de 200 per a una amistat íntima.",
+  "on": "lamistat"
+ },
+ {
+  "id": "10.16",
+  "part": "Amistat, parella i fills",
+  "t": "tria",
+  "q": "Què passa amb la xarxa d'una persona durant l'edat adulta, de mitjana?",
+  "o": [
+   "Minven les amistats i la família es manté",
+   "Minva la família i les amistats creixen",
+   "Totes dues creixen fins a la jubilació",
+   "No canvia fins als setanta anys"
+  ],
+  "per": "277 estudis i 177.635 persones (Wrzus i altres, 2013).",
+  "on": "lamistat"
+ },
+ {
+  "id": "10.17",
+  "part": "Amistat, parella i fills",
+  "t": "tria",
+  "q": "Què diu el Codi civil de Catalunya sobre la feina de casa dins del matrimoni?",
+  "o": [
+   "Que s'ha de compartir",
+   "Que es pacta davant de notari",
+   "Que correspon a qui no té una feina pagada",
+   "No en diu res"
+  ],
+  "per": "Article 231-2.2: mateixos drets i deures, i responsabilitats domèstiques compartides.",
+  "on": "el-matrimoni-i-la-parella"
+ },
+ {
+  "id": "10.18",
+  "part": "Amistat, parella i fills",
+  "t": "tria",
+  "q": "Què NO és feina d'un TIS quan una parella amb fills se separa?",
+  "o": [
+   "Recomanar quina custòdia convé",
+   "Fer un calendari que l'infant entengui",
+   "Ajudar que l'escola informi tots dos",
+   "Vetllar perquè els avis no quedin fora"
+  ],
+  "per": "Tampoc fa la mediació de la Llei 15/2009, que demana titulació específica.",
+  "on": "el-divorci"
+ },
+ {
+  "id": "10.19",
+  "part": "Amistat, parella i fills",
+  "t": "num",
+  "q": "El 2025, quin percentatge dels divorcis de parelles de diferent sexe amb fills menors va acabar en custòdia compartida?",
+  "r": 63.2,
+  "tol": 1.5,
+  "u": "%",
+  "per": "El 33,8 % va ser custòdia de la mare (Idescat).",
+  "on": "el-divorci"
+ },
+ {
+  "id": "10.20",
+  "part": "Amistat, parella i fills",
+  "t": "tria",
+  "q": "Què se sap de la satisfacció de parella després del primer fill?",
+  "o": [
+   "Baixa el primer any, i menys el segon",
+   "Puja el primer any i després baixa",
+   "No canvia si el fill era desitjat",
+   "Baixa només en les mares"
+  ],
+  "per": "49 estudis (Bogdan i altres, 2022). Les parelles sense fills també baixen, però menys.",
+  "on": "què-passa-el-primer-any"
+ },
+ {
+  "id": "10.21",
+  "part": "Treball, atur i normes",
+  "t": "num",
+  "q": "Segons Paul i Moser (2009), quin percentatge de persones aturades tenia problemes psicològics?",
+  "r": 34,
+  "tol": 1,
+  "u": "%",
+  "per": "Entre les ocupades, el 16 %. Els seguiments indiquen que l'atur en causa.",
+  "on": "el-que-fa-latur"
+ },
+ {
+  "id": "10.22",
+  "part": "Treball, atur i normes",
+  "t": "tria",
+  "q": "Com s'han de fer servir les fases de l'atur?",
+  "o": [
+   "Per escoltar, no per predir",
+   "Per decidir qui rep l'ajuda",
+   "Per posar una data al dol",
+   "Per avaluar si algú vol treballar"
+  ],
+  "per": "Venen d'estudis dels anys trenta, i no tothom hi passa ni en aquest ordre.",
+  "on": "el-que-fa-latur"
+ },
+ {
+  "id": "10.23",
+  "part": "Treball, atur i normes",
+  "t": "tria",
+  "q": "Una treballadora demana adaptar la jornada per cuidar el pare (ET, art. 34.8). L'empresa no contesta en 15 dies. Què passa?",
+  "o": [
+   "S'entén concedida",
+   "S'entén denegada",
+   "Ha de tornar-ho a demanar",
+   "Decideix el conveni"
+  ],
+  "per": "Redacció del RDL 42/2026, vigent des del 26 de novembre de 2026.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "10.24",
+  "part": "Treball, atur i normes",
+  "t": "tria",
+  "q": "Què ha de dir un pla de parentalitat?",
+  "o": [
+   "Qui fa què cada dia i com es decideix",
+   "Quin progenitor té la culpa",
+   "El règim econòmic i el repartiment dels béns",
+   "Les notes escolars mínimes"
+  ],
+  "per": "Codi civil, art. 233-9: on viuran, tasques, canvis, comunicació, vacances i decisions.",
+  "on": "el-divorci"
+ },
+ {
+  "id": "10.25",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A l'espai de criança, sis persones deixen d'anar-hi perquè ja són amigues. Com s'ha d'avaluar?",
+  "o": [
+   "Com un objectiu aconseguit",
+   "Com una caiguda del 60 %",
+   "Com un abandonament del grup",
+   "Com una dada que no s'anota"
+  ],
+  "per": "I cal mirar una per una les que no han fet cap vincle, perquè la mitjana les amaga.",
+  "on": "dossier-cas-practic-breu-el-grup-que-es-buida"
+ },
+ {
+  "id": "10.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A El Molinet, què s'ha de fer abans de dissenyar res?",
+  "o": [
+   "Trucar a persones que van plegar",
+   "Preparar un taller de motivació al gener",
+   "Afegir una hora de classe diària",
+   "Canviar el professorat de tarda"
+  ],
+  "per": "L'enunciat diu que no se sap per què pleguen. La motivació, al setembre, ja hi era.",
+  "on": "un-cas-resolt-en-esquema-el-molinet"
+ },
+ {
+  "id": "10.27",
+  "part": "Cas, supòsit i aula",
+  "t": "ordre",
+  "q": "Ordena la trucada a qui ha faltat dues vegades.",
+  "o": [
+   "Dir qui ets i per a què truques",
+   "Preguntar com va i callar",
+   "Separar classes, horari i casa",
+   "Oferir una sola cosa",
+   "Deixar la porta oberta amb data"
+  ],
+  "per": "Qui observa compta els segons de silenci que aguanta qui truca.",
+  "on": "un-cas-resolt-en-esquema-el-molinet"
+ },
+ {
+  "id": "10.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "On es pot ubicar la situació d'aprenentatge «Només hi cap un nom»?",
+  "o": [
+   "0337, RA1",
+   "0338, RA2",
+   "0344, RA5",
+   "0018, RA1"
+  ],
+  "per": "El CA 1.1 parla del desenvolupament evolutiu de l'ésser humà. El 0338 és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
