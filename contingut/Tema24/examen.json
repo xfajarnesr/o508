@@ -1,0 +1,389 @@
+[
+ {
+  "id": "24.1",
+  "part": "Animació cultural",
+  "t": "tria",
+  "q": "Quins són els quatre llocs de l'escenari?",
+  "o": [
+   "A dalt, a baix, al darrere i a fora",
+   "Escenari, platea, camerinos i taquilla",
+   "Artista, públic, tècnic de so i regidor de cultura",
+   "Primera fila, última fila, llotja i galliner"
+  ],
+  "per": "Qui crea, qui mira, qui organitza i qui no hi és. És una elaboració pròpia.",
+  "on": "els-quatre-llocs-de-lescenari"
+ },
+ {
+  "id": "24.2",
+  "part": "Animació cultural",
+  "t": "tria",
+  "q": "Segons l'Enquesta de participació cultural 2025, quin és el motiu més citat per no anar a les arts escèniques?",
+  "o": [
+   "La manca d'interès per l'activitat",
+   "El preu",
+   "La falta de transport públic al vespre",
+   "No tenir amb qui anar-hi"
+  ],
+  "per": "El 40,1 %. La manca de temps, el 34 %.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "24.3",
+  "part": "Animació cultural",
+  "t": "tria",
+  "q": "Què afegeix l'article 22 de l'Estatut al dret d'accedir a la cultura?",
+  "o": [
+   "Desenvolupar les capacitats creatives",
+   "Rebre una quantitat de diners cada any per a entrades i llibres",
+   "Entrar gratis a tots els museus",
+   "Tenir un teatre a cada municipi"
+  ],
+  "per": "Mirar i fer. Per això l'Estatut serveix per justificar també la creació.",
+  "on": "de-quina-cultura-parlem"
+ },
+ {
+  "id": "24.4",
+  "part": "Animació cultural",
+  "t": "tria",
+  "q": "Com defineix la Llei 2/1993, article 7, la dinamització sociocultural?",
+  "o": [
+   "Com a foment de cultura no professional i sense lucre",
+   "Com la programació estable de companyies professionals als teatres",
+   "Com la conservació de monuments i arxius",
+   "Com l'ensenyament reglat de música i dansa"
+  ],
+  "per": "Feta per grups o entitats, per crear i difondre cultura amb la màxima participació.",
+  "on": "animació-sociocultural-cultural-i-gestió"
+ },
+ {
+  "id": "24.5",
+  "part": "Animació cultural",
+  "t": "tria",
+  "q": "Què es pot dir de l'estudi de Fancourt i Steptoe (2019)?",
+  "o": [
+   "Que anar sovint a actes culturals va amb menys mortalitat",
+   "Que els museus allarguen la vida de tothom que hi va",
+   "Que el teatre cura la depressió en persones grans",
+   "Que la música funciona més bé que l'exercici físic"
+  ],
+  "per": "Un 31 % menys de risc. És una relació, i els autors avisen que no es pot parlar de causa.",
+  "on": "què-sabem-que-fa-la-cultura-i-què-no"
+ },
+ {
+  "id": "24.6",
+  "part": "Tres models",
+  "t": "tria",
+  "q": "Una biblioteca porta llibres en lletra gran a la residència. Quin model és?",
+  "o": [
+   "Democratització",
+   "Difusió",
+   "Democràcia cultural",
+   "Patrimonialista"
+  ],
+  "per": "Treu una barrera perquè hi arribi més gent. Si les residents trien i fan la programació, ja seria democràcia cultural.",
+  "on": "dossier-difusio-democratitzacio-i-democracia-cul"
+ },
+ {
+  "id": "24.7",
+  "part": "Tres models",
+  "t": "tria",
+  "q": "Quin és el risc propi de la democràcia cultural?",
+  "o": [
+   "Que decideixi sempre el mateix grup",
+   "Que hi vingui massa públic de fora",
+   "Que les obres siguin massa difícils d'entendre per a la majoria",
+   "Que l'entrada surti cara"
+  ],
+  "per": "El de la difusió és que hi vagin sempre els mateixos, i el de la democratització, decidir per ells.",
+  "on": "dossier-difusio-democratitzacio-i-democracia-cul"
+ },
+ {
+  "id": "24.8",
+  "part": "Tres models",
+  "t": "num",
+  "q": "Amb els museus britànics gratuïts, la població que n'havia visitat algun va pujar del 35 al…",
+  "r": 45,
+  "tol": 0,
+  "u": "%",
+  "per": "Però en els oficis no qualificats i les persones sense feina, només del 23 al 25 % (MORI, 2003).",
+  "on": "dossier-difusio-democratitzacio-i-democracia-cul"
+ },
+ {
+  "id": "24.9",
+  "part": "Tres models",
+  "t": "tria",
+  "q": "Què és el capital cultural, per a Bourdieu?",
+  "o": [
+   "Els coneixements i hàbits que fan sentir que allò és per a tu",
+   "Els diners que cada família gasta en cultura durant l'any",
+   "El conjunt d'equipaments d'una ciutat",
+   "El valor econòmic de les obres d'un museu"
+  ],
+  "per": "Explica per què una porta oberta es pot veure tancada.",
+  "on": "dossier-difusio-democratitzacio-i-democracia-cul"
+ },
+ {
+  "id": "24.10",
+  "part": "Tres models",
+  "t": "ordre",
+  "q": "Ordena els models tal com van aparèixer.",
+  "o": [
+   "Patrimonialista",
+   "Difusió",
+   "Democratització",
+   "Democràcia cultural"
+  ],
+  "per": "És un ordre en el temps. No és una escala de pitjor a millor.",
+  "on": "dossier-difusio-democratitzacio-i-democracia-cul"
+ },
+ {
+  "id": "24.11",
+  "part": "Estratègies i gestió",
+  "t": "ordre",
+  "q": "Ordena les cinc estratègies, de menys a més protagonisme de la gent.",
+  "o": [
+   "Informar",
+   "Acostar",
+   "Formar",
+   "Crear",
+   "Cedir"
+  ],
+  "per": "Es tria segons quina porta és tancada.",
+  "on": "dossier-estrategies-dintervencio"
+ },
+ {
+  "id": "24.12",
+  "part": "Estratègies i gestió",
+  "t": "tria",
+  "q": "Un grup de joves en sap, però no té on actuar. Quina estratègia toca?",
+  "o": [
+   "Crear, amb una ocasió per actuar",
+   "Informar",
+   "Formar, amb un taller de més hores",
+   "Acostar"
+  ],
+  "per": "Saben fer-ho i no tenen ocasió. Un taller seria repetir el que ja saben.",
+  "on": "dossier-estrategies-dintervencio"
+ },
+ {
+  "id": "24.13",
+  "part": "Estratègies i gestió",
+  "t": "ordre",
+  "q": "Ordena els cinc moments de la cadena cultural.",
+  "o": [
+   "Creació",
+   "Producció",
+   "Distribució",
+   "Exhibició",
+   "Conservació i memòria"
+  ],
+  "per": "El tercer és el més oblidat als municipis petits: s'assaja un any per actuar una nit.",
+  "on": "la-cadena-cultural"
+ },
+ {
+  "id": "24.14",
+  "part": "Estratègies i gestió",
+  "t": "tria",
+  "q": "Amb quin públic sol servir de poc abaixar el preu?",
+  "o": [
+   "Amb els no públics",
+   "Amb els habituals",
+   "Amb els ocasionals",
+   "Amb els potencials que viuen lluny o que tenen pocs diners"
+  ],
+  "per": "No ho senten seu. Cal partir del que ja fan.",
+  "on": "els-públics"
+ },
+ {
+  "id": "24.15",
+  "part": "Àmbits i projectes",
+  "t": "tria",
+  "q": "Què distingeix la biblioteca com a primera porta d'un projecte?",
+  "o": [
+   "Que és gratuïta, propera i no demana saber-ne res",
+   "Que és l'únic equipament que pot fer activitats amb entitats",
+   "Que té més pressupost que cap altre",
+   "Que hi va la meitat de la gent cada setmana"
+  ],
+  "per": "456 equipaments, 23 milions de visites i gairebé 100.000 activitats el 2025.",
+  "on": "els-equipaments"
+ },
+ {
+  "id": "24.16",
+  "part": "Àmbits i projectes",
+  "t": "tria",
+  "q": "Quan es tria el format d'una activitat?",
+  "o": [
+   "Al final, després del canvi i les persones",
+   "Al principi, perquè el pressupost en depèn i cal reservar",
+   "Quan l'ajuntament ho decideix",
+   "Quan ja s'ha fet la difusió"
+  ],
+  "per": "Qui comença dient «fem un festival» ha contestat abans de saber la pregunta.",
+  "on": "metodologia-i-disseny"
+ },
+ {
+  "id": "24.17",
+  "part": "Àmbits i projectes",
+  "t": "tria",
+  "q": "Un cor assaja tot l'any i només canta una nit. Quin format hi encaixa?",
+  "o": [
+   "Un circuit entre pobles",
+   "Una exposició",
+   "Un concurs amb premi en metàl·lic",
+   "Una conferència"
+  ],
+  "per": "Fa que una obra es vegi més d'un cop. Demana transport i calendari comuns.",
+  "on": "models-de-projectes-dotze-formats"
+ },
+ {
+  "id": "24.18",
+  "part": "Àmbits i projectes",
+  "t": "ordre",
+  "q": "Ordena els passos de la visita dialogada.",
+  "o": [
+   "Mirar en silenci",
+   "Dir què s'hi veu",
+   "Buscar proves",
+   "Donar una dada",
+   "Fer-la seva",
+   "Tancar"
+  ],
+  "per": "Deu minuts, una sola peça. Per cada frase del guia, dues del grup.",
+  "on": "una-tècnica-pas-a-pas-la-visita-dialogada"
+ },
+ {
+  "id": "24.19",
+  "part": "Àmbits i projectes",
+  "t": "num",
+  "q": "Quantes dades dona el guia en una visita dialogada de deu minuts?",
+  "r": 1,
+  "tol": 0,
+  "u": "dada",
+  "per": "La que ajuda a mirar millor. La resta surt del grup.",
+  "on": "una-tècnica-pas-a-pas-la-visita-dialogada"
+ },
+ {
+  "id": "24.20",
+  "part": "Avaluació, recursos i normes",
+  "t": "tria",
+  "q": "Què pregunta un plafó de gomets a l'entrada?",
+  "o": [
+   "D'on vens i si és el primer cop",
+   "Quin és el teu origen i quina religió tens",
+   "Quant cobres i quants sou a casa",
+   "Què t'ha semblat l'acte, de l'1 al 10"
+  ],
+  "per": "Vint segons i anònim. L'origen, la salut i la religió no es pregunten a la porta.",
+  "on": "dossier-instruments-davaluacio"
+ },
+ {
+  "id": "24.21",
+  "part": "Avaluació, recursos i normes",
+  "t": "tria",
+  "q": "Un concert gratuït a la plaça necessita autorització de drets d'autor?",
+  "o": [
+   "Sí, perquè és comunicació pública",
+   "No, perquè no s'hi cobra entrada",
+   "Només si hi van més de 500 persones",
+   "No, si l'organitza una associació sense ànim de lucre"
+  ],
+  "per": "RDLeg 1/1996, article 20. El preu de l'entrada no hi té res a veure.",
+  "on": "drets"
+ },
+ {
+  "id": "24.22",
+  "part": "Avaluació, recursos i normes",
+  "t": "tria",
+  "q": "Qui és el protagonista a la Llei 19/2026, del patrimoni cultural immaterial?",
+  "o": [
+   "Les comunitats, grups i persones portadores",
+   "El consell assessor i els experts universitaris",
+   "Els museus nacionals i els arxius",
+   "Les empreses de turisme cultural"
+  ],
+  "per": "Articles 1 i 6. Són qui demana la inscripció a l'Inventari.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "24.23",
+  "part": "Avaluació, recursos i normes",
+  "t": "num",
+  "q": "A partir de quants habitants és obligatori el servei de biblioteca local?",
+  "r": 5000,
+  "tol": 0,
+  "u": "habitants",
+  "per": "Llei 4/1993, article 39.2. Els més petits reben suport de la comarca.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "24.24",
+  "part": "Avaluació, recursos i normes",
+  "t": "tria",
+  "q": "Què se sap de la llei de drets culturals, el novembre de 2026?",
+  "o": [
+   "Que és un projecte en termini d'esmenes",
+   "Que és vigent des de l'estiu de 2026",
+   "Que el Parlament l'ha rebutjada definitivament",
+   "Que ha quedat dins la Llei 19/2026"
+  ],
+  "per": "Es pot citar com a tendència. Cal comprovar-ho abans de la prova.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "24.25",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Què fa primer la Griselda quan veu que el concurs s'acaba?",
+  "o": [
+   "Parlar-ne amb en Baldiri, a casa seva",
+   "Apujar el premi per atraure més pintors",
+   "Portar la proposta de tancar-lo al ple",
+   "Publicar les dades de participació al web municipal"
+  ],
+  "per": "Abans de cap reunió. I tot i fer-ho bé, ell no va a la inauguració.",
+  "on": "dossier-cas-practic-breu-el-concurs-que-es-va-ac"
+ },
+ {
+  "id": "24.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A Miralpou, què es fa amb les festes majors d'agost el primer any?",
+  "o": [
+   "No es toquen, i es pregunta",
+   "Se'n fa una",
+   "Es passen a la tardor perquè hi vagin els excursionistes",
+   "Se'n canvia l'orquestra"
+  ],
+  "per": "Són de cada poble. La taula pot proposar intercanvis entre grups.",
+  "on": "un-cas-resolt-en-esquema-miralpou"
+ },
+ {
+  "id": "24.27",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Al juny, gairebé tothom és del poble on es fa el circuit. Què es decideix?",
+  "o": [
+   "Canviar hora i transport abans de seguir",
+   "Continuar igual, perquè les sales són plenes",
+   "Doblar el nombre de nits a la tardor",
+   "Fer-ho sempre al poble més gran de la vall"
+  ],
+  "per": "El circuit no circula. La decisió estava escrita des del principi.",
+  "on": "un-cas-resolt-en-esquema-miralpou"
+ },
+ {
+  "id": "24.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "On va la situació d'aprenentatge «Deu minuts davant d'una peça»?",
+  "o": [
+   "Al 1125, RA4 i RA8",
+   "Al 1123, Activitats d'oci i temps lliure",
+   "Al 1129, Informació juvenil",
+   "Al 1126, RA3, gestió econòmica de l'àrea turística"
+  ],
+  "per": "Patrimoni i equipaments, i avaluació. El 1123 i el 1129 no són de la 508.",
+  "on": "situació-daprenentatge-deu-minuts-davant-duna-peça"
+ }
+]
