@@ -1,0 +1,386 @@
+[
+ {
+  "id": "45.1",
+  "part": "Teories i processos",
+  "t": "tria",
+  "q": "Una nena de quatre anys diu que hi ha més suc al got alt. Quina lectura en fa el tema?",
+  "o": [
+   "Que té una idea, «més amunt és més», que cal posar a prova",
+   "Que s'equivoca, i que cal corregir-la de seguida perquè no s'hi acostumi",
+   "Que encara no té prou vocabulari per respondre bé",
+   "Que té un retard, perquè als quatre anys ja ho hauria de saber"
+  ],
+  "per": "No pensa menys, pensa d'una altra manera. La idea gairebé sempre funciona, i falla quan els gots no són iguals.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "45.2",
+  "part": "Teories i processos",
+  "t": "tria",
+  "q": "«El canvi ve de dins: l'infant reorganitza el que sap quan no li encaixa.» De quina família de teories és?",
+  "o": [
+   "Organicista, amb Piaget",
+   "Mecanicista, amb Skinner",
+   "Contextual, amb Vigotski",
+   "Mecanicista, amb Bandura"
+  ],
+  "per": "La mecanicista posa el canvi a fora, i la contextual, en la relació amb els altres.",
+  "on": "tres-mirades-sobre-el-mateix-got"
+ },
+ {
+  "id": "45.3",
+  "part": "Teories i processos",
+  "t": "tria",
+  "q": "Què són les funcions executives?",
+  "o": [
+   "Aguantar una idea, frenar l'impuls i canviar de regla",
+   "Recordar cares, percebre formes i reconèixer els objectes de cada dia",
+   "Sumar, restar i ordenar quantitats petites",
+   "Els reflexos amb què neix un nadó"
+  ],
+  "per": "Creixen molt entre els 3 i els 6 anys.",
+  "on": "què-passa-per-dins-tres-peces"
+ },
+ {
+  "id": "45.4",
+  "part": "Teories i processos",
+  "t": "tria",
+  "q": "Què se sap dels programes per entrenar les funcions executives de 3 a 6 anys?",
+  "o": [
+   "Milloren el que s'entrena, però no s'ha vist efecte en l'aprenentatge",
+   "Milloren sobretot la conducta a l'aula i les notes quan arriben a primària",
+   "No milloren res, ni tan sols les tasques que s'entrenen",
+   "Només funcionen si es fan amb ordinador"
+  ],
+  "per": "Efecte mitjà de 0,35 en 32 estudis (Scionti, 2020). Val més posar-les dins del joc de cada dia.",
+  "on": "què-passa-per-dins-tres-peces"
+ },
+ {
+  "id": "45.5",
+  "part": "Teories i processos",
+  "t": "num",
+  "q": "Segons els CDC, quants minuts com a màxim s'està atent la majoria dels infants de cinc anys en una activitat (el valor alt de l'interval)?",
+  "r": 10,
+  "tol": 0,
+  "u": "minuts",
+  "per": "Entre 5 i 10, sense comptar-hi pantalles. Una rotllana de mitja hora és massa.",
+  "on": "què-passa-per-dins-tres-peces"
+ },
+ {
+  "id": "45.6",
+  "part": "Teories i processos",
+  "t": "tria",
+  "q": "Quin ús de les intel·ligències múltiples és defensable davant del tribunal?",
+  "o": [
+   "Variar les propostes per a tothom",
+   "Fer un test i agrupar-los",
+   "Dir a cada família quina intel·ligència té el seu fill",
+   "Avaluar cada infant només en la que domina"
+  ],
+  "per": "Falten proves que siguin independents (Waterhouse, 2023). Classificar infants és el mateix error que els estils d'aprenentatge.",
+  "on": "la-intelligència-què-sen-pot-dir-i-què-no"
+ },
+ {
+  "id": "45.7",
+  "part": "Etapes i fites",
+  "t": "ordre",
+  "q": "Ordena aquestes conductes del primer any i mig, de la més primerenca a la més tardana.",
+  "o": [
+   "Xucla per reflex",
+   "Es torna a posar la mà a la boca",
+   "Mou el mòbil perquè soni",
+   "Aparta el coixí per agafar la pilota",
+   "Tira la cullera de maneres diferents"
+  ],
+  "per": "Reflex, propi cos, objectes, intenció i experiment.",
+  "on": "de-0-a-2-anys-pensar-tocant"
+ },
+ {
+  "id": "45.8",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Un nen de tretze mesos tira la cullera vint vegades. Què fa?",
+  "o": [
+   "Un experiment: prova variants i mira què passa",
+   "Una provocació: vol veure quan s'enfadarà l'adult",
+   "Un reflex que encara no ha perdut",
+   "Un joc simbòlic: fa veure que la cullera vola"
+  ],
+  "per": "És el cinquè pas del període sensoriomotor. Se li pot donar una cosa que es pugui llançar.",
+  "on": "de-0-a-2-anys-pensar-tocant"
+ },
+ {
+  "id": "45.9",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Quin és el gran canvi entre els 18 i els 24 mesos?",
+  "o": [
+   "Pot pensar en el que no té al davant",
+   "Entén que la quantitat no canvia si canvia la forma",
+   "Pot posar-se en el lloc dels altres",
+   "Raona amb regles generals"
+  ],
+  "per": "És la representació. D'aquí surten el joc de fer veure, la imitació diferida i el dibuix.",
+  "on": "dossier-etapes-caracteristiques-i-moments-mes-si"
+ },
+ {
+  "id": "45.10",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "«La taula és dolenta, m'ha pegat.» Com es diu?",
+  "o": [
+   "Animisme",
+   "Artificialisme",
+   "Realisme",
+   "Centració"
+  ],
+  "per": "Les coses tenen vida o intenció. L'artificialisme seria «qui va fer les muntanyes?».",
+  "on": "de-2-a-6-anys-pensar-amb-símbols"
+ },
+ {
+  "id": "45.11",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Què vol dir que un infant és «egocèntric», per a Piaget?",
+  "o": [
+   "Que li costa sortir del seu punt de vista",
+   "Que és egoista i no vol compartir",
+   "Que necessita ser el centre de l'atenció",
+   "Que té una autoestima massa alta per a la seva edat"
+  ],
+  "per": "No és un defecte de caràcter. A quatre anys, la majoria consola un company que plora.",
+  "on": "de-2-a-6-anys-pensar-amb-símbols"
+ },
+ {
+  "id": "45.12",
+  "part": "Etapes i fites",
+  "t": "num",
+  "q": "A l'estudi de l'ós entremaliat, quin percentatge deia que n'hi havia igual quan qui desmuntava la fila era l'ós?",
+  "r": 62,
+  "tol": 1,
+  "u": "%",
+  "per": "Amb l'adult, només el 16 %. El que demostren depèn de com preguntem.",
+  "on": "el-que-piaget-no-va-veure"
+ },
+ {
+  "id": "45.13",
+  "part": "Etapes i fites",
+  "t": "tria",
+  "q": "Una nena de tres anys sap que a la caixa de galetes hi ha llapis. Què és habitual que digui que pensarà un company que no l'ha oberta?",
+  "o": [
+   "«Llapis», perquè encara no entén les idees falses",
+   "«Galetes», perquè ja entén què pensen els altres",
+   "«No ho sé», perquè no sap què hi ha a dins",
+   "«Res», perquè la caixa és tancada"
+  ],
+  "per": "La teoria de la ment canvia durant els anys de parvulari (Wellman, 2001, 178 estudis).",
+  "on": "el-que-piaget-no-va-veure"
+ },
+ {
+  "id": "45.14",
+  "part": "Formar conceptes",
+  "t": "tria",
+  "q": "Un nen de tres anys recita fins a vint. Com es pot saber si entén què vol dir comptar?",
+  "o": [
+   "Dient-li «dona'm tres pinces»",
+   "Fent-lo recitar fins a trenta",
+   "Demanant-li que escrigui els nombres",
+   "Preguntant-li quants anys té"
+  ],
+  "per": "La cardinalitat arriba entre els tres i els quatre anys. Qui encara no hi és, n'agafa un grapat.",
+  "on": "recitar-no-és-comptar"
+ },
+ {
+  "id": "45.15",
+  "part": "Formar conceptes",
+  "t": "ordre",
+  "q": "Ordena com arriba el nombre.",
+  "o": [
+   "Més i menys, sense comptar",
+   "Recitar els nombres com una cançó",
+   "Entendre què vol dir «un»",
+   "Saber que l'últim nombre és quants n'hi ha"
+  ],
+  "per": "Recitar, cap als dos anys. «Un», cap als dos i mig. La cardinalitat, als tres o quatre.",
+  "on": "recitar-no-és-comptar"
+ },
+ {
+  "id": "45.16",
+  "part": "Formar conceptes",
+  "t": "tria",
+  "q": "Un nen parla sol mentre fa un trencaclosques. Què diria Vigotski?",
+  "o": [
+   "Que s'està guiant, i que no se l'ha de fer callar",
+   "Que és una mostra d'egocentrisme, i que convé corregir-la",
+   "Que se sent sol i necessita un company",
+   "Que encara no domina la llengua"
+  ],
+  "per": "És la parla privada. Més endavant es torna silenciosa.",
+  "on": "i-el-llenguatge"
+ },
+ {
+  "id": "45.17",
+  "part": "Estratègies i recursos",
+  "t": "ordre",
+  "q": "Ordena aquestes propostes per edat, de la més primerenca a la més tardana.",
+  "o": [
+   "Jocs de tapar la cara",
+   "Omplir i buidar caixes",
+   "Fer veure que es cuina",
+   "Un joc de taula amb dau"
+  ],
+  "per": "De 0 a 1 any, d'1 a 2, de 2 a 3 i de 3 a 6. Si costa, es torna a l'anterior sense problema.",
+  "on": "per-edats"
+ },
+ {
+  "id": "45.18",
+  "part": "Estratègies i recursos",
+  "t": "tria",
+  "q": "Quina pregunta fa pensar més?",
+  "o": [
+   "«Què passaria si hi poséssim més aigua?»",
+   "«De quin color és l'aigua?»",
+   "«Oi que l'aigua d'aquesta gerra està molt freda?»",
+   "«Com es diu, això?»"
+  ],
+  "per": "Les altres tenen una sola resposta. «Com ho saps?» i «ho provem?» també van bé.",
+  "on": "què-funciona-i-quant"
+ },
+ {
+  "id": "45.19",
+  "part": "Estratègies i recursos",
+  "t": "tria",
+  "q": "Què diu la recerca sobre el joc simbòlic?",
+  "o": [
+   "Que té valor, però no està provat que faci més intel·ligent",
+   "Que és el factor que més fa pujar la intel·ligència dels infants",
+   "Que és perjudicial si dura més de deu minuts",
+   "Que només serveix si el dirigeix l'adult"
+  ],
+  "per": "Lillard i altres (2013), més de 150 estudis. No cal exagerar per defensar-lo.",
+  "on": "què-funciona-i-quant"
+ },
+ {
+  "id": "45.20",
+  "part": "Estratègies i recursos",
+  "t": "tria",
+  "q": "Més hores de pantalla van amb menys llenguatge (Madigan, 2020). Què se'n pot dir?",
+  "o": [
+   "Que és una relació, i no una prova de causa",
+   "Que està demostrat que les pantalles causen el retard",
+   "Que els programes educatius són els que fan més mal",
+   "Que mirar-les amb un adult no canvia res"
+  ],
+  "per": "42 estudis. Els programes educatius i mirar-ho amb un adult hi van a favor.",
+  "on": "pantalles"
+ },
+ {
+  "id": "45.21",
+  "part": "Currículum i normes",
+  "t": "tria",
+  "q": "Com es diu l'eix 3 del Decret 21/2023?",
+  "o": [
+   "Un infant que descobreix l'entorn amb curiositat",
+   "Un infant que aprèn a pensar i a raonar",
+   "Un infant que desenvolupa la intel·ligència",
+   "Un infant que es prepara per a l'educació primària"
+  ],
+  "per": "Té tres competències: raonament matemàtic, pensament científic i món natural.",
+  "on": "on-surt-pensar-al-decret-212023"
+ },
+ {
+  "id": "45.22",
+  "part": "Currículum i normes",
+  "t": "tria",
+  "q": "Una família demana fitxes a I2. Quin argument del currículum hi va millor?",
+  "o": [
+   "Que l'assaig i error és un saber del primer cicle",
+   "Que les fitxes estan prohibides per la LOE",
+   "Que el currículum no comença fins als tres anys",
+   "Que els nombres no es poden dir abans d'I3"
+  ],
+  "per": "Decret 21/2023, eix 3. I llegir i escriure no es pot exigir per passar a primària (LOE, 14.5).",
+  "on": "on-surt-pensar-al-decret-212023"
+ },
+ {
+  "id": "45.23",
+  "part": "Currículum i normes",
+  "t": "tria",
+  "q": "Quina norma diu que a l'educació infantil s'ha d'assegurar la detecció precoç?",
+  "o": [
+   "La LEC, article 56.3",
+   "La LOE, article 77",
+   "El Decret 12/2008",
+   "El Reial decret 1630/2006"
+  ],
+  "per": "El 56.1 hi afegeix prevenir i compensar desigualtats. El Decret 12/2008 és de Castella i Lleó.",
+  "on": "la-resta-de-normes"
+ },
+ {
+  "id": "45.24",
+  "part": "Dificultats, cas i pràctic",
+  "t": "tria",
+  "q": "Un infant d'I3 va més a poc a poc que el grup. Per on es comença?",
+  "o": [
+   "Per saber si hi sent, hi veu i dorm bé",
+   "Per demanar un diagnòstic de discapacitat intel·lectual",
+   "Per posar-li fitxes de reforç a casa",
+   "Per proposar que repeteixi I3"
+  ],
+  "per": "Després, la llengua, què ha viscut i si la proposta és adequada.",
+  "on": "abans-de-pensar-en-el-cap-mira-la-resta"
+ },
+ {
+  "id": "45.25",
+  "part": "Dificultats, cas i pràctic",
+  "t": "num",
+  "q": "Quin percentatge de l'alumnat identificat amb altes capacitats a Catalunya són nenes (curs 2025-2026)?",
+  "r": 34,
+  "tol": 1,
+  "u": "%",
+  "per": "El 66 % són nens. El més probable és que les mirem d'una altra manera.",
+  "on": "linfant-amb-altes-capacitats"
+ },
+ {
+  "id": "45.26",
+  "part": "Dificultats, cas i pràctic",
+  "t": "tria",
+  "q": "La família de l'Arlet vol que passi d'I4 a I5. Què és correcte?",
+  "o": [
+   "Enriquir ara, i valorar-ho a primària amb l'EAP",
+   "Avançar-la de curs amb l'acord de la família",
+   "Esperar un diagnòstic abans de canviar res a l'aula",
+   "Dir-los que a aquesta edat totes les diferències desapareixen"
+  ],
+  "per": "Els documents del Departament (octubre de 2026) només descriuen l'acceleració a l'educació bàsica i al batxillerat.",
+  "on": "linfant-amb-altes-capacitats"
+ },
+ {
+  "id": "45.27",
+  "part": "Dificultats, cas i pràctic",
+  "t": "tria",
+  "q": "Al Saüc, què hi ha sota la petició de fitxes?",
+  "o": [
+   "La necessitat de saber si el seu fill aprèn",
+   "La voluntat de portar els infants a un centre privat",
+   "El rebuig de les famílies a l'equip",
+   "La falta d'interès per l'educació dels fills"
+  ],
+  "per": "L'escola té raó en el mètode i no l'ha sabut ensenyar. «Ha jugat molt» no explica res.",
+  "on": "un-cas-resolt-en-esquema-el-saüc"
+ },
+ {
+  "id": "45.28",
+  "part": "Dificultats, cas i pràctic",
+  "t": "tria",
+  "q": "El cas posa el pes en com pensa l'infant i què se li proposa. On va la SA?",
+  "o": [
+   "0015 Desenvolupament cognitiu i motriu, RA3",
+   "El joc infantil i la seva metodologia",
+   "Expressió i comunicació",
+   "0344 Metodologia de la intervenció social, RA1"
+  ],
+  "per": "El joc infantil i Expressió i comunicació són de la 625. Si el cas és de famílies, 0018, RA4.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
