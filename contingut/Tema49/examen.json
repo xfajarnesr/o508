@@ -1,0 +1,385 @@
+[
+ {
+  "id": "49.1",
+  "part": "Què és la moral",
+  "t": "tria",
+  "q": "Quines són les tres peces de la moral, segons el tema?",
+  "o": [
+   "Judici, emoció i conducta",
+   "Norma, valor i actitud",
+   "Família, escola i iguals",
+   "Premi, càstig i exemple de l'adult"
+  ],
+  "per": "El que pensa, el que sent i el que fa. Creixen a ritmes diferents.",
+  "on": "dossier-el-desenvolupament-moral-fins-als-sis-an"
+ },
+ {
+  "id": "49.2",
+  "part": "Què és la moral",
+  "t": "tria",
+  "q": "Què van trobar Smith, Blake i Harris (2013) amb els adhesius?",
+  "o": [
+   "Els petits sabien la norma i no la complien",
+   "Els petits no sabien que calia repartir",
+   "Els petits repartien més bé que els grans",
+   "Tots repartien igual si hi havia un adult davant"
+  ],
+  "per": "Als tres anys ja deien que calia repartir a parts iguals. No ho feien fins als set o vuit.",
+  "on": "tres-peces-que-no-van-juntes"
+ },
+ {
+  "id": "49.3",
+  "part": "Què és la moral",
+  "t": "tria",
+  "q": "Un infant de tres anys no comparteix. Què li sol faltar?",
+  "o": [
+   "Poder frenar-se, i practicar-ho",
+   "Conèixer la norma de compartir",
+   "Un premi cada vegada que ho fa",
+   "Una explicació més llarga de la norma"
+  ],
+  "per": "La norma ja la sap. Repetir-la sol ser perdre el temps.",
+  "on": "tres-peces-que-no-van-juntes"
+ },
+ {
+  "id": "49.4",
+  "part": "Què és la moral",
+  "t": "tria",
+  "q": "Quina pregunta serveix per saber si una norma és moral o és un costum?",
+  "o": [
+   "«I si la mestra digués que sí, estaria bé?»",
+   "«Qui t'ha ensenyat aquesta norma?»",
+   "«Què et passarà si no la compleixes?»",
+   "«Quants cops l'has trencada aquesta setmana?»"
+  ],
+  "per": "Turiel: pegar continua sent dolent encara que cap autoritat no ho prohibeixi.",
+  "on": "el-que-ja-distingeixen-de-molt-petits"
+ },
+ {
+  "id": "49.5",
+  "part": "Etapes i moments",
+  "t": "ordre",
+  "q": "Ordena aquests moments del desenvolupament moral segons quan solen aparèixer.",
+  "o": [
+   "El «no» de l'adult",
+   "La culpa que repara",
+   "«No és just!»",
+   "La intenció: «no ho ha fet expressament»"
+  ],
+  "per": "Edats orientatives, d'un a sis anys. Un moment no esborra l'anterior.",
+  "on": "dossier-etapes-caracteristiques-i-moments-mes-si"
+ },
+ {
+  "id": "49.6",
+  "part": "Etapes i moments",
+  "t": "tria",
+  "q": "En l'estudi de Vaish (2016), quan ajudaven més els infants de tres anys?",
+  "o": [
+   "Quan el mal l'havien provocat ells",
+   "Quan un adult els ho demanava",
+   "Quan sabien que tindrien un premi",
+   "Quan el mal l'havia fet un altre infant"
+  ],
+  "per": "És una culpa que empeny a arreglar. Als dos anys ajudaven fos qui fos el responsable.",
+  "on": "la-culpa-que-serveix"
+ },
+ {
+  "id": "49.7",
+  "part": "Etapes i moments",
+  "t": "tria",
+  "q": "Com solen repartir una recompensa els infants de 5 i 6 anys?",
+  "o": [
+   "Tots igual, passi el que passi",
+   "Més a qui ha treballat més",
+   "Més a qui més ho necessita",
+   "Gairebé tot per a ells mateixos"
+  ],
+  "per": "Als 3-4 anys, «per a mi». Cap als set o més, compta el mèrit i, després, la necessitat.",
+  "on": "repartir-i-castigar-les-dues-justícies"
+ },
+ {
+  "id": "49.8",
+  "part": "Etapes i moments",
+  "t": "num",
+  "q": "En l'estudi d'Evans i Lee (2013), quin percentatge d'infants de 2 i 3 anys va mirar la joguina que no podia mirar?",
+  "r": 80,
+  "tol": 0,
+  "u": "%",
+  "per": "Eren 65 infants, i molts ho van negar. Mentir demana saber que l'altre no sap el que jo sé.",
+  "on": "la-mentida-un-moment-significatiu-que-ningú-no-celebra"
+ },
+ {
+  "id": "49.9",
+  "part": "Etapes i moments",
+  "t": "tria",
+  "q": "Què suggereix la comparació de dues escoles de Talwar i Lee (2011)?",
+  "o": [
+   "Que amb càstigs físics es menteix més",
+   "Que els càstigs físics fan dir la veritat",
+   "Que mentir depèn només de l'edat",
+   "Que als tres anys encara no saben mentir"
+  ],
+  "per": "Mentien més i millor. Qui té por, aprèn a amagar. Són només dues escoles.",
+  "on": "la-mentida-un-moment-significatiu-que-ningú-no-celebra"
+ },
+ {
+  "id": "49.10",
+  "part": "Moral heterònoma",
+  "t": "tria",
+  "q": "Què vol dir moral heterònoma?",
+  "o": [
+   "Que la norma ve de fora",
+   "Que la norma es pacta",
+   "Que no hi ha cap norma",
+   "Que cadascú té la seva norma"
+  ],
+  "per": "És bo el que diu l'adult. En l'autònoma, la norma es comparteix i s'entén.",
+  "on": "dossier-la-moral-heteronoma"
+ },
+ {
+  "id": "49.11",
+  "part": "Moral heterònoma",
+  "t": "tria",
+  "q": "«Has caigut perquè no em deixaves el patinet.» Quin tret de Piaget és?",
+  "o": [
+   "Justícia immanent",
+   "Respecte unilateral",
+   "Realisme moral",
+   "Responsabilitat objectiva"
+  ],
+  "per": "L'infant creu que el món mateix castiga.",
+  "on": "els-trets-segons-piaget"
+ },
+ {
+  "id": "49.12",
+  "part": "Moral heterònoma",
+  "t": "tria",
+  "q": "L'Elna trenca cinc bols ajudant i en Magí un, d'amagat. Què dirà una mirada heterònoma?",
+  "o": [
+   "Que és pitjor l'Elna: n'ha trencat cinc",
+   "Que és pitjor en Magí: ho feia d'amagat",
+   "Que tots dos ho han fet igual de malament",
+   "Que cap dels dos no té culpa de res del que ha passat"
+  ],
+  "per": "És la responsabilitat objectiva: compta el dany i no la intenció.",
+  "on": "els-trets-segons-piaget"
+ },
+ {
+  "id": "49.13",
+  "part": "Moral heterònoma",
+  "t": "tria",
+  "q": "Què van canviar Nobes i altres (2016) perquè els petits tinguessin en compte la intenció?",
+  "o": [
+   "La pregunta: per la persona i no pel fet",
+   "L'edat: infants més grans",
+   "La història: danys més petits",
+   "El premi: una joguina si l'encertaven"
+  ],
+  "per": "Als 4-5 anys, la intenció va comptar tant com el dany.",
+  "on": "el-que-sha-revisat-des-de-piaget"
+ },
+ {
+  "id": "49.14",
+  "part": "Moral heterònoma",
+  "t": "tria",
+  "q": "Per què cal prudència amb els estadis de Kohlberg abans dels sis anys?",
+  "o": [
+   "Perquè va estudiar nois de deu anys en amunt",
+   "Perquè només va estudiar nenes petites",
+   "Perquè no va definir cap estadi infantil",
+   "Perquè creia que els petits ja són autònoms"
+  ],
+  "per": "L'estadi 3, que el temari antic posa abans dels sis anys, és propi de l'adolescència.",
+  "on": "kohlberg-amb-prudència"
+ },
+ {
+  "id": "49.15",
+  "part": "Normes, actituds i currículum ocult",
+  "t": "tria",
+  "q": "Quina d'aquestes normes és de costum i es pot pactar?",
+  "o": [
+   "Seure a la rotllana",
+   "No pegar a ningú",
+   "No deixar ningú fora",
+   "Fer servir les tisores asseguts"
+  ],
+  "per": "Les morals no es canvien ni votant. La de les tisores és de seguretat.",
+  "on": "tres-menes-de-normes-tres-respostes"
+ },
+ {
+  "id": "49.16",
+  "part": "Normes, actituds i currículum ocult",
+  "t": "tria",
+  "q": "Quina frase és un exemple d'inducció?",
+  "o": [
+   "«L'has empès i li fa mal el genoll»",
+   "«Que t'he dit que no! Al banc»",
+   "«Estic molt trista amb tu»",
+   "«Demana perdó ara mateix, si us plau»"
+  ],
+  "per": "Explica què li ha passat a l'altre (Hoffman).",
+  "on": "la-frase-que-explica"
+ },
+ {
+  "id": "49.17",
+  "part": "Normes, actituds i currículum ocult",
+  "t": "ordre",
+  "q": "Ordena com es forma una actitud en un infant petit.",
+  "o": [
+   "Contagi: ho veu fer",
+   "Pràctica: té un encàrrec",
+   "Paraula: en posem nom",
+   "Iniciativa: ho fa sense que li toqui"
+  ],
+  "per": "De petits s'hi entra fent-ho amb algú que ja ho fa. Elaboració pròpia.",
+  "on": "dossier-les-actituds-desenvolupament-i-tractamen"
+ },
+ {
+  "id": "49.18",
+  "part": "Normes, actituds i currículum ocult",
+  "t": "tria",
+  "q": "Què van fer els infants de vint mesos que havien rebut una joguina per ajudar?",
+  "o": [
+   "Després, ajudaven menys",
+   "Després, ajudaven més",
+   "Van ajudar igual que abans",
+   "Només ajudaven els seus amics"
+  ],
+  "per": "Warneken i Tomasello (2008). La paraula amable no tenia aquest efecte.",
+  "on": "dossier-les-actituds-desenvolupament-i-tractamen"
+ },
+ {
+  "id": "49.19",
+  "part": "Normes, actituds i currículum ocult",
+  "t": "tria",
+  "q": "A «les frases d'un matí», en quins quatre munts es reparteixen?",
+  "o": [
+   "Ordre, etiqueta, amenaça i explicació",
+   "Norma, valor, actitud i hàbit",
+   "Elogi, premi, càstig i silenci",
+   "Família, escola, menjador i pati"
+  ],
+  "per": "Es compten i es mira a qui van. Se'n tornen a escriure tres.",
+  "on": "dossier-el-curriculum-ocult"
+ },
+ {
+  "id": "49.20",
+  "part": "Marc normatiu i estratègies",
+  "t": "tria",
+  "q": "On diu la LOE que l'educació en valors s'inclou als dos cicles d'infantil?",
+  "o": [
+   "A l'article 14.3",
+   "A l'article 2.1.b",
+   "A l'article 33.7",
+   "A l'article 40.1"
+  ],
+  "per": "Redacció de la LO 3/2020. El 2.1.b és de la LEC, i el 33.7, de la Llei 13/2025.",
+  "on": "dossier-temes-transversals-i-educacio-en-valors-"
+ },
+ {
+  "id": "49.21",
+  "part": "Marc normatiu i estratègies",
+  "t": "tria",
+  "q": "Què demana el Decret 21/2023 (eix 1, competència 4) sobre les normes?",
+  "o": [
+   "Comprendre'n la necessitat",
+   "Complir-les sense discutir",
+   "Saber-les dir de memòria",
+   "Haver-les votat totes a l'aula"
+  ],
+  "per": "És, amb altres paraules, el camí de l'heteronomia a l'autonomia.",
+  "on": "dossier-temes-transversals-i-educacio-en-valors-"
+ },
+ {
+  "id": "49.22",
+  "part": "Marc normatiu i estratègies",
+  "t": "ordre",
+  "q": "Ordena els quatre passos per reparar.",
+  "o": [
+   "Cuidar qui ha rebut el mal",
+   "Explicar el fet i l'efecte",
+   "Arreglar, amb dues opcions",
+   "Tornar-hi al cap d'una estona"
+  ],
+  "per": "L'error típic és començar per qui ho ha fet. Elaboració pròpia.",
+  "on": "reparar-en-quatre-passos"
+ },
+ {
+  "id": "49.23",
+  "part": "Marc normatiu i estratègies",
+  "t": "tria",
+  "q": "Un infant diu: «m'ha empès!». Què és millor respondre?",
+  "o": [
+   "«M'ho dius perquè l'ajudi, o perquè el renyi?»",
+   "«No siguis xivato i torna a jugar»",
+   "«Ara mateix el castigo sense pati»",
+   "«Això ho heu d'arreglar vosaltres dos sols»"
+  ],
+  "per": "Acusar sol ser veritat (Ingram i Bering, 2010). Qui aprèn a callar, callarà també coses serioses.",
+  "on": "senyoreta-mha-empès-xivar-se-o-demanar-ajuda"
+ },
+ {
+  "id": "49.24",
+  "part": "Marc normatiu i estratègies",
+  "t": "num",
+  "q": "Quants infants van participar en l'estudi de Lee (2014) sobre contes i honestedat?",
+  "r": 268,
+  "tol": 0,
+  "u": "infants",
+  "per": "«Pinotxo» no va servir. Sí que va servir un conte on s'agraeix que es digui la veritat.",
+  "on": "recursos"
+ },
+ {
+  "id": "49.25",
+  "part": "Pràctica i aula",
+  "t": "tria",
+  "q": "Al cas d'en Roc, què pacten l'escola i el pare?",
+  "o": [
+   "En Roc avisa i un adult hi va",
+   "En Roc s'hi torna només a la plaça",
+   "El pare retira la frase davant del nen",
+   "L'escola no hi intervé si no hi ha ferides"
+  ],
+  "per": "Busquen en què estan d'acord: que ningú no li faci mal. La plaça no la decideix l'escola.",
+  "on": "dossier-cas-practic-breu-si-et-peguen-torna-thi"
+ },
+ {
+  "id": "49.26",
+  "part": "Pràctica i aula",
+  "t": "tria",
+  "q": "A El Lledoner apareixen joguines trencades amagades. Per què?",
+  "o": [
+   "Perquè qui ho diu perd el pati",
+   "Perquè hi ha massa joguines",
+   "Perquè els infants no tenen valors",
+   "Perquè les ajudants no vigilen prou bé"
+  ],
+  "per": "No és un problema de sinceritat: amagar-les és el que surt més a compte.",
+  "on": "un-cas-resolt-en-esquema-el-lledoner"
+ },
+ {
+  "id": "49.27",
+  "part": "Pràctica i aula",
+  "t": "num",
+  "q": "A quantes normes passa el programa «Qui ho arregla?» les setze d'El Lledoner?",
+  "r": 4,
+  "tol": 0,
+  "u": "normes",
+  "per": "Amb dibuix i raó. Les de costum es poden canviar.",
+  "on": "un-cas-resolt-en-esquema-el-lledoner"
+ },
+ {
+  "id": "49.28",
+  "part": "Pràctica i aula",
+  "t": "tria",
+  "q": "On va la situació d'aprenentatge «Cinc bols i un»?",
+  "o": [
+   "0016 Desenvolupament socioafectiu, RA3",
+   "0016 Desenvolupament socioafectiu, RA5",
+   "0013 El joc infantil i la seva metodologia",
+   "0012 Autonomia personal i salut infantil"
+  ],
+  "per": "El CA 3.2 parla de la moralitat infantil. El RA5 és de trastorns de conducta i conflictes.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
