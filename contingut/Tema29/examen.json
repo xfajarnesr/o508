@@ -1,0 +1,385 @@
+[
+ {
+  "id": "29.1",
+  "part": "Oci i temps lliure",
+  "t": "tria",
+  "q": "Quines dues condicions fan que una estona sigui oci, segons Neulinger?",
+  "o": [
+   "Sentir que ho has triat i fer-ho per gust",
+   "Tenir diners i tenir companyia",
+   "Que sigui al cap de setmana i que es faci fora de casa",
+   "Que sigui útil i que s'hi aprengui"
+  ],
+  "per": "Llibertat percebuda i motivació intrínseca. Si falta la primera, és una obligació.",
+  "on": "què-fa-que-una-estona-sigui-oci"
+ },
+ {
+  "id": "29.2",
+  "part": "Oci i temps lliure",
+  "t": "tria",
+  "q": "Quines són les tres D de Dumazedier?",
+  "o": [
+   "Descans, diversió i desenvolupament",
+   "Diners, dedicació i disciplina",
+   "Dret, demanda i distribució",
+   "Descobriment, dinamització i democràcia cultural"
+  ],
+  "per": "Totes tres valen. El temari antic només dona per bona l'última.",
+  "on": "què-fa-que-una-estona-sigui-oci"
+ },
+ {
+  "id": "29.3",
+  "part": "Oci i temps lliure",
+  "t": "tria",
+  "q": "Una resident fa cada dimarts un taller obligatori i divertit. És oci?",
+  "o": [
+   "No, perquè no l'ha triat",
+   "Sí, perquè s'hi diverteix",
+   "Sí, perquè el fa en temps lliure",
+   "No, perquè els tallers sempre són una teràpia"
+  ],
+  "per": "Sense llibertat percebuda és una activitat del centre, encara que agradi.",
+  "on": "els-quatre-temps-dun-dia"
+ },
+ {
+  "id": "29.4",
+  "part": "Oci i temps lliure",
+  "t": "tria",
+  "q": "Quina de les cinc peces s'oblida més sovint?",
+  "o": [
+   "El costum",
+   "El temps",
+   "Els diners per pagar la quota i el material",
+   "El lloc"
+  ],
+  "per": "Ningú no troba a faltar allò que no ha tastat mai.",
+  "on": "les-cinc-peces-duna-tarda-lliure"
+ },
+ {
+  "id": "29.5",
+  "part": "Oci i temps lliure",
+  "t": "tria",
+  "q": "Què s'associa més amb el benestar, segons Kuykendall i altres (2015)?",
+  "o": [
+   "La varietat i la freqüència de l'oci",
+   "El nombre total d'hores lliures",
+   "Els diners que s'hi gasten cada mes",
+   "Fer sempre la mateixa activitat amb la mateixa gent"
+  ],
+  "per": "Onze mil persones i una relació moderada, r = 0,26.",
+  "on": "què-sabem-que-fa-loci-i-què-no"
+ },
+ {
+  "id": "29.6",
+  "part": "Societat i evolució",
+  "t": "num",
+  "q": "Quants minuts d'oci al dia tenen els homes més que les dones a Catalunya (2024)?",
+  "r": 33,
+  "tol": 1,
+  "u": "minuts",
+  "per": "Suma de quatre categories d'Idescat: 314 i 281 minuts. La diferència és a l'esport i a les aficions.",
+  "on": "com-és-ara"
+ },
+ {
+  "id": "29.7",
+  "part": "Societat i evolució",
+  "t": "tria",
+  "q": "Quina activitat s'endú gairebé la meitat del temps d'oci?",
+  "o": [
+   "Els mitjans de comunicació",
+   "La vida social",
+   "L'esport i les sortides a la natura",
+   "Les aficions"
+  ],
+  "per": "2 h 21 min al dia, segons Idescat (2024).",
+  "on": "com-és-ara"
+ },
+ {
+  "id": "29.8",
+  "part": "Societat i evolució",
+  "t": "tria",
+  "q": "Quina activitat física fa més gent en un dia qualsevol?",
+  "o": [
+   "Caminar o passejar",
+   "Els esports de pilota",
+   "Córrer",
+   "La gimnàstica i el fitness"
+  ],
+  "per": "El 24,5 %. L'esport de pilota, el 3,2 %.",
+  "on": "com-és-ara"
+ },
+ {
+  "id": "29.9",
+  "part": "Societat i evolució",
+  "t": "num",
+  "q": "Quantes hores setmanals de mitjana es pacten als convenis (Estat, març de 2026)?",
+  "r": 38.1,
+  "tol": 0.1,
+  "u": "hores",
+  "per": "El màxim legal continua sent de 40. Les 37,5 van ser rebutjades el setembre de 2025.",
+  "on": "cap-a-on-pot-anar"
+ },
+ {
+  "id": "29.10",
+  "part": "Societat i evolució",
+  "t": "tria",
+  "q": "Què diu la revisió d'Ivàlua (2026) sobre la gratuïtat?",
+  "o": [
+   "Que ajuda, però no n'hi ha prou",
+   "Que omple qualsevol activitat amb infants vulnerables",
+   "Que és inútil",
+   "Que els vals funcionen més bé que les places gratuïtes"
+  ],
+  "per": "Calen també transport, horaris, informació i acompanyament.",
+  "on": "com-és-ara"
+ },
+ {
+  "id": "29.11",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Què és educar per a l'oci?",
+  "o": [
+   "Donar a tastar perquè després triïn sols",
+   "Aprofitar el joc per ensenyar matèries de l'escola",
+   "Omplir les tardes d'activitats formatives",
+   "Vigilar un grup mentre juga"
+  ],
+  "per": "Educar en l'oci, en canvi, és aprofitar l'estona per aprendre a conviure.",
+  "on": "educar-en-loci-i-per-a-loci"
+ },
+ {
+  "id": "29.12",
+  "part": "Tècniques",
+  "t": "ordre",
+  "q": "Ordena els sis passos per explicar un joc.",
+  "o": [
+   "Cercle",
+   "Objectiu en una frase",
+   "Mostra",
+   "Ronda de prova",
+   "Joc",
+   "Final a temps"
+  ],
+  "per": "Els quatre primers, en menys de dos minuts.",
+  "on": "una-tècnica-pas-a-pas-explicar-un-joc"
+ },
+ {
+  "id": "29.13",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Una persona del grup no pot córrer. Com adaptes el joc?",
+  "o": [
+   "Canvio la regla per a tothom",
+   "Li demano que faci d'àrbitre",
+   "Li dono el doble de punts cada vegada que participa",
+   "Li busco un altre joc"
+  ],
+  "per": "Espai, material, regla o temps. Si només canvia per a ella, l'has assenyalada.",
+  "on": "una-tècnica-pas-a-pas-explicar-un-joc"
+ },
+ {
+  "id": "29.14",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Quins són els quatre tipus de joc de Caillois?",
+  "o": [
+   "Competició, atzar, simulació i vertigen",
+   "Motor, simbòlic, de regles i de construcció",
+   "Lliure, guiat, dirigit i cooperatiu",
+   "Interior, exterior, individual i en grup amb monitora"
+  ],
+  "per": "Serveixen per variar. Una tarda només de competició cansa qui sempre perd.",
+  "on": "repertori-de-tècniques"
+ },
+ {
+  "id": "29.15",
+  "part": "Tècniques",
+  "t": "tria",
+  "q": "Quina diferència hi ha entre perill i risc al joc?",
+  "o": [
+   "El risc, l'infant el pot valorar",
+   "El risc és greu i el perill, no",
+   "El perill només existeix en els jocs a l'aire lliure",
+   "No n'hi ha cap"
+  ],
+  "per": "Es treu el perill que no veu, com un ferro rovellat, i es deixa el risc que pot mesurar.",
+  "on": "el-risc-amb-mesura"
+ },
+ {
+  "id": "29.16",
+  "part": "Recursos",
+  "t": "num",
+  "q": "Quina superfície mínima de joc ha de tenir una ludoteca?",
+  "r": 50,
+  "tol": 0,
+  "u": "m²",
+  "per": "Decret 94/2009, article 7. I 2,5 m² per persona.",
+  "on": "jocs-i-ludoteques"
+ },
+ {
+  "id": "29.17",
+  "part": "Recursos",
+  "t": "tria",
+  "q": "Què ha passat el 2026 amb les ludoteques de la Generalitat?",
+  "o": [
+   "Que han deixat de funcionar",
+   "Que han passat a ser gratuïtes",
+   "Que s'han obert també a les persones adultes i grans",
+   "Que s'han triplicat"
+  ],
+  "per": "Decret 161/2026. Les municipals i les privades continuen.",
+  "on": "jocs-i-ludoteques"
+ },
+ {
+  "id": "29.18",
+  "part": "Recursos",
+  "t": "tria",
+  "q": "Què troba l'estudi de White i altres (2019) sobre la natura?",
+  "o": [
+   "Dues hores a la setmana van amb més salut percebuda",
+   "La muntanya cura l'ansietat en adults",
+   "Cal sortir de la ciutat cada cap de setmana de l'any",
+   "Només serveix si es fa exercici"
+  ],
+  "per": "És una relació. Hi compta el parc del costat, i tant és fer-ho d'un cop com en estones.",
+  "on": "la-natura"
+ },
+ {
+  "id": "29.19",
+  "part": "Recursos",
+  "t": "num",
+  "q": "Quina és ara la franja al voltant del bosc on no es pot fer foc del 15 de març al 15 d'octubre?",
+  "r": 400,
+  "tol": 0,
+  "u": "metres",
+  "per": "Decret llei 21/2025. Molts webs encara diuen 500.",
+  "on": "la-natura"
+ },
+ {
+  "id": "29.20",
+  "part": "Recursos",
+  "t": "tria",
+  "q": "Què diu l'estudi de Vuorre i altres (2022) sobre els videojocs?",
+  "o": [
+   "Que les hores gairebé no canvien el benestar dels adults",
+   "Que jugar més de dues hores crea addicció",
+   "Que milloren les notes dels adolescents que juguen en grup",
+   "Que aïllen"
+  ],
+  "per": "Compta més per què es juga. No val per a infants.",
+  "on": "la-tecnologia"
+ },
+ {
+  "id": "29.21",
+  "part": "Organització i normes",
+  "t": "tria",
+  "q": "Quines són les cinc funcions d'un centre de recursos?",
+  "o": [
+   "Informar, deixar, formar, assessorar i connectar",
+   "Vendre, llogar, reparar, transportar i cobrar",
+   "Programar, dirigir, vigilar, avaluar i sancionar els equips",
+   "Acollir, jugar, berenar, estudiar i sortir"
+  ],
+  "per": "No fa activitats: ajuda qui en vol fer.",
+  "on": "el-centre-de-recursos"
+ },
+ {
+  "id": "29.22",
+  "part": "Organització i normes",
+  "t": "tria",
+  "q": "Quins articles de la LDOIA parlen del lleure i del joc?",
+  "o": [
+   "57 i 58",
+   "102 i 103",
+   "7 i 34",
+   "44 i 45, sobre salut"
+  ],
+  "per": "57, educació en el lleure. 58, descans, joc i esport.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "29.23",
+  "part": "Organització i normes",
+  "t": "tria",
+  "q": "Què remarca la Síndica (2025) del lleure educatiu?",
+  "o": [
+   "Que el dret no està desplegat per llei",
+   "Que el fa gairebé tothom, també a l'estiu",
+   "Que hi sobren titulats i hi falten places",
+   "Que és competència exclusiva dels ajuntaments petits"
+  ],
+  "per": "Falten una definició i unes condicions d'accés per a tothom.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "29.24",
+  "part": "Organització i normes",
+  "t": "tria",
+  "q": "Què garanteix l'article 15 de la Llei 19/2020?",
+  "o": [
+   "Entrar i gaudir d'un espai públic sense discriminació",
+   "L'entrada gratuïta a piscines i museus",
+   "Una ludoteca a cada municipi de més de 5.000 habitants",
+   "Un monitor de suport"
+  ],
+  "per": "I els criteris d'admissió, visibles i en lectura fàcil.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "29.25",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "Què ensenya el cas dels dijous de joc?",
+  "o": [
+   "Que cal canviar les coses d'una en una",
+   "Que l'horari no té importància",
+   "Que una animadora sempre dobla el nombre d'assistents",
+   "Que els jocs de taula agraden a tothom"
+  ],
+  "per": "Van canviar l'hora i l'acollida alhora, i no podien saber què havia funcionat.",
+  "on": "dossier-cas-practic-breu-els-dijous-de-joc"
+ },
+ {
+  "id": "29.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A Vilagrua, quin és el paper de la socorrista?",
+  "o": [
+   "Vigilar l'aigua, i prou",
+   "Vigilar i explicar els jocs a la gespa",
+   "Posar ordre entre els adolescents i cobrar l'entrada",
+   "Coordinar el projecte"
+  ],
+  "per": "Decideix si es pot saltar. No fa d'animadora.",
+  "on": "un-cas-resolt-en-esquema-la-piscina-de-vilagrua"
+ },
+ {
+  "id": "29.27",
+  "part": "Cas, supòsit i aula",
+  "t": "ordre",
+  "q": "Ordena els primers passos del projecte de Vilagrua.",
+  "o": [
+   "Preguntar a qui no hi va",
+   "Preparar les tres zones",
+   "Pactar salts i música",
+   "Decidir el 15 de juliol",
+   "Full de tres coses que no cal repetir"
+  ],
+  "per": "Es comença al maig, abans d'obrir.",
+  "on": "un-cas-resolt-en-esquema-la-piscina-de-vilagrua"
+ },
+ {
+  "id": "29.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "On va la situació d'aprenentatge «La maleta de jocs»?",
+  "o": [
+   "Al 1124, RA2",
+   "Al 1123, Activitats d'oci i temps lliure",
+   "Al 1129, Informació juvenil",
+   "Al 0342, RA3"
+  ],
+  "per": "Dinamització grupal anomena les situacions d'oci (CA 2.4). El 1123 i el 1129 no són de la 508.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
