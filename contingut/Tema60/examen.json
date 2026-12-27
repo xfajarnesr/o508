@@ -1,0 +1,387 @@
+[
+ {
+  "id": "60.1",
+  "part": "Què és i quanta gent afecta",
+  "t": "tria",
+  "q": "Què defineix la baixa visió?",
+  "o": [
+   "Queda un reste útil, fins i tot amb ulleres",
+   "S'hi veu malament fins que es porten unes bones ulleres",
+   "No es percep res més que la llum",
+   "Només es veu bé de lluny"
+  ],
+  "per": "Entre la ceguesa total i veure-hi bé hi ha la majoria de les persones.",
+  "on": "les-paraules"
+ },
+ {
+  "id": "60.2",
+  "part": "Què és i quanta gent afecta",
+  "t": "num",
+  "q": "Quin percentatge de les persones afiliades a l'ONCE a tot l'Estat té ceguesa total?",
+  "r": 12.8,
+  "tol": 0.8,
+  "u": "%",
+  "per": "El 2005 era el 22,3 %. La majoria hi veu una mica (ONCE, 2025).",
+  "on": "els-números-ben-llegits"
+ },
+ {
+  "id": "60.3",
+  "part": "Què és i quanta gent afecta",
+  "t": "num",
+  "q": "De cada cent persones amb discapacitat auditiva a Espanya, quantes fan servir la llengua de signes?",
+  "r": 2,
+  "tol": 1,
+  "u": "de cada cent",
+  "per": "27.300 d'1.233.400 (INE, EDAD 2020, a través de FIAPAS). La immensa majoria parla.",
+  "on": "els-números-ben-llegits"
+ },
+ {
+  "id": "60.4",
+  "part": "Què és i quanta gent afecta",
+  "t": "tria",
+  "q": "Quina paraula és la correcta?",
+  "o": [
+   "Llengua de signes",
+   "Llenguatge de signes",
+   "Persona sordmuda",
+   "Llenguatge mímic"
+  ],
+  "per": "És una llengua, amb gramàtica pròpia. I la persona sorda té veu.",
+  "on": "els-números-ben-llegits"
+ },
+ {
+  "id": "60.5",
+  "part": "Fisiologia",
+  "t": "ordre",
+  "q": "Ordena el camí que fa la informació en un sentit.",
+  "o": [
+   "Un òrgan capta",
+   "Uns receptors tradueixen",
+   "Un nervi transporta",
+   "El cervell interpreta"
+  ],
+  "per": "On falla el camí decideix què ajuda.",
+  "on": "la-vista"
+ },
+ {
+  "id": "60.6",
+  "part": "Fisiologia",
+  "t": "tria",
+  "q": "Una persona amb degeneració macular, què sol notar primer?",
+  "o": [
+   "Que li costa llegir i reconèixer cares",
+   "Que ensopega sovint amb el que té als costats",
+   "Que de nit no veu res i de dia hi veu bé",
+   "Que els sons li arriben deformats"
+  ],
+  "per": "Falla el centre. La perifèria, que serveix per caminar, es conserva.",
+  "on": "la-vista"
+ },
+ {
+  "id": "60.7",
+  "part": "Fisiologia",
+  "t": "tria",
+  "q": "Algú pot llegir el diari i, alhora, ensopegar amb una paperera. Què pot passar?",
+  "o": [
+   "Ha perdut la visió perifèrica",
+   "Ha perdut la visió central",
+   "Té una pèrdua de transmissió",
+   "Ho fa per cridar l'atenció"
+  ],
+  "per": "Visió de tub, com en el glaucoma o la retinosi. No menteix ni exagera.",
+  "on": "la-vista"
+ },
+ {
+  "id": "60.8",
+  "part": "Fisiologia",
+  "t": "tria",
+  "q": "Per què cridar no ajuda en una sordesa neurosensorial?",
+  "o": [
+   "El so arriba deformat igualment",
+   "La persona no percep mai cap so greu",
+   "L'audiòfon s'apaga amb els sons forts",
+   "El timpà es tanca per protegir-se"
+  ],
+  "per": "I, a més, la boca que crida es llegeix pitjor.",
+  "on": "loïda"
+ },
+ {
+  "id": "60.9",
+  "part": "Fisiologia",
+  "t": "num",
+  "q": "Segons l'OMS (2021), a partir de quants decibels és profunda una pèrdua auditiva?",
+  "r": 80,
+  "tol": 2,
+  "u": "dB",
+  "per": "Moderada des de 35 i greu des de 65. Els decibels no diuen com es viu.",
+  "on": "loïda"
+ },
+ {
+  "id": "60.10",
+  "part": "Psicologia i edats",
+  "t": "tria",
+  "q": "Quan són els mateixos infants i adolescents sords qui responen, què troba la metaanàlisi de Stevenson?",
+  "o": [
+   "Cap diferència amb la resta",
+   "Més agressivitat que la resta",
+   "Un caràcter més introvertit",
+   "Menys problemes que la resta"
+  ],
+  "per": "Els docents i les famílies hi veuen més dificultats que ells mateixos.",
+  "on": "dossier-psicologia-i-tres-edats"
+ },
+ {
+  "id": "60.11",
+  "part": "Psicologia i edats",
+  "t": "tria",
+  "q": "A l'estudi de Terlektsi, qui trobava tantes o més barreres per fer amics?",
+  "o": [
+   "Els de pèrdua moderada",
+   "Els de pèrdua profunda",
+   "Els que signaven",
+   "Els que anaven a una escola bilingüe"
+  ],
+  "per": "Se'ls nota menys, i se'ls adapta menys.",
+  "on": "adolescència"
+ },
+ {
+  "id": "60.12",
+  "part": "Psicologia i edats",
+  "t": "tria",
+  "q": "Un noi de quinze anys es treu l'audiòfon al pati. Què fas?",
+  "o": [
+   "Li pregunto, a soles, com vol portar-ho",
+   "Li recordo davant del grup que se l'ha de posar",
+   "Truco a casa perquè no l'hi deixin treure",
+   "No en parlo mai, perquè és cosa seva"
+  ],
+  "per": "Està triant com vol que el mirin. No se'l renya ni se l'exposa.",
+  "on": "adolescència"
+ },
+ {
+  "id": "60.13",
+  "part": "Psicologia i edats",
+  "t": "tria",
+  "q": "Abans de passar una prova de memòria a una dona de 84 anys, què comproves?",
+  "o": [
+   "Que hi vegi i hi senti prou bé",
+   "Que hagi estudiat com a mínim la primària",
+   "Que un fill respongui amb ella",
+   "Que sigui a primera hora del matí"
+  ],
+  "per": "Qui no sent la pregunta respon qualsevol cosa, i sembla deteriorament.",
+  "on": "senectut"
+ },
+ {
+  "id": "60.14",
+  "part": "Sistemes de comunicació",
+  "t": "ordre",
+  "q": "Ordena com t'acostes a una persona sordcega.",
+  "o": [
+   "Tocar-li el braç o el colze",
+   "Esperar que et busqui amb les mans",
+   "Dir-li qui ets",
+   "Avisar-la quan te'n vas"
+  ],
+  "per": "Pautes de l'APSOCECAT. Les majúscules al palmell serveixen per dir el nom.",
+  "on": "quatre-tècniques-pas-a-pas"
+ },
+ {
+  "id": "60.15",
+  "part": "Sistemes de comunicació",
+  "t": "tria",
+  "q": "Per a què serveix la paraula complementada?",
+  "o": [
+   "Per no confondre síl·labes en llegir els llavis",
+   "Per lletrejar noms propis amb els dits",
+   "Per escriure al palmell d'una persona sordcega",
+   "Per descriure en veu alta el que surt en una pel·lícula"
+  ],
+  "per": "«Pare» i «mare» es veuen gairebé iguals als llavis. La mà ho aclareix.",
+  "on": "dossier-sistemes-de-comunicacio"
+ },
+ {
+  "id": "60.16",
+  "part": "Sistemes de comunicació",
+  "t": "tria",
+  "q": "Segons la Llei 17/2010, qui tria entre la modalitat oral i la bilingüe?",
+  "o": [
+   "La família, ben informada",
+   "L'equip d'orientació, amb un dictamen",
+   "L'escola, segons les places que tingui",
+   "El metge que diagnostica la sordesa"
+  ],
+  "per": "Article 5.1. Una modalitat no exclou l'altra.",
+  "on": "dossier-sistemes-de-comunicacio"
+ },
+ {
+  "id": "60.17",
+  "part": "Intervenció, entitats i normes",
+  "t": "ordre",
+  "q": "Ordena els gestos per guiar una persona cega.",
+  "o": [
+   "Presentar-se i preguntar",
+   "Oferir el colze",
+   "Anar mig pas endavant",
+   "Avisar abans de l'escala",
+   "Posar-li la mà al respatller",
+   "Acomiadar-se"
+  ],
+  "per": "I no deixar-la mai al mig d'una sala.",
+  "on": "quatre-tècniques-pas-a-pas"
+ },
+ {
+  "id": "60.18",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "En una entrevista amb intèrpret de llengua de signes, a qui mires?",
+  "o": [
+   "A la persona sorda",
+   "A l'intèrpret",
+   "A tots dos per torns",
+   "Als papers, per no incomodar"
+  ],
+  "per": "«Com estàs?», i no «digues-li que com està».",
+  "on": "quatre-tècniques-pas-a-pas"
+ },
+ {
+  "id": "60.19",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "Una mare sorda ve a serveis socials amb la filla de dotze anys, que signa. Què fas?",
+  "o": [
+   "Demano un intèrpret i la filla fa de filla",
+   "Deixo que la filla ho interpreti, si vol",
+   "Ho fem tot per escrit i més de pressa",
+   "Parlo amb la filla i que ella li ho expliqui a casa"
+  ],
+  "per": "Una filla no ha de sentir ni de triar què es tradueix.",
+  "on": "quatre-tècniques-pas-a-pas"
+ },
+ {
+  "id": "60.20",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "Què diu la revisió Cochrane de 2026 sobre els audiòfons?",
+  "o": [
+   "Milloren la participació, no tant la soledat",
+   "Treuen la soledat en la majoria dels casos estudiats",
+   "No tenen cap efecte en la vida diària",
+   "Només funcionen abans dels 26 anys"
+  ],
+  "per": "L'aparell obre la porta. Convidar algú a entrar és feina social.",
+  "on": "per-àmbits-què-hi-fa-el-tis"
+ },
+ {
+  "id": "60.21",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "Quina entitat és de famílies i persones amb sordesa de tradició oral?",
+  "o": [
+   "ACAPPS",
+   "FESOCA",
+   "APSOCECAT",
+   "ONCE"
+  ],
+  "per": "La FESOCA és de tradició signant, i l'APSOCECAT, de sordceguesa.",
+  "on": "dossier-organitzacions"
+ },
+ {
+  "id": "60.22",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "Què mana l'article 33.3 de la Llei 13/2014 sobre la informació rellevant?",
+  "o": [
+   "Donar-la combinant més d'un canal",
+   "Donar-la per escrit i amb signatura",
+   "Donar-la en llengua de signes a tots els actes",
+   "Donar-la només a qui ho demani abans"
+  ],
+  "per": "És la base de la regla dels dos canals.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "60.23",
+  "part": "Intervenció, entitats i normes",
+  "t": "tria",
+  "q": "Un restaurant vol cobrar un suplement pel gos guia. Pot?",
+  "o": [
+   "No: el gos entra i no paga cap suplement",
+   "Sí, si ho avisa a la porta",
+   "Sí, si el gos entra al menjador",
+   "No, però pot fer-lo esperar fora"
+  ],
+  "per": "Llei 19/2009, article 11. També val per al gos que avisa de sons.",
+  "on": "dossier-marc-normatiu-vigent-a-catalunya"
+ },
+ {
+  "id": "60.24",
+  "part": "Casos i aula",
+  "t": "tria",
+  "q": "Al cinefòrum, la llum ajuda la Gemma i molesta en Climent. Què fa l'Abel?",
+  "o": [
+   "Ho negocia amb ells i ho prova",
+   "Fa dues sessions, una per a cada un",
+   "Aplica la norma i deixa la llum encesa",
+   "Demana a en Climent que canviï de dia"
+  ],
+  "per": "Hi ha necessitats que xoquen. Es prova, i se sap que té un cost.",
+  "on": "dossier-cas-practic-breu-el-cineforum-dels-dimec"
+ },
+ {
+  "id": "60.25",
+  "part": "Casos i aula",
+  "t": "tria",
+  "q": "A El Fanal, quin és el primer eix del programa?",
+  "o": [
+   "Que cadascú triï què vol tornar a fer a casa",
+   "Que tothom aprengui a llegir en braille",
+   "Que les famílies es tapin els ulls un matí",
+   "Que facin manualitats adaptades en grup"
+  ],
+  "per": "Són persones que ja en sabien. Es parteix del que troben a faltar.",
+  "on": "un-cas-resolt-en-esquema-el-fanal"
+ },
+ {
+  "id": "60.26",
+  "part": "Casos i aula",
+  "t": "tria",
+  "q": "Al juny, una persona amb la malaltia més avançada fa el mateix cafè que al gener. Com ho llegeixes?",
+  "o": [
+   "Que ha après, perquè hi veu menys",
+   "Que el programa no ha funcionat",
+   "Que cal donar-la de baixa",
+   "Que la dada no serveix per a res"
+  ],
+  "per": "Si la vista baixa i l'activitat es manté, hi ha aprenentatge.",
+  "on": "un-cas-resolt-en-esquema-el-fanal"
+ },
+ {
+  "id": "60.27",
+  "part": "Casos i aula",
+  "t": "tria",
+  "q": "Per què no convé posar la SA al mòdul 0343, Sistemes augmentatius i alternatius?",
+  "o": [
+   "És de l'especialitat 625",
+   "És d'un cicle de grau mitjà",
+   "Ja no existeix al currículum",
+   "Només tracta la ceguesa"
+  ],
+  "per": "Porta mig títol del tema i és un parany. La SA va al 0342, RA3.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ },
+ {
+  "id": "60.28",
+  "part": "Casos i aula",
+  "t": "tria",
+  "q": "Què va passar quan uns estudiants van provar de ser cecs una estona (Silverman, 2015)?",
+  "o": [
+   "Van creure les persones cegues menys capaces",
+   "Van millorar la seva actitud i la seva ajuda",
+   "Van aprendre a guiar sense cap error",
+   "No va canviar res del que pensaven"
+  ],
+  "per": "Es viu el primer minut d'una ceguesa, no la vida d'una persona cega.",
+  "on": "situació-daprenentatge-a-la-teva-dreta"
+ }
+]
