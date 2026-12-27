@@ -431,7 +431,7 @@ Comptar assistents diu poc. Quatre preguntes diuen més: **qui no ha vingut mai*
 Torna a ser diumenge, i són les cinc. Hi ha qui surt, qui descansa i qui no sap què fer. La nostra feina no és omplir-los la tarda. És que hi hagi un banc a l'ombra, un joc a mà, un preu que no faci vergonya i algú que digui «vine». **Formem professionals que sàpiguen fer jugar un grup, i que es preguntin qui no ha pogut venir.**
 :::
 
-**Enllaços amb altres temes:** 18 (planificació, tràmits i menors), 24 (cultura i festa), 6 (grups), 11 (jubilació i envelliment), 14 (valors i espai de lleure), 7 (coeducació), 12 (salut), 19 (avaluació), 20 i 21 (barri i associacions), 56 (vida social i ajuda mútua), 59 (discapacitat), 31 (protecció) i 36 (joc lliure i joc guiat).
+**Enllaços amb altres temes:** 18 (planificació, tràmits i menors), 24 (cultura i festa), 6 (grups), 11 (jubilació i envelliment), 14 (valors i espai de lleure), 7 (coeducació), 12 (salut), 19 (avaluació), 20 i 21 (barri i associacions), 56 (vida social i ajuda mútua), 59 (discapacitat), 31 (protecció), 36 (joc lliure i joc guiat), 51 (joc de 0 a 6 anys) i 42 (hàbits).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

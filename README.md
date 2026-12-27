@@ -12,6 +12,7 @@ El repositori és públic: només hi va contingut redactat de nou. No s'hi puja 
 - **Temes**: els 69 temes oficials (30 triats en ordre de feina, 8 de reserva i la resta). Vistes: ordre, probabilitat, blocs, **facilitat** i **connexió amb el pràctic**.
 - **Cada tema**: Guió, Dossier i Fitxa, amb cronòmetre d'assaig de 20 min i estrelles per apuntar el repàs.
 - **Exàmens** (10 preguntes tancades per tema), **Preguntes** del tribunal, **Simulacre** de l'oral i **Cerca**.
+- **Sigles i tècniques** (`sigles.md`): on s'explica cada truc per recordar i cada tècnica. S'hi entra des de Pràctic. Si un tema nou en porta cap, s'hi afegeix.
 - **Pràctic**: fases de les 3 hores, les cinc famílies de supòsits amb els temes que hi ajuden i l'enllaç a la web de supòsits.
 
 ## Com s'afegeix un tema

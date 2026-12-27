@@ -426,7 +426,7 @@ L'**Ivet**, la seva educadora, proposa no contestar encara. Durant una setmana, 
 L'alumna de pràctiques torna a l'abril. Són les nou, canvia una nena i li explica què farà. Espera, i la nena aixeca les cames. Una companya nova mira des de la porta, amb una bossa de material, i li fa la pregunta. Ella ja la sap respondre. **Formem professionals que no busquin l'activitat, perquè la tenen a les mans.**
 :::
 
-**Enllaços amb altres temes:** 7 (coeducació), 12 (salut i menjadors), 13 (programes amb famílies), 31 (protecció i negligència), 36 (retirada d'ajudes), 40 (diversitat i DUA), 42 (hàbits, lavabo i «LENT»), 45 (com pensa l'infant), 47 (vincle i familiarització), 48 (emocions), 57 (entrevista), 62 (programació), 65 (autonomia), 66 (reforç).
+**Enllaços amb altres temes:** 7 (coeducació), 12 (salut i menjadors), 13 (programes amb famílies), 31 (protecció i negligència), 36 (retirada d'ajudes), 40 (diversitat i DUA), 42 (hàbits, lavabo i «LENT»), 45 (com pensa l'infant), 47 (vincle i familiarització), 48 (emocions), 57 (entrevista), 62 (programació), 65 (autonomia), 66 (reforç) i 51 (joc i materials).
 
 ## 13.1 El que diu el temari antic i com s'ha de dir ara
 

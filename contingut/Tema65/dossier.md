@@ -235,7 +235,7 @@ Els factors de risc (violència a casa, fracàs escolar, consum, amistats que de
 
 **La justícia juvenil** (LO 5/2000) s'aplica dels 14 als 17 anys. L'art. 7 va de l'internament a l'amonestació, i entremig hi ha la **llibertat vigilada**, el centre de dia, les prestacions en benefici de la comunitat i les **tasques socioeducatives**, pensades per desenvolupar la competència social. A Catalunya, només el **9,5 %** dels joves atesos acaben internats (Govern, 2025), i la reincidència global és del **30,9 %**. Baixa al 26,7 % amb mediació i reparació i al 17,7 % amb prestacions a la comunitat (CEJFE). Alerta: són joves amb perfils diferents, i la xifra no demostra per si sola que la mesura en sigui la causa.
 
-En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vincle. A la presó, la preparació de la sortida comença el primer dia, i el suport ha de continuar a fora.
+En **persones adultes** el criteri no canvia: habilitats, feina, habitatge i vincle. A la presó, la preparació de la sortida comença el primer dia, i el suport ha de continuar a fora. De les persones que van sortir el 2015, el **21,1 %** hi havia tornat en cinc anys: gairebé vuit de cada deu, no (CEJFE, 2023; tema 56).
 
 ::: {custom-style="Exemple"}
 **Davant d'una crisi: abans, durant i després.** **Abans:** conèixer els senyals, tenir un pla escrit i un lloc tranquil. **Durant:** una sola persona parla, poques paraules, distància, apartar el públic i els objectes, no discutir ni amenaçar. **Després:** mirar si algú s'ha fet mal, descansar, parlar-ne quan tothom estigui serè, registrar-ho i preguntar-se què canviem **nosaltres**. La contenció no és una tècnica educativa. En els serveis de dependència, la llei demana una **atenció lliure de subjeccions**, també de les farmacològiques (Llei 39/2006, art. 14.6). Només s'admet en una urgència vital, quan no queda cap alternativa, amb la mínima intensitat i el mínim temps, i documentada cas per cas.
@@ -398,7 +398,7 @@ L'equivalència automàtica entre dependència i discapacitat és d'actualitat: 
 Habilitats, discapacitat, vellesa i conducta demanen la mateixa mirada: preguntar per què una persona no ho fa abans de decidir què li ensenyem. De vegades cal un entrenament. De vegades, una pila, una rampa o deu minuts més. Una bona professional es reconeix perquè, quan la seva feina surt bé, **cada cop se la veu menys**.
 :::
 
-**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació), 62 (planificació), 36 (bastida i retirada d'ajudes), 12 (hàbits de salut) i 14 (llibertat o protecció).
+**Enllaços amb altres temes:** 66 (modificació de conducta), 59 (discapacitat intel·lectual i psicosocial), 11 (envelliment), 63 (serveis i qui els paga), 19 (avaluar el programa), 64 (autonomia a casa i SAD), 42 (hàbits en la infància), 9 (cercle restauratiu i conflictes), 13 (família i expectatives), 31 (risc i maltractament), 57 (recollida d'informació), 62 (planificació), 36 (bastida i retirada d'ajudes), 12 (hàbits de salut), 14 (llibertat o protecció), 41 (cura en quatre gestos) i 56 (presó i addiccions).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

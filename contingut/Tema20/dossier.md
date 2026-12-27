@@ -124,7 +124,7 @@ Per Marchioni, un procés comunitari necessita **tres protagonistes**: l'**admin
 - **Acció comunitària inclusiva.** La Generalitat i els ens locals la financen amb la **fitxa 52** del contracte programa de serveis socials. La fan els **ETAC** (equips tècnics d'acció comunitària), que tenien 3,4 persones de mitjana el 2024. Al conveni **2027-2030**, l'acció comunitària i preventiva és un dels sis àmbits (tema 21).
 - **Regeneració urbana.** La **Llei 11/2022** financia programes que han de barrejar obres, transició ecològica i **acció sociocomunitària** (art. 12). A la segona convocatòria, resolta el novembre de 2026, s'hi van presentar **117 municipis** i es van triar **33 projectes**, amb **355 milions** de la Generalitat (premsa).
 - **Educació.** Els **plans educatius d'entorn** lliguen escola, famílies, municipi i entitats. Són un contingut del mòdul de Desenvolupament comunitari.
-- **Salut comunitària.** Els centres d'atenció primària treballen amb **actius de salut** i fan **prescripció social**: recomanen una coral, un hort o un grup de caminar igual que un tractament.
+- **Salut comunitària.** Els centres d'atenció primària treballen amb **actius de salut** i fan **prescripció social**: recomanen una coral, un hort o un grup de caminar igual que un tractament. El que se sap de l'efecte de la cultura, amb prudència, és al tema 24.
 - **Món rural i urbanitzacions.** Despoblació, envelliment, transport i serveis que queden lluny.
 - **Convivència.** Arribada de població, conflictes d'usos a l'espai públic i mediació.
 
@@ -409,7 +409,7 @@ Una dada de la Llei 7/1985 que sorprèn: el veïnat pot portar una proposta al p
 A Chicago, el barri que va resistir la calor no tenia més serveis. Tenia una botiga oberta i algú que va dir «fa dies que no la veig». **Una comunitat és això: que algú noti que hi faltes.** No ho podem fabricar amb cap programa. Però podem formar professionals que ho sàpiguen trobar, cuidar i **no fer-hi nosa**.
 :::
 
-**Enllaços amb altres temes:** 21 (projectes de desenvolupament comunitari), 62 (planificació i esquelet del programa), 18 (animació sociocultural i graus de participació), 19 (avaluació i investigació-acció), 57 (tècniques de recollida), 55 (set portes i contacte entre grups), 63 (serveis socials), 1 (principis i tercer sector), 64 (veïnat i suport), 6 (dinàmica de grups), 11 (envelliment), 56 (psicologia comunitària), 12 (salut comunitària) i 7 (medi urbà i rural).
+**Enllaços amb altres temes:** 21 (projectes de desenvolupament comunitari), 62 (planificació i esquelet del programa), 18 (animació sociocultural i graus de participació), 19 (avaluació i investigació-acció), 57 (tècniques de recollida), 55 (set portes i contacte entre grups), 63 (serveis socials), 1 (principis i tercer sector), 64 (veïnat i suport), 6 (dinàmica de grups), 11 (envelliment), 56 (psicologia comunitària), 12 (salut comunitària), 7 (medi urbà i rural), 24 (circuit cultural entre pobles) i 29 (recursos d'oci).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

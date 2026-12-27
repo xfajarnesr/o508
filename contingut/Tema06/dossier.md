@@ -482,7 +482,7 @@ Trien la **B**, amb límits: una sola sessió, i avui se'n surt amb una decisió
 Quan obren l'ascensor, les set persones surten, es diuen adeu i potser no es tornen a veure. Han tingut una meta, uns papers i un «nosaltres», i **ningú no els va fer cap dinàmica**. Als nostres grups no els podem aturar l'ascensor. Però els podem donar **una cosa que valgui la pena fer junts**, una manera de decidir-la i algú que miri qui s'ha quedat al racó.
 :::
 
-**Enllaços amb altres temes:** 9 (cercle, dilema, assemblea i mapa de xarxa), 13 (cooperació i trencaclosques), 21 (reunió i maneres de decidir), 57 (grup nominal i de discussió), 65 (habilitats socials), 42 (conflictes de 0 a 6 anys), 55 (condicions del contacte), 31 (assetjament i maltractament), 18 (animació), 62 (programa), 19 (avaluació), 64 (mediació familiar), 7 (socialització) i 14 (valors).
+**Enllaços amb altres temes:** 9 (cercle, dilema, assemblea i mapa de xarxa), 13 (cooperació i trencaclosques), 21 (reunió i maneres de decidir), 57 (grup nominal i de discussió), 65 (habilitats socials), 42 (conflictes de 0 a 6 anys), 55 (condicions del contacte), 31 (assetjament), 18 (animació), 62 (programa), 19 (avaluació), 64 (mediació familiar), 7 (socialització), 14 (valors), 24, 29 i 56 (més tècniques).
 
 ## 13.1 El que diu el temari antic i com s'ha de dir ara
 

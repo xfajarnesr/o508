@@ -202,7 +202,7 @@ Per comprovar si la vida millora es fa servir el model de **qualitat de vida** d
 
 La feina és on hi ha més recerca. En persones amb trastorn mental greu, el model **IPS** busca primer una feina de debò i **ensenya un cop a dins**. Dobla de llarg la probabilitat de treballar en l'empresa ordinària respecte dels programes de tota la vida, que primer preparen i després busquen (risc relatiu de **2,40**; Modini i altres, 2016).
 
-Les tècniques per ensenyar habilitats (encadenament, EHS, escala d'ajudes) són al tema 65, i les bases de la modificació de conducta, al 66. Les portes que tanquen l'accés a un servei són al 55.
+Les tècniques per ensenyar habilitats (encadenament, EHS, escala d'ajudes) són al tema 65, i les bases de la modificació de conducta, al 66. Les portes que tanquen l'accés a un servei són al 55, i la discapacitat física i sensorial, al 56.
 
 ## 5.3 Com es fa una pregunta ★
 
@@ -436,7 +436,7 @@ El pla el van escriure fa dinou anys, amb la mare. Cada gener algú hi canviava 
 El temari antic mesurava aquestes persones i després decidia per elles. La llei d'ara diu el contrari: **primer es pregunta, després s'acompanya**. L'Elvira tenia vuit carpetes de mandales i cap pàgina seva. La nostra feina és formar professionals que, davant d'un pla impecable, facin la pregunta més senzilla: **«i tu, què en dius?»**.
 :::
 
-**Enllaços amb altres temes:** 65 (autonomia, escala d'ajudes, EHS, conducta i productes de suport), 66 (modificació de conducta), 55 (estigma, portes i itinerari), 63 (Cartera i qui presta els serveis), 64 (família i casa), 8 i 9 (adolescència), 11 (envelliment), 40 (0-6 i inclusió), 57 (entrevista i valoració), 62 (planificació), 1 (models i principis), 12 (salut) i 14 (deliberació ètica).
+**Enllaços amb altres temes:** 65 (autonomia, escala d'ajudes, EHS, conducta i productes de suport), 66 (modificació de conducta), 55 (estigma, portes i itinerari), 63 (Cartera i qui presta els serveis), 64 (família i casa), 8 i 9 (adolescència), 11 (envelliment), 40 (0-6 i inclusió), 57 (entrevista i valoració), 62 (planificació), 1 (models i principis), 12 (salut), 14 (deliberació ètica), 24 (persones amb discapacitat a l'escenari), 29 (oci inclusiu), 45 (retard global abans dels cinc anys) i 56 (discapacitat física i sensorial).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

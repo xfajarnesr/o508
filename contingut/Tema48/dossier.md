@@ -423,7 +423,7 @@ A La Cadernera, la SA va a **0016, RA6**, perquè l'àmbit demana **tècniques**
 Tornem al pati. La nena ja corre, amb una tireta que no tapa res. No recordarà la caiguda. Potser li quedarà una altra cosa: que quan et fas mal, algú s'ajup i mira. **Formem professionals que sàpiguen ajupir-se, i que tinguin tiretes.**
 :::
 
-**Enllaços amb altres temes:** 7 (coeducació), 8 (estils educatius), 9 (adolescència i identitat), 11 (autoestima dels grans), 13 (programes amb famílies), 14 (valors), 31 (maltractament emocional), 36 (ajuda que es retira i elogi concret), 40 (diversitat i CDIAP), 42 (rebequeries, conflictes i retraïment), 45 (com pensa l'infant), 47 (vincle i familiarització), 57 (observació), 62 (programació), 66 (reforç i premis).
+**Enllaços amb altres temes:** 7 (coeducació), 8 (estils educatius), 9 (adolescència i identitat), 11 (autoestima dels grans), 13 (programes amb famílies), 14 (valors), 31 (maltractament emocional), 36 (ajuda que es retira i elogi concret), 40 (diversitat i CDIAP), 42 (rebequeries, conflictes i retraïment), 45 (com pensa l'infant), 47 (vincle i familiarització), 57 (observació), 62 (programació), 66 (reforç i premis), 41 (cura i afecte) i 51 (joc).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

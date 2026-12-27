@@ -117,7 +117,7 @@ Hi ha una altra classificació, que fan servir els programes de drogues i d'inst
 | Hàbit | Què es recomana | L'actitud que es treballa | Què hi pot fer l'equip |
 |---------------|--------------------------------|----------------------|----------------------------|
 | **Alimentació** | Dieta mediterrània: verdura, fruita, llegums, oli d'oliva i aigua. La segueix el **55 %** | Gaudir de menjar i de fer-ho amb algú | Cuinar junts, taula parada, aigua a la vista. Mai comentar el cos |
-| **Descans** | Set hores o més en adults. Els infants, més (tema 42). Dormen el que cal el **69,1 %** | Donar valor a parar | Horaris estables, menys soroll i menys llum al vespre |
+| **Descans** | Set hores o més en adults. Els infants, més (temes 41 i 42). Dormen el que cal el **69,1 %** | Donar valor a parar | Horaris estables, menys soroll i menys llum al vespre |
 | **Higiene** | Mans, dents, cos, roba i espai | Cura d'un mateix i respecte pels altres | Material a l'abast, intimitat i temps. Buscar la barrera abans de renyar |
 | **Activitat física** | Adults, de **150 a 300 minuts** per setmana. De 5 a 17 anys, **60 al dia**. Gent gran, també equilibri | Moure's pot ser agradable | Anar-hi a peu, escales, jocs, ball. Qualsevol moviment compta |
 | **Activitat mental** | Aprendre, participar, tenir amics i també avorrir-se | Curiositat i contacte | Tertúlia, jocs, encàrrecs reals, estones sense pantalla |
@@ -427,7 +427,7 @@ Per parlar d'un canvi amb algú, cinc frases: **permís** («Et sembla bé si en
 Al poliesportiu van acabar arreglant la font. Ningú no va fer cap xerrada. El cartell encara hi és, i ara diu la veritat. Educar per a la salut és això: que **el que diem i el que hi ha al voltant diguin el mateix**. Formem professionals que sàpiguen explicar per què convé beure aigua, i que abans d'explicar-ho **obrin l'aixeta per veure si en surt**.
 :::
 
-**Enllaços amb altres temes:** 42 (hàbits de 0 a 6 anys), 8 (pubertat i Salut i Escola), 66 (reforç, contracte i plans «si…, llavors…»), 65 (autonomia i demència), 11 (envelliment actiu), 59 (salut mental i discapacitat), 20 i 21 (comunitat), 7 (normes i gènere), 55 (exclusió), 31 (risc), 62 (projecte), 19 (avaluació), 13 (famílies) i 14 (educació en valors).
+**Enllaços amb altres temes:** 42 (hàbits de 0 a 6 anys), 8 (pubertat i Salut i Escola), 66 (reforç, contracte i plans «si…, llavors…»), 65 (autonomia i demència), 11 (envelliment actiu), 59 (salut mental i discapacitat), 20 i 21 (comunitat), 7 (normes i gènere), 55 (exclusió), 31 (risc), 62 (projecte), 19 (avaluació), 13 (famílies), 14 (educació en valors), 29 (oci i benestar), 41 (alimentació, higiene i son de 0 a 6 anys), 45 (com pensa l'infant) i 56 (addiccions i suport social).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

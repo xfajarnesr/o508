@@ -225,7 +225,7 @@ Els requisits generals (art. 7.1) són tenir **més de 23 anys** (18 amb menors 
 Torna a llegir-ho pensant en les portes. Qui no té padró no té renda. I qui no té casa sovint no té padró. **La norma que ha d'obrir una porta en pot tancar una altra**, i el professional ha de saber on és la clau.
 
 ::: {custom-style="Alerta"}
-**⚠ Dues lleis pendents.** Una **nova llei de renda garantida** és en tràmit al Parlament (dictamen 10/2025 del CTESC). I la **llei contra el sensellarisme**, que hi va tornar a entrar el febrer del 2025, encara no estava aprovada el juliol de 2026. Cap de les dues no es pot citar com a vigent sense comprovar-ho.
+**⚠ Lleis pendents.** Una **nova llei de renda garantida** és en tràmit al Parlament (dictamen 10/2025 del CTESC). I la **llei contra el sensellarisme**, que hi va tornar a entrar el febrer del 2025, encara no estava aprovada el juliol de 2026. El desembre de 2026 no s'ha trobat que cap de les dues s'hagi aprovat: no les citis com a vigents sense comprovar-ho. També està a punt la **llei catalana d'economia social i solidària**: la comissió en va aprovar el dictamen el 10/12/2026 i el Ple l'ha de votar, previsiblement, a final de gener de 2027 (*Jornal.cat*).
 :::
 
 # 7 · Contextos, organització i models a Espanya i a la Unió Europea ★

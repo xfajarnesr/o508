@@ -471,12 +471,21 @@ def main():
 </div></header>
 <main>
 <div class="avis">⚠ <b>Al pràctic no es pot consultar la normativa.</b> A la web de supòsits, algunes cites encara fan servir les UF del currículum antic: la referència vigent és codi de mòdul + RA + CA.</div>
+<p><a class="btn gran" href="sigles.html">🧠 Sigles i tècniques: on és cadascuna</a></p>
 <h2 class="seccio">Com es reparteixen les 3 hores</h2>
 <div class="fases-p" id="p-fases"></div>
 <h2 class="seccio">Què pot sortir, i quins temes hi ajuden</h2>
 <div class="fams" id="p-families"></div>
 </main>
 """
+    subt, cos_s = neteja_md((ARREL / "sigles.md").read_text(encoding="utf-8"))
+    cos_s = enllaca_temes(pandoc(cos_s), 0, publicats).replace('href="../', 'href="tema/')
+    sigles = f"""
+<header class="hero-pag taronja"><div class="hero-in"><p class="sobre">Per tenir a mà</p><h1>Sigles i tècniques</h1><p>{html.escape(subt)}</p></div></header>
+<main><article class="contingut">{cos_s}</article></main>
+"""
+    (SORTIDA / "sigles.html").write_text(pagina("Sigles i tècniques", sigles, "", classe="sigles"), encoding="utf-8")
+
     (SORTIDA / "practic.html").write_text(pagina("Pràctic", practic + DLG_SINCRO, "", classe="practic"), encoding="utf-8")
 
     (SORTIDA / "manifest.webmanifest").write_text(json.dumps({

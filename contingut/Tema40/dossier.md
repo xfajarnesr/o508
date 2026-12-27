@@ -195,7 +195,7 @@ L'infantil és l'etapa més favorable per fer-ho. El currículum és global, no 
 | **Organitzatius** | Grups petits, dos adults a l'aula, desdoblaments, horaris flexibles, temps de coordinació |
 | **Externs** | CDIAP, pediatria, CSMIJ, serveis socials, EAIA, entitats |
 
-El Departament reserva places a la preinscripció. Per al curs 2026-2027, **una plaça per grup** a les escoles bressol per a infants amb necessitats educatives específiques. A l'entrada al segon cicle, **una per a NEE i dues** per a necessitats derivades de situacions socioeconòmiques o socioculturals (Resolució EDF/293/2026, apartat 2.3).
+El Departament reserva places a la preinscripció. Per al curs 2026-2027, **una plaça per grup** a les escoles bressol per a infants amb necessitats educatives específiques. A l'entrada al segon cicle, **una per a NEE i dues** per a necessitats derivades de situacions socioeconòmiques o socioculturals (Resolució EDF/293/2026, apartat 2.3). Des del curs **2027-2028**, l'alumnat amb NEE **comptarà per dos** a les aules ordinàries (Reial decret 1052/2026; tema 41).
 
 ## 5.4 El circuit: de l'observació al suport
 
@@ -219,7 +219,7 @@ L'objectiu educatiu és el mateix per a tots tres: participar en l'àpat amb la 
 
 Un infant que va bé amb suports els pot perdre en un canvi d'aula. El Decret 150/2017 dedica l'article 16 a les transicions, i a l'infantil n'hi ha tres:
 
-- **De casa a l'escola.** Una familiarització gradual, amb la família a dins els primers dies i un adult de referència. Qui té més dificultats de regulació pot necessitar més dies, i això no és cap privilegi.
+- **De casa a l'escola.** Una familiarització gradual, amb la família a dins els primers dies i un adult de referència. Qui té més dificultats de regulació pot necessitar més dies, i això no és cap privilegi. Els quatre passos i el senyal per avançar són al tema 47.
 - **D'un grup a un altre.** Visites prèvies a l'aula nova, un objecte conegut que l'acompanya i un full amb el que li funciona: com es calma, com demana, què evita.
 - **Del 0-3 a I3.** És la més delicada. Pot canviar tot alhora: centre, ràtio, equip i servei de referència. Convé fer una reunió de traspàs a la primavera amb la família, l'escola nova, l'EAP i el CDIAP. Portar bolquer no és cap motiu per no entrar-hi: com s'aprèn a anar al lavabo és al tema 42.
 
@@ -239,7 +239,7 @@ Un infant que va bé amb suports els pot perdre en un canvi d'aula. El Decret 15
 | **LOPIVI** (LO 8/2021) | Els càstigs físics, humiliants o denigrants són violència (art. 1.2). Deure de comunicar (art. 16) |
 | **Decret 150/2017** | Tres nivells de mesures (art. 7-11), PI (art. 12-14), detecció (art. 15), transicions (art. 16) |
 | **Decret 21/2023** | DUA (art. 2.5), tutoria (art. 10), famílies (art. 11), inclusió (art. 12), avaluació (art. 14) |
-| **Decret 282/2006** | Requisits dels centres de primer cicle |
+| **Decret 282/2006** i **Reial decret 1052/2026** | Requisits dels centres de primer cicle. Ràtios catalanes per grup (8, 13 i 20) i estatals per professional (4, 6 i 8, del curs 2027-2028 al 2029-2030). Tema 41 |
 | **Decret 261/2003**, modificat pel **45/2014** | Atenció precoç: dret subjectiu i gratuït (art. 2), funcions dels CDIAP (art. 7) |
 
 ## 6.1 El 0-3 i el 3-6 no funcionen igual ★
@@ -299,7 +299,7 @@ El títol parla de «centres d'atenció a la infància», i el tribunal pot preg
 
 | Recurs | Què hi aporta | Com s'hi atén la diversitat |
 |-------------------|----------------------------------|---------------------------------------------|
-| **Ludoteca i espai familiar** | Joc, relació entre famílies i detecció informal | Joguines adaptades, estones de menys aforament, acollida en diverses llengües |
+| **Ludoteca i espai familiar** | Joc, relació entre famílies i detecció informal | Joguines adaptades, estones de menys aforament, acollida en diverses llengües (temes 29 i 51) |
 | **Centre obert** | Suport diari fora de l'horari escolar a infants en situació de vulnerabilitat | Pla de treball compartit amb serveis socials i escola |
 | **CRAE i centre d'acolliment** | Protecció de l'infant separat de la família | Projecte educatiu individual, vincle estable amb un referent, atenció al trauma |
 
@@ -328,9 +328,6 @@ En aquests recursos, la figura d'**Integració Social** hi té més pes: treball
 **★ El que demostra el cas:** la migració i un possible trastorn poden coincidir. No s'ha de fer passar una diferència cultural per un trastorn, ni amagar un senyal d'alerta darrere de la llengua.
 :::
 
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
 
 # 9 · Del tema al supòsit pràctic ★
 
@@ -414,7 +411,7 @@ El tema també es treballa al mòdul **0018** Intervenció amb famílies i atenc
 La diversitat no arriba a l'escola infantil amb alguns infants: hi és des del primer dia, amb tots. El centre inclusiu treu barreres abans de demanar diagnòstics, observa amb rigor, parla aviat amb la família i no treballa sol. La normativa catalana en dona el marc, però encara té una feina pendent: portar al **0-3** els mateixos suports que ja preveu per al 3-6. Formar tècnics i tècniques que sàpiguen mirar, ajustar i coordinar-se és la contribució de la nostra especialitat.
 :::
 
-**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes), 69 (el TIS i la CAEI a primària i secundària) i 36 (aprenentatge i models didàctics).
+**Enllaços amb altres temes:** 41 (necessitats bàsiques i adaptació), 42 (hàbits i habilitats socials), 45, 47 i 48 (desenvolupament 0-6), 31 (risc i maltractament), 13 (nivells de programes familiars, risc i desemparament), 65 (registre ABC a fons i comunicació augmentativa), 66 (modificació de conducta), 57 (observació i informes), 69 (el TIS i la CAEI a primària i secundària), 36 (aprenentatge i models didàctics), 51 (joc i observació), 29 (ludoteques) i 56 (suport social i famílies nouvingudes).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

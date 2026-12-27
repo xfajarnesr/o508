@@ -198,7 +198,7 @@ El **30 de maig de 2026** va entrar en vigor la **Llei 6/2026, de 28 de maig, de
 - **Relació amb l'Administració** (art. 8): preferentment, acció concertada social i gestió delegada.
 - **Participació** (art. 11): crea el **Consell de Diàleg Civil de Catalunya**.
 
-El preàmbul en dona la mida: més de **3.000 entitats**, més de **2 milions de persones ateses**, més de **100.000 llocs de treball** i unes **525.000 persones voluntàries** (dades del 2023). La llei que ha de regular a fons els concerts, la dels instruments de provisió, era encara un projecte en tràmit a la primavera de 2026.
+El preàmbul en dona la mida: més de **3.000 entitats**, més de **2 milions de persones ateses**, més de **100.000 llocs de treball** i unes **525.000 persones voluntàries** (dades del 2023). La llei que ha de regular a fons els concerts, la dels instruments de provisió, era encara un projecte en tràmit el juliol de 2026, i a final d'any no se n'ha trobat l'aprovació.
 
 ## 5.4 Les organitzacions humanitàries ★
 
@@ -428,7 +428,7 @@ Els termes també canvien per llei. Des del 10 de novembre de 2026, la **Llei 15
 En sis-cents anys hem passat de l'almoina a la llei. Però cap llei no entra sola a casa de ningú. La distància entre un dret escrit i una persona que passa fred l'escurça algú que hi va, que pregunta i que **torna l'endemà**. Aquesta és la feina que ensenyem: no a donar més, sinó a fer que cadascú rebi el que és seu i en pugui decidir.
 :::
 
-**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar), 56 (psicologia comunitària) i 14 (valors i deliberació ètica).
+**Enllaços amb altres temes:** 62 (planificació, nivells i tècniques), 55 (marginació, exclusió i integració), 63 (serveis socials), 20 i 21 (desenvolupament comunitari), 19 (avaluació), 57 (recollida d'informació), 64 (visita i unitats de convivència), 18 (participació i voluntariat), 65 (habilitats i conducta), 31 (deure de comunicar), 56 (psicologia comunitària), 14 (valors i deliberació ètica) i 24 (cultura i amateurisme).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

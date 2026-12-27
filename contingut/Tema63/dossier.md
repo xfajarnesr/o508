@@ -436,7 +436,7 @@ Zero queixes, per cert, no vol dir que tot vagi bé. Sovint vol dir que la gent 
 Parlem de places, de concerts i de ràtios, i és fàcil oblidar per què existeixen. Un servei social ben organitzat gairebé no es nota: el telèfon es despenja, la cara és coneguda i l'esmorzar arriba calent. **Quan falla l'organització, no falla un paper. Falla una promesa** que la llei fa a tothom i que algú, un matí qualsevol, necessita cobrar.
 :::
 
-**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 59 (serveis de discapacitat i salut mental), 57 (recollida d'informació), 19 (avaluació), 69 (coordinació amb l'escola) i 14 (ètica als serveis).
+**Enllaços amb altres temes:** 1 (història, principis i tercer sector), 55 (competències, renda garantida i exclusió), 62 (planificació, pressupost i acord marc), 31 (protecció de la infància), 13 (SIS, EAIA i famílies), 64 (visita a domicili), 65 (autonomia i productes de suport), 11 (envelliment), 59 (serveis de discapacitat i salut mental), 57 (recollida d'informació), 19 (avaluació), 69 (coordinació amb l'escola), 14 (ètica als serveis) i 56 (persones migrades, addiccions i coordinació de serveis).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

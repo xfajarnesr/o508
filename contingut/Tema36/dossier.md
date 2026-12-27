@@ -199,7 +199,7 @@ La **teoria de l'autodeterminació** (Deci i Ryan) en diu tres. Una metaanàlisi
 - **Expectativa i valor.** M'hi poso si crec que puc **i** si em serveix. Si una de les dues és zero, no m'hi poso.
 - **Atribució** (Weiner). «No en sé» tanca la porta. «No ho he fet d'aquesta manera» la deixa oberta.
 - **Autoeficàcia** (Bandura). Creure que podré. Es construeix sobretot havent pogut abans.
-- **Elogi concret.** «Has tornat a provar-ho amb l'altra mà» diu més que «que llest!».
+- **Elogi concret.** «Has tornat a provar-ho amb l'altra mà» diu més que «que llest!» (tema 48).
 
 ::: {custom-style="Alerta"}
 **⚠ La «mentalitat de creixement», sense exagerar.** Que la gent cregui que pot millorar és bo. Però fer-ne tallers gairebé no canvia les notes: **63 estudis**, 97.672 estudiants i un efecte de **0,05**, que desapareix quan es corregeix el biaix de publicació (Macnamara i Burgoyne, 2023). Altres equips hi veuen efecte en grups concrets. **Un cartell que digui «tu pots» no substitueix una bona ajuda.**
@@ -226,7 +226,7 @@ La **teoria de l'autodeterminació** (Deci i Ryan) en diu tres. Una metaanàlisi
 
 - **Descobrir sense ajuda no va bé.** Amb **164 estudis**, l'explicació clara guanya la descoberta sense suport (d = −0,38). Però quan la descoberta porta retorn, exemples i bastida, **supera les altres formes** (d = 0,30; Alfieri i altres, 2011).
 - **Investigar amb guia va millor que sense.** És la conclusió d'una altra revisió de **72 estudis** (Lazonder i Harmsen, 2016).
-- **De 3 a 8 anys, el joc guiat.** Comparat amb la instrucció directa, dona millors resultats en primeres matemàtiques (g = 0,24) i en coneixement de les formes (g = 0,63). En la majoria dels altres àmbits no s'hi veu diferència (Skene i altres, 2022).
+- **De 3 a 8 anys, el joc guiat.** Comparat amb la instrucció directa, dona millors resultats en primeres matemàtiques (g = 0,24) i en coneixement de les formes (g = 0,63). En la majoria dels altres àmbits no s'hi veu diferència (Skene i altres, 2022). On es posa l'adult mentre juguen és al tema 51.
 - **Amb adults, classe activa.** En **225 estudis** universitaris de ciències, suspenia el **33,8 %** amb classe magistral i el **21,8 %** amb metodologia activa (Freeman i altres, 2014).
 
 ::: {custom-style="Memoria"}
@@ -447,7 +447,7 @@ La **psicomotricitat** mira el cos, l'emoció i el pensament alhora. Hi ha dues 
 Tornem a la bicicleta. Les rodetes no són dolentes: hi ha dies que són l'única manera de començar. El que fa mal és **no treure-les mai**, i pensar que qui no cau ja en sap. Aprendre és el que passa entre l'última mà al seient i el primer tros sol. **Formem professionals que sàpiguen córrer al costat, deixar anar i no marxar gaire lluny.**
 :::
 
-**Enllaços amb altres temes:** 66 (reforç i retirada d'ajudes), 65 (escala d'ajudes i entrenament), 42 (hàbits de 0 a 6 anys), 40 (diversitat, DUA i teoria ecològica), 9 (pensament adolescent), 13 (expectatives i cooperació), 7 (coeducació i currículum ocult), 14 (educar en valors), 6 (grups), 57 (observació), 62 (programació), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joc).
+**Enllaços amb altres temes:** 66 (reforç i retirada d'ajudes), 65 (escala d'ajudes i entrenament), 42 (hàbits de 0 a 6 anys), 40 (diversitat, DUA i teoria ecològica), 9 (pensament adolescent), 13 (expectatives i cooperació), 7 (coeducació i currículum ocult), 14 (educar en valors), 6 (grups), 57 (observació), 62 (programació), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joc), 29 (com s'explica un joc) i 41 (la cura com a aprenentatge).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

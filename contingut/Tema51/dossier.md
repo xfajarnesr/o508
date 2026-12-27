@@ -315,7 +315,7 @@ El RD 1052/2026 modifica el 132/2010. Els **parcs infantils públics** no són �
 **★ En una línia:** a aquesta edat, **jugar és moure's**. L'OMS recomana almenys **180 minuts** d'activitat física repartits al llarg del dia, d'**1 a 4 anys**. De 3 a 4 anys, almenys **60** han de ser d'intensitat moderada o alta.
 :::
 
-Les directrius són del **2019**. També diuen que cap criatura no hauria d'estar **més d'una hora seguida** lligada en un cotxet o una gandula, i que els nadons necessiten **joc a terra** cada dia. Als dos anys, com a màxim una hora de pantalla.
+Les directrius són del **2019**. També diuen que cap criatura no hauria d'estar **més d'una hora seguida** lligada en un cotxet o una gandula, i que els nadons necessiten **joc a terra** cada dia. Als dos anys, com a màxim una hora de pantalla. A Catalunya, **cap** fins als 3 (tema 42).
 
 | Edat | Què demana el cos | Què hi posa l'adult |
 |----------------|------------------------------------|------------------------------------------|

@@ -38,7 +38,7 @@ Dos gots iguals amb la mateixa quantitat de suc. Una nena de quatre anys ho mira
 Aquest tema va de la segona lectura. Qui treballa amb infants sent respostes com aquesta cada dia. Si només les corregeix, l'infant aprèn què ha de dir. Si li pregunta per què ho veu així i li dona una gerra per provar-ho, **pensa**.
 
 ::: {custom-style="Memoria"}
-**◆ Què es deixa per a altres temes.** Les teories de l'aprenentatge, la bastida i els models didàctics són al **tema 36**. Les fites de salut i autonomia, al **42**. Les necessitats educatives i el circuit amb el CDIAP, al **40**. La discapacitat intel·lectual, al **59**. El vincle i el joc amb els altres seran al **47**, i les emocions, al **48**.
+**◆ Què es deixa per a altres temes.** Les teories de l'aprenentatge, la bastida i els models didàctics són al **tema 36**. Les fites de salut i autonomia, al **42**. Les necessitats educatives i el circuit amb el CDIAP, al **40**. La discapacitat intel·lectual, al **59**. El vincle i el joc amb els altres són al **47**, les emocions, al **48**, i el joc com a eix de la jornada, al **51**.
 :::
 
 # 2 · Desenvolupament cognitiu: teories explicatives ★
@@ -224,7 +224,7 @@ L'última fila s'oblida sovint. La LEC diu que l'educació infantil ha de **prev
 - **2-3 anys:** joc simbòlic amb objectes reals, classificar en recollir, contes que es repeteixen, trencaclosques de poques peces.
 - **3-6 anys:** construccions, receptes, jocs de taula amb dau, hort, ombres, mapes, endevinalles i projectes petits.
 
-Amb els menors de tres anys, tot el que hi hagi a l'abast ha de ser **més gros que la seva boca**. Els imants solts i les piles no entren a l'aula.
+Amb els menors de tres anys, tot el que hi hagi a l'abast ha de ser **més gros que la seva boca**. Els imants solts i les piles no entren a l'aula. La revisió de seguretat i la panera, pas a pas, són al tema 51.
 
 ## 6.3 Pantalles ★
 
@@ -441,7 +441,7 @@ Al Saüc, la SA va a **0018, RA4**, amb 0015 com a interrelació. Si l'enunciat 
 Tornem al suc. D'aquí a dos o tres anys, la nena dirà que n'hi ha igual, i li semblarà evident. No haurà estat perquè algú l'hagi corregit. Haurà abocat molta aigua, en molts gots, amb algú a prop que li preguntava. **Formem professionals que, davant d'una resposta estranya, no diguin «no». Que diguin «ensenya-m'ho».**
 :::
 
-**Enllaços amb altres temes:** 36 (teories, bastida i models), 40 (diversitat, senyals d'alerta i CDIAP), 42 (hàbits, pantalles i son), 59 (discapacitat intel·lectual), 13 (famílies i expectatives), 7 (estereotips i coeducació), 57 (observació), 62 (programació), 66 (atenció i conducta), 9 (pensament adolescent), 47 i 48 (vincle i emocions), 51 (joc).
+**Enllaços amb altres temes:** 36 (teories, bastida i models), 40 (diversitat, senyals d'alerta i CDIAP), 42 (hàbits, pantalles i son), 59 (discapacitat intel·lectual), 13 (famílies i expectatives), 7 (estereotips i coeducació), 57 (observació), 62 (programació), 66 (atenció i conducta), 9 (pensament adolescent), 47 i 48 (vincle i emocions), 51 (joc) i 41 (jornada i cures).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

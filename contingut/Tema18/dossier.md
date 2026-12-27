@@ -33,7 +33,7 @@
 
 Hi ha centres cívics amb l'agenda plena on sempre hi va la mateixa gent. S'hi fan tallers, xerrades i concerts, i les memòries diuen que tot ha anat bé. Però ningú no pregunta qui no hi va, ni qui va decidir què s'hi feia. Aquest és el problema que ha de resoldre la planificació de l'animació sociocultural (ASC).
 
-Les dades expliquen per què importa. El 2025, només el **12,1 %** de les persones enquestades a Catalunya participava en associacions culturals, quan el 2023 eren el 16 % (*Enquesta de participació cultural*, 2025, a través d'*El Món de la Tele*). I una de cada quatre no va a concerts **pel preu** (Observatori de la Cultura, 2025). Al costat d'això, hi ha una gran força: el 2023 es van comunicar a la Generalitat **11.484 activitats de lleure** amb **558.741 participants**, i entitats juvenils inscrites al cens en van organitzar el **42 %** (Direcció General de Joventut, 2024).
+Les dades expliquen per què importa. El 2025, només el **12,1 %** de les persones enquestades a Catalunya participava en associacions culturals. Entre les que no van a concerts, el **21,8 %** diu que és **pel preu** (*Enquesta de participació cultural*, Departament de Cultura, 2026). No comparis la primera dada amb el 16 % del 2023: des del 2024 la mostra és diferent. Al costat d'això, hi ha una gran força: el 2023 es van comunicar a la Generalitat **11.484 activitats de lleure** amb **558.741 participants**, i entitats juvenils inscrites al cens en van organitzar el **42 %** (Direcció General de Joventut, 2024).
 
 El tema segueix el recorregut d'un projecte d'animació: què té de propi planificar-lo, per quines fases passa, amb quins elements i tècniques es programa, com es gestionen els recursos i els tràmits, i per què el projecte ho lliga tot.
 
@@ -63,7 +63,7 @@ La paraula *animació* té dues arrels que ajuden a explicar-la: *anima*, donar 
 | **Exemple** | Entrades a meitat de preu | Un grup de veïns programa el cicle de cinema |
 | **Indicador** | Assistents | Persones i entitats que decideixen i organitzen |
 
-No són enemigues. Un concert barat a la plaça és bo. Però si tota la programació és del primer tipus, hi ha **difusió cultural**, i encara no hi ha animació.
+No són enemigues. Un concert barat a la plaça és bo. Però si tota la programació és del primer tipus, hi ha **difusió cultural**, i encara no hi ha animació. Els tres models, amb dades, són al tema 24.
 
 ::: {custom-style="Memoria"}
 **◆ La prova de la porta.** Mira qui té les claus de l'equipament. Si només les té el conserge, és un servei. Si també les té una entitat, comença a ser un projecte d'animació.
@@ -340,6 +340,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 | **Llei 11/2009** i **Decret 112/2010**, espectacles i activitats recreatives | Art. 80 (assegurances), 108 a 114 (actes extraordinaris). Excepció comunitària: **Llei 5/2017** |
 | **Llei 11/2023**, foment de l'associacionisme | Art. 11 (coproduir i coavaluar les polítiques), 15 (assessorament), 17 (finançament), 19 (espais) |
 | **Llei 25/2015**, del voluntariat i l'associacionisme | Art. 8: drets de les persones voluntàries. Art. 11: deures de l'entitat |
+| **Llei 19/2026**, del patrimoni cultural immaterial (vigent des de l'11/01/2027) | Festes i oficis tradicionals: tràmits simplificats a l'espai públic (art. 31) i assajos exempts dels límits de soroll de 8 a 22 h (disposició final segona). Tema 24 |
 | **Llei 33/2010**, de polítiques de joventut | Marc dels plans locals i del *Pla nacional de joventut 2030* |
 | **Llei 13/2014**, d'accessibilitat, i **Llei 17/2015**, d'igualtat | Accessibilitat i perspectiva de gènere des del disseny |
 | **RD 1684/2011** i **Ordre ENS/73/2017** | Títol i currículum del CFGS d'Animació Sociocultural i Turística |
@@ -476,7 +477,7 @@ Un projecte d'animació ben fet es reconeix perquè:
 Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li la porta i preparar-ho tan bé que un dia pugui obrir-la sense nosaltres. Els permisos, les assegurances i els números no són el contrari de la participació: són el que la fa possible sense prendre mal. La pregunta que l'alumnat s'ha d'endur és aquesta: **qui té les claus, i qui les hauria de tenir?**
 :::
 
-**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència), 11 (gent gran), 14 (valors al lleure) i 7 (coeducació i medi rural).
+**Enllaços amb altres temes:** 62 (planificació general), 19 (avaluació i investigació-acció), 57 (recollida d'informació), 1 (tercer sector i voluntariat), 20 i 21 (desenvolupament comunitari), 6 (dinàmica de grups), 8 i 9 (adolescència), 11 (gent gran), 14 (valors al lleure), 7 (coeducació i medi rural), 24 (cultura: models, formats i públics), 29 (oci, jocs i ludoteques) i 56 (persones migrades i entitats).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -493,10 +494,10 @@ Planificar l'animació no és omplir una agenda. És mirar qui falta, obrir-li l
 
 **Normativa:** la de l'apartat 8. Decret 267/2016 (DOGC 7157, 07/07/2016) · Decret 112/2010 (DOGC 5709, 07/09/2010) · Llei 11/2023 (DOGC 9069, 29/12/2023, text consolidat del BOE) · Llei 5/2017, a través de la Diputació de Barcelona (*Interacció*, abril de 2025) · *Projecte de llei de drets culturals* (BOPC 299, 16/09/2025, i BOPC 623, 05/11/2026).
 
-**Dades:** Departament de Cultura, *Enquesta de participació cultural de Catalunya 2025*, a través d'*El Món de la Tele* i de l'Observatori de la Cultura · Direcció General de Joventut, *Informe anual 2023 d'activitats d'educació en el lleure* · XTEC, mòduls professionals del CFGS d'Animació Sociocultural i Turística (20/04/2024) i orientacions de 2024.
+**Dades:** Departament de Cultura, *Enquesta de participació cultural de Catalunya 2025* (*Cultura viva. Informes*, 66, 2026), p. 17-22 · Direcció General de Joventut, *Informe anual 2023 d'activitats d'educació en el lleure* · XTEC, mòduls professionals del CFGS d'Animació Sociocultural i Turística (20/04/2024) i orientacions de 2024.
 
 **Llibres i referents:** Ander-Egg, *Metodología y práctica de la animación sociocultural* · Trilla (coord.), *Animación sociocultural* (Ariel, 1997) · Trilla i Novella, «Educación y participación social de la infancia» (*Revista Iberoamericana de Educación*, 26, 2001) · Ventosa, *Desarrollo y evaluación de proyectos socioculturales* (CCS, 2001) · Pérez Serrano, *Elaboración de proyectos sociales* (Narcea).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017**. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. L'informe complet de l'**Enquesta 2025** no era accessible.
+**⚠ Pendent de contrastar.** El número d'article de l'excepció de la **Llei 5/2017**. El **Decret 112/2010** s'ha llegit en una còpia municipal, i cal mirar si les quanties o els terminis han canviat. Les regles sobre **drets d'autor** i imatges s'expliquen en general, sense haver-ne consultat les tarifes. El Decret 267/2016 no s'ha pogut comprovar si diu com s'**arrodoneix** el percentatge de titulats. La definició de **Trilla** i la d'**Ander-Egg** estan resumides, no citades literalment. La **Llei 19/2026** s'ha llegit en el text que en publica l'INAP: cal mirar-la al DOGC.
 :::

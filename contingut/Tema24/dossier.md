@@ -445,7 +445,7 @@ Abans de demanar un equipament nou, **inventari**: què hi ha, de qui és, quan 
 Tornem a la plaça. El concert s'ha acabat, i algú compta les cadires. Al costat, una noia que ha escoltat tota l'estona ajuda a plegar-ne una pila i pregunta qui tria els grups. Aquella pregunta és el millor indicador de la nit, i no surt a cap memòria. **Formem professionals que sàpiguen omplir una plaça, i que s'adonin de qui està a punt de canviar de lloc.**
 :::
 
-**Enllaços amb altres temes:** 18 (planificació de l'animació, tràmits i pressupost), 62 (planificació general), 19 (avaluació), 57 (recollida d'informació), 20 i 21 (mapes i projectes comunitaris), 6 (grups), 7 (coeducació i medi rural), 11 (gent gran), 14 (valors), 56 (persones migrades i llaços), 59 (discapacitat) i 1 (voluntariat i tercer sector).
+**Enllaços amb altres temes:** 18 (planificació de l'animació, tràmits i pressupost), 62 (planificació general), 19 (avaluació), 57 (recollida d'informació), 20 i 21 (mapes i projectes comunitaris), 6 (grups), 7 (coeducació i medi rural), 11 (gent gran), 14 (valors), 56 (persones migrades i llaços), 59 (discapacitat), 1 (voluntariat i tercer sector), 29 (oci i jocs) i 55 (exclusió).
 
 ## 14.1 El que diu el temari antic i com s'ha de dir ara
 

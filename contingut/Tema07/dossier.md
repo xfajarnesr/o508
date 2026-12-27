@@ -150,7 +150,7 @@ El pes no és petit. El 2023 es van fer **11.484** activitats de lleure educatiu
 
 «És culpa de les males companyies.» La recerca ho matisa. Una metaanàlisi de **60 estudis** que seguien nois i noies en el temps va trobar que la conducta dels companys **prediu una mica** com canviarà la pròpia, amb un efecte **petit** (β = 0,08; Giletta i altres, 2021). Una reanàlisi de les mateixes dades avisa que fins i tot aquest efecte **podria ser un miratge estadístic** (Sorjonen i altres, 2023).
 
-Què en fem? Dues coses. **No diguis «influència» quan pot ser «tria»**: sovint ens ajuntem amb qui ja s'assembla a nosaltres. I recorda que la influència, quan hi és, **també serveix per a bé**. El que sí que pesa molt és **quedar-se'n fora** (tema 6).
+Què en fem? Dues coses. **No diguis «influència» quan pot ser «tria»**: sovint ens ajuntem amb qui ja s'assembla a nosaltres. I recorda que la influència, quan hi és, **també serveix per a bé**. El que sí que pesa molt és **quedar-se'n fora** (tema 6). Com s'aprèn a jugar amb els altres, de 0 a 6 anys, és al tema 47.
 
 ## 4.5 Mitjans de comunicació i pantalles ★
 
@@ -243,7 +243,7 @@ De **15 a 34 anys**, el **38,3 %** dels joves que es consideren urbans voldrien 
 La Llei 17/2015 hi dedica l'**article 50**, sobre l'apoderament de les dones del món rural, i posa la presència escassa de dones al costat del despoblament i de l'empobriment, com a problemes que cal combatre alhora.
 
 ::: {custom-style="Alerta"}
-**⚠ No facis una postal.** «El poble és tranquil i tradicional, la ciutat és freda i moderna» és un estereotip, i ve al temari antic. Una urbanització sense plaça pot aïllar més que un barri de blocs (tema 20), i hi ha pobles amb més entitats per habitant que cap ciutat.
+**⚠ No facis una postal.** «El poble és tranquil i tradicional, la ciutat és freda i moderna» és un estereotip, i ve al temari antic. Una urbanització sense plaça pot aïllar més que un barri de blocs (tema 20), i hi ha pobles amb més entitats per habitant que cap ciutat. Un programa cultural per a quatre pobles petits està resolt al tema 24.
 :::
 
 # 7 · Tècniques que es poden explicar al tribunal ★
@@ -424,7 +424,7 @@ La intenció és bona i l'observació també. I surt malament. El segon dia el f
 La dona nova torna a la fleca el dissabte següent, i ara sí: «Qui és l'última?». Algú li somriu i s'aparta una mica. **Ja és de la cua.** Socialitzar-se és això, i dura tota la vida. Però hi ha cues que no són justes, on sempre s'espera la mateixa gent. Formem professionals que sàpiguen fer dues coses: **ensenyar la frase a qui no la sap**, i preguntar en veu alta **per què la cua va així**.
 :::
 
-**Enllaços amb altres temes:** 8 (pubertat i estils educatius), 9 (moral, identitat, amistat i mapa de xarxa), 6 (dinàmica de grups), 13 (famílies, expectatives i capital cultural), 42 (hàbits i normes de 0 a 6 anys), 55 (exclusió i condicions del contacte), 20 i 21 (comunitat), 18 (animació i lleure), 11 (jubilació), 66 (modelatge i reforç), 69 (el TIS a l'institut), 62 (programa), 19 (avaluació), 14 (educació en valors) i 12 (educació per a la salut).
+**Enllaços amb altres temes:** 8 (pubertat i estils educatius), 9 (moral, identitat, amistat i mapa de xarxa), 6 (dinàmica de grups), 13 (famílies, expectatives i capital cultural), 42 (hàbits i normes de 0 a 6 anys), 55 (exclusió i condicions del contacte), 20 i 21 (comunitat), 18 (animació i lleure), 11 (jubilació), 66 (modelatge i reforç), 69 (el TIS a l'institut), 62 (programa), 19 (avaluació), 14 (educació en valors), 12 (educació per a la salut), 24 (cultura en pobles petits), 29 (oci i desigualtat), 41 (qui cuida), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (joguines i gènere) i 56 (col·lectius i migració).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

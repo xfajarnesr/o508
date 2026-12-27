@@ -244,7 +244,7 @@ Amb un infant desbordat **no es pot raonar**. L'ordre és sempre el mateix: **se
 4. Espera. Hi ha qui vol una abraçada i qui no vol que el toquin.
 5. Quan ja ha passat, assagen què podia fer.
 
-Un **racó de calma** ajuda si l'infant hi va perquè vol i hi pot anar acompanyat. Si l'hi envien castigat, és la cadira de pensar amb coixins.
+Un **racó de calma** ajuda si l'infant hi va perquè vol i hi pot anar acompanyat. Si l'hi envien castigat, és la cadira de pensar amb coixins. Els cinc passos per acompanyar una emoció de cada dia són al tema 48.
 
 ## 6.3 Resoldre un conflicte en cinc frases ★
 
@@ -459,7 +459,7 @@ La **Muntsa**, la tècnica d'educació infantil, no hi està d'acord ni en desac
 La cremallera de la nena de l'entrada puja en dos segons si ho fem nosaltres i en quaranta si ho fa ella. **Aquests trenta-vuit segons són el programa.** Formem tècnics i tècniques que sàpiguen preparar el lloc, mirar què passa de debò i esperar amb les mans quietes.
 :::
 
-**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu), 36 (aprenentatge i retirada d'ajudes), 12 (hàbits de salut), 6 (dinàmica de grups) i 7 (normes i coeducació).
+**Enllaços amb altres temes:** 40 (diversitat 0-6, EAP i CDIAP), 41 (necessitats bàsiques i adaptació), 65 (escala d'ajudes i EHS), 66 (bases de la modificació de conducta), 13 (programes amb famílies), 31 (indicadors de maltractament), 9 (cercle restauratiu), 8 (estils educatius), 19 (avaluació), 62 (planificació), 47 i 48 (desenvolupament social i afectiu), 36 (aprenentatge i retirada d'ajudes), 12 (hàbits de salut), 6 (dinàmica de grups), 7 (normes i coeducació), 45 (pensament i llenguatge) i 51 (joc i conflictes).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

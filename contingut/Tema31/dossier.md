@@ -112,7 +112,7 @@ I tres cauteles més:
 
 ## 3.3 Conseqüències i resiliència
 
-L'estrès intens i repetit, sense cap adult que el calmi, afecta el son, l'atenció, l'aprenentatge i la relació. **Bowlby** i **Ainsworth** ho expliquen des del vincle: quan qui hauria de protegir fa por, l'infant no té on refugiar-se. Per això pot rebutjar justament qui el vol ajudar.
+L'estrès intens i repetit, sense cap adult que el calmi, afecta el son, l'atenció, l'aprenentatge i la relació. **Bowlby** i **Ainsworth** ho expliquen des del vincle: quan qui hauria de protegir fa por, l'infant no té on refugiar-se. Per això pot rebutjar justament qui el vol ajudar. Compte: les proves de vincle serveixen per estudiar grups, i **no per etiquetar un infant** ni per demostrar un maltractament (tema 47).
 
 Però no és una sentència. **Cyrulnik** va divulgar la idea de **resiliència**, i **Barudy i Dantagnan** hi posen una condició: fa falta algú que hi cregui. En diuen un *tutor de resiliència*. Pot ser una mestra, una família acollidora o el monitor de bàsquet.
 
@@ -207,7 +207,7 @@ La llei els vol **oberts, integrats al barri i organitzats en unitats petites**,
 
 | Recurs | Per a què serveix |
 |--------------------------------|-----------------------------------------------------------------|
-| **Centre d'acolliment** | Atenció immediata i transitòria mentre s'estudia el cas i es proposa una mesura. Màxim 6 mesos (art. 111) |
+| **Centre d'acolliment** | Atenció immediata i transitòria mentre s'estudia el cas i es proposa una mesura. Màxim 6 mesos (art. 111). Amb **menys de 6 anys**, la família acollidora va primer i el centre, en general, no pot passar de **3 mesos** (LO 1/1996, art. 21.3) |
 | **CRAE** (centre residencial d'acció educativa) | Viure-hi i educar-se mentre dura la mesura, amb escola i lleure del barri |
 | **CREI** (centre residencial d'educació intensiva) | Adolescents amb alteracions greus de conducta. Les restriccions de sortida tenen límits i control de la Fiscalia (art. 133) |
 | **Pisos i programes per a joves** | Preparar la vida adulta a partir dels 16 anys (art. 146). Vegeu el tema 9 |
@@ -237,7 +237,7 @@ En l'adopció **internacional** regeix la subsidiarietat: primer es busca una fa
 
 Qui treballa amb un infant protegit no fa teràpia, però pot curar molt. Quatre coses que depenen de nosaltres:
 
-1. **Previsibilitat.** Horaris visibles, canvis avisats i un adult que hi és quan diu que hi serà.
+1. **Previsibilitat.** Horaris visibles, canvis avisats i un adult que hi és quan diu que hi serà. Com s'organitza un vespre igual per a tothom, amb menuts, és al tema 41.
 2. **Mirar darrere la conducta.** No «què li passa?», sinó «què li ha passat?». L'anàlisi ABC és al **tema 65**.
 3. **Història pròpia.** Un **llibre de vida** amb fotos, noms i llocs. Qui ha viscut en quatre cases necessita algú que li guardi la memòria.
 4. **Respecte per la família.** Mai criticar-la davant seu. Estimar els pares no és cap problema que s'hagi de corregir.
@@ -389,7 +389,7 @@ I l'equip s'ha de cuidar. Escoltar dolor cada setmana desgasta, i la **supervisi
 La protecció no comença en un despatx de la DGPPIA. Comença en un menjador, en un pati o en un canvi de bolquers, quan algú veu una cosa que no encaixa i no la deixa passar. No li demanem que n'estigui segur, ni que ho resolgui. Li demanem que miri, que escolti, que ho digui a qui toca i que **l'endemà hi torni a ser**.
 :::
 
-**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 66 (contencions i mesures correctores), 42 (quan es perd un hàbit), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat), 63 (serveis socials), 6 (quedar-se fora del grup) i 7 (coeducació).
+**Enllaços amb altres temes:** 13 (programes familiars i compromís socioeducatiu), 64 (visita, genograma i ecomapa), 69 (l'escola, el TIS i la coordinació de benestar), 9 (joves extutelats), 8 (edats legals i confidencialitat), 65 (conducta i registre ABC), 66 (contencions i mesures correctores), 42 (quan es perd un hàbit), 40 (detecció a l'escola infantil), 62 (planificació), 57 (observar i escriure fets), 1 (primera trobada), 47 i 48 (vincle i afectivitat), 63 (serveis socials), 6 (quedar-se fora del grup), 7 (coeducació), 29 (lleure segur), 41 (vida quotidiana en un centre amb menuts), 51 (el joc com a pista, i no com a prova) i 56 (tràfic de persones).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

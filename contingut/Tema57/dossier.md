@@ -141,7 +141,7 @@ Amb grups petits o **difícils de trobar** es fan servir altres camins. El **mos
 
 ## 4.1 L'observació ★
 
-Pot ser **sistemàtica**, amb una graella decidida abans, o **oberta**, amb llibreta. Pot ser **participant**, si qui observa fa l'activitat, o **externa**. I la pot fer una persona o dues, cosa que permet comparar. Els instruments són el **diari**, el **registre anecdòtic**, la **graella**, el **mapa** i el registre ABC (tema 65). Tres regles que la fan bona:
+Pot ser **sistemàtica**, amb una graella decidida abans, o **oberta**, amb llibreta. Pot ser **participant**, si qui observa fa l'activitat, o **externa**. I la pot fer una persona o dues, cosa que permet comparar. Els instruments són el **diari**, el **registre anecdòtic**, la **graella**, el **mapa** i el registre ABC (tema 65). Per observar el joc d'un infant hi ha un full de quatre preguntes al tema 51. Tres regles que la fan bona:
 
 - **El mateix lloc a hores diferents.** Una plaça dimarts a les onze no és la mateixa que divendres a les nou del vespre.
 - **Escriure el mateix dia.** L'endemà ja no recordem, expliquem.
@@ -454,7 +454,7 @@ El **secret professional** té, doncs, un límit. Es comparteix amb l'equip el q
 Una fitxa plena tranquil·litza molt. Sembla que ja ho sabem tot d'algú. Però la informació que canvia una vida gairebé mai no té casella: és en un calaix, al dors d'un full o en un silenci de cinc segons. **La nevera la van mirar tots. Preguntar «què vas dinar ahir?», només un.** Formem professionals que facin aquesta pregunta.
 :::
 
-**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària) 6 (sociograma i dinàmica de grups) i 14 (deliberació ètica).
+**Enllaços amb altres temes:** 1 (primera trobada), 62 (planificació i necessitats), 19 (qüestionari, triangulació i investigació-acció), 64 (genograma, ecomapa i visita), 65 (línia de base, registre ABC i Barthel), 9 (mapa de xarxa), 31 (revelació i deure de comunicar), 63 (radiografia d'un servei), 55 (les set portes), 59 (com es fa una pregunta), 69 (el TIS a l'escola), 20 i 21 (diagnosi comunitària), 6 (sociograma i dinàmica de grups), 14 (deliberació ètica), 24 (inventari de qui fa què), 41 (entrevista amb famílies), 45, 47 i 48 (desenvolupament de 0 a 6 anys), 51 (observar el joc) i 56 (caracteritzar un col·lectiu).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -13,7 +13,7 @@
 | 1 Introducció | S'aprèn amb tres menes de persones: família, educadors i iguals | 3 |
 | 2 Programes d'intervenció familiar | De corregir famílies a enfortir-les. Tres nivells i set passos | 4 |
 | 3 Factors de l'aprenentatge | Socioambientals i interpersonals. L'origen pesa, però no decideix | 6 |
-| 4 Família i expectatives | Què ajuda de debò a casa. El cicle de l'expectativa i com es trenca | 6 |
+| 4 Família i expectatives | Què ajuda de debò a casa. El cicle de l'expectativa i com es trenca | 7 |
 | 5 Interacció entre iguals | Tutoria i cooperació. Cinc condicions perquè un grup sigui un equip | 8 |
 | 6 Marc normatiu | LDOIA, art. 102 a 105. LEC, art. 20, 25 i 27 | 10 |
 | 7 Cas pràctic | En Nil, 8 anys, i una família que «passa de tot» | 11 |
@@ -108,7 +108,7 @@ La xerrada informativa és el format més habitual i el més feble: arriba a qui
 **Una sessió de 90 minuts. 1.** Berenar i arribada, amb espai per als petits (15 min). **2.** Com ha anat la prova de la setmana? Primer, el que ha funcionat (15). **3.** Una escena quotidiana, representada **malament** pels professionals; el grup hi troba què canviaria (15). **4.** Idea clau en una frase i pràctica per parelles (25). **5.** Cadascú tria una prova petita per a casa (10). **6.** Tancament: què m'emporto? (10). **Norma del grup:** aquí no es donen lliçons, s'expliquen intents.
 :::
 
-Entre 8 i 12 persones és una mida raonable. Convé convidar **els pares i els avis**, i no només les mares: si a la convocatòria hi diu «mares», el programa confirma qui cuida. Canguratge, horari triat amb el grup, intèrpret i invitació personal fan més per l'assistència que qualsevol cartell.
+Entre 8 i 12 persones és una mida raonable. Convé convidar **els pares i els avis**, i no només les mares: si a la convocatòria hi diu «mares», el programa confirma qui cuida. Canguratge, horari triat amb el grup, intèrpret i invitació personal fan més per l'assistència que qualsevol cartell. Si el grup s'ha de portar sol, sense professional, és **ajuda mútua** (tema 56).
 
 # 3 · Factors socioambientals i interpersonals en l'aprenentatge ★
 
@@ -211,7 +211,7 @@ Els equips també tenen expectatives sobre **els equips**. Un servei que diu «a
 6. **Revisar els agrupaments.** Si ningú no canvia mai de grup, el grup ja no és un suport: és una etiqueta.
 
 ::: {custom-style="Memoria"}
-**◆ La prova del vidre.** Si algú de fora mirés l'aula o el servei sense so, podria endevinar de qui n'esperem poc? Si la resposta és sí, els infants ja fa temps que ho saben.
+**◆ La prova sense so.** Si algú de fora mirés l'aula o el servei sense so, podria endevinar de qui n'esperem poc? Si la resposta és sí, els infants ja fa temps que ho saben.
 :::
 
 # 5 · El valor educatiu de la interacció entre iguals ★
@@ -429,7 +429,7 @@ Entre els indicadors de risc de l'article 102 hi ha la falta d'atenció física 
 Una família que se sent capaç, un educador que pregunta i s'espera cinc segons, un company que et necessita per acabar. No són tres recursos cars, però cap no surt sol: es planifiquen, s'entrenen i s'avaluen. Perquè un infant arriba fins on arriba, però **surt de casa cap on algú l'espera**.
 :::
 
-**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 42 (hàbits en la infància), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats) i 62 (planificació).
+**Enllaços amb altres temes:** 64 (unitats de convivència i tècniques familiars), 31 (infància en risc i maltractament), 69 (escola, famílies i TIS), 8 (estils educatius), 40 (famílies a l'escola infantil), 42 (hàbits en la infància), 6 (dinàmica de grups), 7 (socialització), 36 (aprenentatge), 63 (serveis bàsics i especialitzats), 62 (planificació), 41 (peticions de les famílies), 45, 47 i 48 (pensament, vincle i emocions de 0 a 6 anys), 51 (espai familiar) i 56 (grup d'ajuda mútua).
 
 ## 10.1 El que diu el temari antic i com s'ha de dir ara
 

@@ -405,7 +405,7 @@ A escala europea, el **Marc de referència de competències per a una cultura de
 Tornem a l'autobús. L'adhesiu ha de continuar allà, perquè hi ha dies que cal. Però el dia que un noi s'aixeca d'un seient **que no en porta cap**, algú li ha ensenyat alguna cosa. No va ser amb un cartell. Va veure com ho feia una altra persona, un dia en van parlar, i després ho va provar. **Formem professionals que s'aixequin sense adhesiu, i que sàpiguen ensenyar-ho.**
 :::
 
-**Enllaços amb altres temes:** 7 (normes, valors i coeducació), 9 (moral, dilema i assemblea), 6 (grups i conflictes), 12 (salut), 42 (hàbits i conflictes de 0 a 6 anys), 1 (principis i ètica de la intervenció), 18 (lleure), 21 (projectes amb la gent), 65 (autonomia i risc), 31 (infància), 59 (discapacitat), 62 (projecte), 19 (avaluació), 47 i 48 (vincle i emocions).
+**Enllaços amb altres temes:** 7 (normes, valors i coeducació), 9 (moral, dilema i assemblea), 6 (grups i conflictes), 12 (salut), 42 (hàbits i conflictes de 0 a 6 anys), 1 (principis i ètica de la intervenció), 18 (lleure), 21 (projectes amb la gent), 65 (autonomia i risc), 31 (infància), 59 (discapacitat), 62 (projecte), 19 (avaluació), 47, 48 (vincle i emocions), 24 (democràcia cultural) i 29 (projecte d'un espai de lleure per a totes les edats).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

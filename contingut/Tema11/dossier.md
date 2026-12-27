@@ -243,7 +243,7 @@ En plegar es perden sobretot els **contactes petits**: el porter, la companya de
 
 **Voluntariat, sí. Mà d'obra gratis, no.** La Llei 25/2015 dona drets a qui en fa: formació, full de compromís, assegurança i poder dir què en pensa (art. 8). I hi ha qui ja ha fet prou: descansar també és una manera bona d'envellir.
 
-**Qui no surt a la foto.** L'home vidu que no ha trucat mai ell als amics, la dona que cuida, qui no parla bé català ni castellà, qui no pot pujar l'escala. En una activitat plena, la primera dada que cal mirar és **qui no hi és**.
+**Qui no surt a la foto.** L'home vidu que no ha trucat mai ell als amics, la dona que cuida, qui no parla bé català ni castellà, qui no pot pujar l'escala. En una activitat plena, la primera dada que cal mirar és **qui no hi és**. Per trobar quina peça falta (temps, diners, lloc, companyia o costum), hi ha una conversa pas a pas al tema 29.
 
 # 6 · Concepte i estima de si mateix ★
 
@@ -488,7 +488,7 @@ L'Evarist es lleva **a dos quarts de tres**, com sempre. S'asseu a la cuina i es
 Hi ha una pregunta que serveix per a una persona, per a un casal i per a una residència: **«si demà no hi fossis, qui et trobaria a faltar, i per què?»**. Envellir bé és poder-la contestar. La nostra feina no és omplir la tarda de ningú. És formar professionals que, davant d'una persona de vuitanta anys, preguntin **què sap fer** i no què feia.
 :::
 
-**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa), 6 (dinàmica de grups), 12 (educació per a la salut) i 7 (socialització i canvi de rol).
+**Enllaços amb altres temes:** 65 (comunicació, estimulació i autonomia), 64 (qui cuida, visita i família), 63 (serveis, Cartera i qui paga), 59 (envellir amb discapacitat), 66 (subjeccions i conducta), 57 (entrevista i valoració), 62 (planificació), 19 (avaluació), 18 (animació sociocultural), 20 i 21 (comunitat), 9 (mapa de xarxa), 13 (dependència apresa), 6 (dinàmica de grups), 12 (educació per a la salut), 7 (socialització i canvi de rol), 24 (cultura), 29 (acompanyar algú a trobar el seu oci), 48 (autoconcepte abans dels sis anys) i 56 (suport social i ajuda mútua).
 
 ## 12.1 El que diu el temari antic i com s'ha de dir ara
 

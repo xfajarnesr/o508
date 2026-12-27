@@ -225,7 +225,7 @@ Per això l'amistat no es pot donar per feta. Un servei no fabrica amics, però 
 | **Sociograma** | Preguntes confidencials sobre amb qui faries una tasca. Es mira el patró. Els resultats no es mostren al grup. Amb més detall, al tema 6 | Aïllament i subgrups (Moreno) |
 | **Cercle restauratiu** | Torn de paraula per ordre. Vegeu 6.2 | Reparar després d'un fet |
 | **Assemblea** | Ordre del dia obert, moderació rotativa, acords amb responsable i data | Normes i vida quotidiana |
-| **Mentoria** | Una persona adulta voluntària i formada, dues trobades al mes, un any | Xarxa fora del servei |
+| **Mentoria** | Una persona adulta voluntària i formada, trobades cada setmana o cada quinze dies, de sis mesos a un any. Les cinc peces són al tema 56 | Xarxa fora del servei |
 
 El mapa de la xarxa mira **una persona**. Si el cas és d'una casa sencera, l'eina és l'**ecomapa** (tema 64).
 
@@ -383,7 +383,7 @@ Al centre educatiu, tot això es concreta en el **projecte de convivència** (Re
 Un adolescent aprèn a pensar en el que podria ser, a decidir què és just i a trobar els seus. Són tres feines, i en cap no li cal algú que la hi faci. Li cal algú que hi sigui. Perquè fer-se gran no és no necessitar ningú: **és tenir algú a qui trucar un diumenge**.
 :::
 
-**Enllaços amb altres temes:** 8 (teories, pubertat, estils educatius i edats legals), 6 (dinàmica de grups), 7 (socialització), 14 (educació en valors), 36 (aprenentatge), 13 i 64 (famílies i unitats de convivència), 31 (acolliments, centres i protecció), 55 (exclusió i les set portes), 65 (habilitats socials i autonomia), 69 (el TIS a l'institut) i 62 (planificació).
+**Enllaços amb altres temes:** 8 (teories, pubertat, estils educatius i edats legals), 6 (dinàmica de grups), 7 (socialització), 14 (educació en valors), 36 (aprenentatge), 13 i 64 (famílies i unitats de convivència), 31 (acolliments, centres i protecció), 55 (exclusió i les set portes), 65 (habilitats socials i autonomia), 69 (el TIS a l'institut), 62 (planificació), 45, 47 i 48 (pensament, vincle i autoestima abans dels sis anys) i 56 (mentoria i suport social).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

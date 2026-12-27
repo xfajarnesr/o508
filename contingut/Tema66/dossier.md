@@ -146,7 +146,7 @@ L'encadenament, l'escala d'ajudes de 4 a 0 i l'entrenament en habilitats socials
 - **Quan es dona.** Al principi, **cada vegada**. Quan la conducta ja és estable, **de tant en tant**. El que es reforça de manera intermitent costa més de perdre, i per això enganxen les màquines escurabutxaques. També explica per què cedir «només avui» a una rebequeria la fa més forta.
 - **Principi de Premack.** Una activitat que agrada pot reforçar-ne una que no tant: «quan hagis endreçat, sortim». L'ordre importa, i el to també: és una seqüència, no una amenaça.
 
-**Els premis poden treure les ganes?** Sí, en certes condicions. Una metaanàlisi de **128 estudis** conclou que els premis materials i esperats **redueixen** la motivació per una activitat que **ja agradava**, sobretot en criatures. El comentari positiu i informatiu, en canvi, l'**augmenta** (Deci, Koestner i Ryan, 1999). Hi ha autors que ho discuteixen, però la conclusió pràctica és prudent: no paguis el que ja fa de gust, i explica què ha anat bé.
+**Els premis poden treure les ganes?** Sí, en certes condicions. Una metaanàlisi de **128 estudis** conclou que els premis materials i esperats **redueixen** la motivació per una activitat que **ja agradava**, sobretot en criatures. El comentari positiu i informatiu, en canvi, l'**augmenta** (Deci, Koestner i Ryan, 1999). Hi ha autors que ho discuteixen, però la conclusió pràctica és prudent: no paguis el que ja fa de gust, i explica què ha anat bé. Quin elogi ajuda i quin no, amb infants petits, és al tema 48.
 
 ## 4.3 Contracte de contingències i economia de fitxes
 
@@ -396,7 +396,7 @@ El consentiment no és un tràmit del primer dia. Una persona que no parla tamb�
 Una estrella daurada pot enganxar-se a un calendari durant vint-i-dos dies sense que ningú sàpiga què està premiant. Modificar conductes és fàcil. **Saber què reforcem, per a qui i fins quan** és l'ofici. Formem professionals que preparin bé el primer dia i, sobretot, l'últim: aquell en què ja no fan falta.
 :::
 
-**Enllaços amb altres temes:** 65 (escala d'ajudes, EHS, registre ABC, crisi i economia de fitxes mal feta), 59 (suports, consentiment i dolor abans que conducta), 42 (hàbits en la infància), 40 (0-6), 31 (maltractament i protecció), 9 (cercle restauratiu i mediació), 13 (família i expectatives), 19 (avaluació i indicadors), 57 (observació i registre), 62 (planificació), 36 (teories de l'aprenentatge i motivació) i 12 (hàbits de salut).
+**Enllaços amb altres temes:** 65 (escala d'ajudes, EHS, registre ABC, crisi i economia de fitxes mal feta), 59 (suports, consentiment i dolor abans que conducta), 42 (hàbits en la infància), 40 (0-6), 31 (maltractament i protecció), 9 (cercle restauratiu i mediació), 13 (família i expectatives), 19 (avaluació i indicadors), 57 (observació i registre), 62 (planificació), 36 (teories de l'aprenentatge i motivació), 12 (hàbits de salut), 41 (rutines), 45 (atenció i funcions executives) i 48 (elogi i emocions).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 

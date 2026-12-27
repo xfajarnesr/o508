@@ -37,7 +37,7 @@ Aquesta mirada dura un segon i gairebé ningú no s'hi fixa. És tan habitual qu
 A dins hi ha tot el tema. La nena té una persona de confiança (el **vincle**). Gràcies a això, va a trobar el món i els altres (la **socialització**). I un dia, al lloc de l'avi hi haurà una educadora que fins fa quatre setmanes era una desconeguda (l'**escola**).
 
 ::: {custom-style="Memoria"}
-**◆ Què es deixa per a altres temes.** Socialització, normes i rols de gènere en general, al **tema 7**. Hàbits, conflictes i alteracions de la conducta, al **42**. Com pensa l'infant, al **45**. Programes amb famílies, al **13**. Maltractament i acolliment, al **31**. Les emocions, l'autoconcepte i l'autoestima seran al **48**.
+**◆ Què es deixa per a altres temes.** Socialització, normes i rols de gènere en general, al **tema 7**. Hàbits, conflictes i alteracions de la conducta, al **42**. Com pensa l'infant, al **45**. Programes amb famílies, al **13**. Maltractament i acolliment, al **31**. Les emocions, l'autoconcepte i l'autoestima són al **48**.
 :::
 
 # 2 · Desenvolupament social de 0 a 6 anys ★
@@ -184,7 +184,7 @@ El Consell d'Educació de Catalunya situava l'escolarització en el **69,8 %** a
 
 L'escola hi aporta una cosa que la família no pot donar: **ser un entre iguals**. Hi aporta també un adult que tracta tothom amb la mateixa regla. I pot fer de segona base segura. Amb **40 estudis** i 2.867 infants, es va veure que sí que fan vincles segurs amb les educadores, tot i que amb la prova clàssica surten menys sovint que amb els pares. El que hi pesa més, en un centre, **no és l'atenció individual, sinó com tracta tot el grup** (Ahnert i altres, 2006). L'infant mira com consoles els altres i en treu conclusions.
 
-D'aquí surten tres condicions d'equip: **pocs adults i estables**, **ràtios** que ho permetin (màxim 8 a I0, 13 a I1 i 20 a I2) i un **referent** que rep, canvia, dona menjar i consola.
+D'aquí surten tres condicions d'equip: **pocs adults i estables**, **ràtios** que ho permetin (a Catalunya, grups de 8 a I0, 13 a I1 i 20 a I2 com a màxim) i un **referent** que rep, canvia, dona menjar i consola.
 
 ## 5.3 Els iguals: jugar al costat també és jugar ★
 
@@ -267,12 +267,12 @@ L'**eix 1** («Un infant que creix amb autonomia i confiança») hi afegeix dema
 | **Decret 21/2023**, articles | Transició positiva de casa a l'escola (3.2.b). Seguretat afectiva (4.b) i relació amb els altres (4.f). Tutoria: que tothom se senti acollit i segur (10.1). **Entrevista individual abans del curs**, per a una bona adaptació (11.4) |
 | **LOE**, art. 12 i 14 | Finalitat: també el desenvolupament **social** i els valors cívics (12.3). Cooperació estreta amb les famílies (12.4). Convivència i relació social (14.3). Afecte, confiança i vincle segur (14.6) |
 | **LEC** (Llei 12/2009), art. 56 | Desenvolupament global i compensar desigualtats (56.1), detecció precoç (56.3), famílies (56.4) |
-| **Decret 282/2006** | Requisits del 0-3, amb les ràtios |
+| **Decret 282/2006** i **Reial decret 1052/2026** | Requisits del 0-3. El català fixa el màxim **per grup** (8, 13 i 20). L'estatal, vigent des del 2/01/2027, el fixa **per professional** (4, 6 i 8) i s'aplica del curs 2027-2028 al 2029-2030 (tema 41) |
 | **LDOIA** (Llei 14/2010) i **LOPIVI** | Interès superior de l'infant i deure de comunicar el risc (tema 31) |
 | **Decret 150/2017** i **Decret 261/2003** | Detecció a l'aula i CDIAP (tema 40) |
 | **Llei 13/2025**, art. 33 | Coeducació. **Ha de sortir a la teva prova** (33.7; tema 7) |
 
-**El que no diu cap norma.** Els documents d'organització del Departament recullen l'entrevista prèvia i la «transició positiva», però **no fixen quants dies** ha de durar la familiarització ni si la família hi pot ser a dins. Ho decideix **cada centre**. Al supòsit, això vol dir que hi ha marge i que cal justificar-ho.
+**El que no diu cap norma: quants dies.** Els documents d'organització del 2026-2027 per a les escoles bressol sí que preveuen horari especial els primers dies, entrada esglaonada i que la família **s'hi quedi el temps necessari** (*Organització de les escoles bressol*, ap. 2.2; tema 41). La durada **no la fixen**: la decideix **cada centre**. Al supòsit, això vol dir que hi ha marge i que cal justificar-ho.
 
 ::: {custom-style="Alerta"}
 **⚠ Normes del temari rebut que no són nostres.** El Decret 12/2008 és de **Castella i Lleó**. El 37/2008 i el 38/2008, del **País Valencià**. El Reial decret 1630/2006 el va substituir el **95/2022**.
@@ -362,7 +362,7 @@ L'**eix 1** («Un infant que creix amb autonomia i confiança») hi afegeix dema
 | La relació amb les famílies | **0018**, RA4 | CA 4.3, 4.5 i 4.10: guions, actitud i comunicació |
 | Infants petits en risc o en acolliment | **0018**, RA1 i RA3 | Vincle i protecció (tema 31) |
 
-Al Ginjoler, la SA va a **0016, RA1**, amb el 0018 com a interrelació. *El joc infantil i la seva metodologia* **és de la 625**: si el cas parla de joc entre companys, digues **0016, RA2**.
+Al Ginjoler, la SA va a **0016, RA1**, amb el 0018 com a interrelació. *El joc infantil i la seva metodologia* **és de la 625**: si el cas parla de joc entre companys, digues **0016, RA2**. El joc com a eix és al tema 51.
 
 # 10 · Aplicació a l'aula de cicle ★
 
@@ -406,7 +406,7 @@ Al Ginjoler, la SA va a **0016, RA1**, amb el 0018 com a interrelació. *El joc 
 Tornem al parc. D'aquí a uns anys, la nena ja no mirarà enrere a cada deu passes. No serà perquè hagi deixat de necessitar ningú, sinó perquè **ho durà a dins**. Mentrestant, algú ha de ser al banc. **Formem professionals cap a qui un infant pugui mirar enrere, i trobar-los.**
 :::
 
-**Enllaços amb altres temes:** 7 (socialització i coeducació), 8 (estils educatius), 13 (programes amb famílies), 31 (maltractament i acolliment), 36 (joc guiat i models de l'infantil), 40 (diversitat, senyals d'alerta i CDIAP), 41 (jornada i necessitats bàsiques), 42 (hàbits, conflictes i retraïment), 45 (com pensa l'infant), 48 (emocions), 57 (observació i entrevista), 62 (programació), 64 (famílies).
+**Enllaços amb altres temes:** 7 (socialització i coeducació), 8 (estils educatius), 13 (programes amb famílies), 31 (maltractament i acolliment), 36 (joc guiat i models de l'infantil), 40 (diversitat, senyals d'alerta i CDIAP), 41 (jornada i necessitats bàsiques), 42 (hàbits, conflictes i retraïment), 45 (com pensa l'infant), 48 (emocions), 57 (observació i entrevista), 62 (programació), 64 (famílies) i 51 (el paper de l'adult en el joc).
 
 ## 11.1 El que diu el temari antic i com s'ha de dir ara
 
@@ -423,7 +423,7 @@ Tornem al parc. D'aquí a uns anys, la nena ja no mirarà enrere a cada deu pass
 
 ## 11.2 Bibliografia i fonts
 
-**Normativa llegida al BOE (desembre de 2026):** LO 2/2006, art. 12 i 14. La Llei 12/2009, art. 56, es va llegir per al tema 45. **Altres:** Decret 21/2023, art. 3, 4, 10, 11 i annex 2, eixos 1 i 4 (text publicat, en una còpia i en extracte) · Departament d'Educació i Formació Professional, *Currículum de l'educació infantil*, documents per a l'organització i la gestió dels centres (sense data, en extracte) · Reial decret llei 42/2026, de 24 de novembre, a través de La Moncloa i de premsa del desembre · Consell d'Educació de Catalunya, document 3/2025, en extracte · Preinscripció 2026-2027 (Generalitat) · XTEC, mòduls 0016 i 0018.
+**Normativa llegida al BOE (desembre de 2026):** LO 2/2006, art. 12 i 14. La Llei 12/2009, art. 56, es va llegir per al tema 45. **Altres:** Decret 21/2023, art. 3, 4, 10, 11 i annex 2, eixos 1 i 4 (text publicat, en una còpia i en extracte) · Departament d'Educació i Formació Professional, *Currículum de l'educació infantil*, documents per a l'organització i la gestió dels centres (sense data, en extracte) · Reial decret llei 42/2026, de 24 de novembre, a través de La Moncloa i de premsa del desembre · Consell d'Educació de Catalunya, document 3/2025, en extracte · Preinscripció 2026-2027 (Generalitat) · Reial decret 1052/2026 (BOE, llegit per al tema 41) · *Organització de les escoles bressol* (10/06/2026), ap. 2.2, en extracte · XTEC, mòduls 0016 i 0018.
 
 **Etapes i processos:** CDC, *Learn the Signs. Act Early*, fites de 9, 15 i 18 mesos i de 3 i 4 anys (revisió del 15/12/2026) · Warneken i Tomasello, *Science*, 311 (2006) · Lucca i altres, *Developmental Science*, 28 (2024) · Parten (1932), a través de fonts secundàries.
 
@@ -432,5 +432,5 @@ Tornem al parc. D'aquí a uns anys, la nena ja no mirarà enrere a cada deu pass
 **Escola bressol:** Ahnert, Pinquart i Lamb, *Child Development*, 77 (2006) · Drugli i altres, *Frontiers in Psychology*, 14 (2023) · Nystad i altres, *European Early Childhood Education Research Journal*, 29 (2021).
 
 ::: {custom-style="Alerta"}
-**⚠ Pendent de contrastar.** Dels **estudis** se n'han llegit resums o extractes, no el text sencer. La **convalidació** del Reial decret llei 42/2026 ve de premsa i de webs especialitzades. Les taxes d'**escolarització** surten d'un extracte del document del Consell d'Educació i no s'ha pogut obrir per comprovar-ne el curs. La vigència de les **ràtios** (8, 13 i 20) s'ha vist en aquest document i en un web divulgatiu, no al text del Decret 282/2006. Són coneixement general, sense l'original a la vista: les dates i formulacions de Spitz, Harlow, Bowlby i Ainsworth, les fases de formació del vincle, les edats de la taula 2.2, el camí de l'empatia, els orígens probables de cada patró, l'inici del joc separat per sexes, el que es diu dels germans i que l'escola bressol, per si sola, no perjudica el vincle amb la família. Que cap norma fixi la durada de la familiarització surt del **silenci** dels documents consultats, no d'una norma que ho digui. Els quatre passos amb el senyal, el comiat en quatre gestos, el programa «De mà en mà» i la SA són **elaboració pròpia**, a partir de les fonts citades.
+**⚠ Pendent de contrastar.** Dels **estudis** se n'han llegit resums o extractes, no el text sencer. La **convalidació** del Reial decret llei 42/2026 ve de premsa i de webs especialitzades. Les taxes d'**escolarització** surten d'un extracte del document del Consell d'Educació i no s'ha pogut obrir per comprovar-ne el curs. Les **ràtios** catalanes (8, 13 i 20) s'han vist en una còpia del text de 2006 del Decret 282/2006. No queda clar si l'apartat 2.2 dels **documents d'organització** obliga totes les escoles bressol o només les del Departament. Són coneixement general, sense l'original a la vista: les dates i formulacions de Spitz, Harlow, Bowlby i Ainsworth, les fases de formació del vincle, les edats de la taula 2.2, el camí de l'empatia, els orígens probables de cada patró, l'inici del joc separat per sexes, el que es diu dels germans i que l'escola bressol, per si sola, no perjudica el vincle amb la família. Que cap norma fixi la durada de la familiarització surt del **silenci** dels documents consultats, no d'una norma que ho digui. Els quatre passos amb el senyal, el comiat en quatre gestos, el programa «De mà en mà» i la SA són **elaboració pròpia**, a partir de les fonts citades.
 :::
