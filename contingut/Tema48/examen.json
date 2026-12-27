@@ -1,0 +1,386 @@
+[
+ {
+  "id": "48.1",
+  "part": "Afectivitat i regulació",
+  "t": "tria",
+  "q": "Què ha fet la tireta que la mestra posa en un genoll sense ferida?",
+  "o": [
+   "Li ha dit que l'han vist i que el que sent és de veritat",
+   "Li ha ensenyat que plorant s'aconsegueix el que es vol",
+   "Ha evitat que la caiguda s'infectés",
+   "L'ha distret perquè oblidés l'ensurt i tornés a jugar amb els altres"
+  ],
+  "per": "No cura cap ferida. Reconeix l'emoció, i per això pot tornar a jugar.",
+  "on": "dossier-introduccio"
+ },
+ {
+  "id": "48.2",
+  "part": "Afectivitat i regulació",
+  "t": "tria",
+  "q": "Quins són els tres fils del desenvolupament afectiu?",
+  "o": [
+   "Sentir, entendre i regular",
+   "Plorar, parlar i callar",
+   "Confiar, obeir i compartir amb els companys",
+   "Imitar, jugar i representar"
+  ],
+  "per": "Emocions cada cop més diferenciades, que s'entenen millor i es regulen millor.",
+  "on": "dossier-desenvolupament-de-lafectivitat-de-0-a-6"
+ },
+ {
+  "id": "48.3",
+  "part": "Afectivitat i regulació",
+  "t": "ordre",
+  "q": "Ordena com s'aprèn a calmar-se.",
+  "o": [
+   "L'adult el calma amb el cos",
+   "L'adult hi posa paraules i l'infant s'hi afegeix",
+   "L'infant se'n surt sol a estones"
+  ],
+  "per": "Me la calmen, ens la calmem, me la calmo.",
+  "on": "de-fora-cap-a-dins-com-saprèn-a-calmar-se"
+ },
+ {
+  "id": "48.4",
+  "part": "Afectivitat i regulació",
+  "t": "tria",
+  "q": "Un company diu que consolar tant malcria. Què li respons?",
+  "o": [
+   "Que cada vegada que algú el calma, n'aprèn",
+   "Que té raó a partir dels dos anys",
+   "Que només malcria si ho fa sempre la mateixa persona de l'escola",
+   "Que depèn del caràcter de cada infant"
+  ],
+  "per": "La regulació comença a fora. L'ajuda es retira a poc a poc, com a RODA.",
+  "on": "de-fora-cap-a-dins-com-saprèn-a-calmar-se"
+ },
+ {
+  "id": "48.5",
+  "part": "Afectivitat i regulació",
+  "t": "tria",
+  "q": "Què es pot dir de l'estudi sobre calmar amb el mòbil (Radesky, 2023)?",
+  "o": [
+   "Que hi ha relació amb més reactivitat, sobretot en nens",
+   "Que demostra que el mòbil causa rebequeries a qualsevol edat",
+   "Que no hi ha trobat cap relació",
+   "Que l'efecte només es veu en les nenes de menys de tres anys"
+  ],
+  "per": "422 infants de 3 a 5 anys. És una relació, i en els més impulsius va en els dos sentits.",
+  "on": "de-fora-cap-a-dins-com-saprèn-a-calmar-se"
+ },
+ {
+  "id": "48.6",
+  "part": "Emocions i sentiments",
+  "t": "tria",
+  "q": "Quina frase descriu un sentiment i no una emoció?",
+  "o": [
+   "Estima la seva mestra des del curs passat",
+   "S'enfada perquè li prenen la pala",
+   "S'espanta amb el soroll d'una moto que passa pel carrer",
+   "Riu quan li fan pessigolles"
+  ],
+  "per": "El sentiment dura, és més suau i hi ha pensament. L'emoció és breu i intensa.",
+  "on": "tres-paraules-que-es-confonen"
+ },
+ {
+  "id": "48.7",
+  "part": "Emocions i sentiments",
+  "t": "tria",
+  "q": "Un nen empeny perquè està enfadat. Quina resposta separa emoció i conducta?",
+  "o": [
+   "«Pots estar enfadat. Empènyer, no»",
+   "«Aquí no ens enfadem mai amb els amics»",
+   "«Fes-li un petó i ja està»",
+   "«Quan estiguis content, podràs tornar a jugar»"
+  ],
+  "per": "Totes les emocions són legítimes. El límit es posa a l'acte.",
+  "on": "acompanyar-en-cinc-passos"
+ },
+ {
+  "id": "48.8",
+  "part": "Emocions i sentiments",
+  "t": "tria",
+  "q": "Quina emoció reconeixen més fàcilment els infants, a totes les edats?",
+  "o": [
+   "L'alegria",
+   "La por",
+   "El fàstic",
+   "La sorpresa"
+  ],
+  "per": "129 estudis i 31.101 infants. Por i fàstic són les més difícils (Riddell, 2024).",
+  "on": "reconèixer-les-la-cara-no-ho-diu-tot"
+ },
+ {
+  "id": "48.9",
+  "part": "Emocions i sentiments",
+  "t": "tria",
+  "q": "Quin límit té el cartell amb cinc cares?",
+  "o": [
+   "Que la cara no diu sempre què sent algú",
+   "Que els infants no entenen dibuixos fins als sis anys",
+   "Que hi falten les emocions secundàries, que són les importants",
+   "Que el decret no permet fer-ne servir"
+  ],
+  "per": "Serveix per aprendre paraules. Per saber què sent, cal mirar el context i preguntar.",
+  "on": "reconèixer-les-la-cara-no-ho-diu-tot"
+ },
+ {
+  "id": "48.10",
+  "part": "Emocions i sentiments",
+  "t": "num",
+  "q": "En un estudi clàssic, quin percentatge d'infants de 4 a 6 anys tenia por de fantasmes i monstres?",
+  "r": 76,
+  "tol": 2,
+  "u": "%",
+  "per": "De 10 a 12 anys era el 5 %. En tenen por perquè ja els poden imaginar (Bauer, 1976).",
+  "on": "les-pors-una-fita-més"
+ },
+ {
+  "id": "48.11",
+  "part": "Emocions i sentiments",
+  "t": "tria",
+  "q": "Per què l'orgull i la vergonya apareixen més tard que l'alegria?",
+  "o": [
+   "Perquè demanen saber que ets algú i que et miren",
+   "Perquè depenen d'haver après a parlar amb frases completes",
+   "Perquè només s'aprenen a l'escola",
+   "Perquè són més intenses"
+  ],
+  "per": "Són emocions secundàries. Surten entre el segon i el tercer any.",
+  "on": "per-a-què-serveixen"
+ },
+ {
+  "id": "48.12",
+  "part": "Personalitat",
+  "t": "ordre",
+  "q": "Ordena les tres primeres etapes d'Erikson.",
+  "o": [
+   "Confiança o desconfiança",
+   "Autonomia o vergonya i dubte",
+   "Iniciativa o culpa"
+  ],
+  "per": "De 0 a 1 any i mig, d'1 i mig a 3 i de 3 a 6.",
+  "on": "erikson-tres-crisis-abans-dels-sis-anys"
+ },
+ {
+  "id": "48.13",
+  "part": "Personalitat",
+  "t": "ordre",
+  "q": "Ordena els tres moments del personalisme de Wallon.",
+  "o": [
+   "Oposició",
+   "Gràcia",
+   "Imitació"
+  ],
+  "per": "Cap als 3, els 4 i els 5 anys: «no», «mira'm» i ser com algú que admira.",
+  "on": "wallon-ara-cap-a-dins-ara-cap-a-fora"
+ },
+ {
+  "id": "48.14",
+  "part": "Personalitat",
+  "t": "tria",
+  "q": "Quina funció té el «no» dels tres anys, segons Wallon?",
+  "o": [
+   "Provar on acaba ell i on comences tu",
+   "Mostrar que el vincle amb la família és feble",
+   "Descarregar l'energia que li sobra",
+   "Aconseguir més atenció que els seus germans o companys"
+  ],
+  "per": "És la crisi d'oposició. L'adult tria poques batalles i clares.",
+  "on": "wallon-ara-cap-a-dins-ara-cap-a-fora"
+ },
+ {
+  "id": "48.15",
+  "part": "Personalitat",
+  "t": "tria",
+  "q": "Què vol dir l'ajust, en parlar de temperament?",
+  "o": [
+   "Com encaixen l'infant i el seu entorn",
+   "Corregir el caràcter abans dels tres anys",
+   "Que els germans s'assemblen",
+   "Adaptar les normes de l'aula a cada família que ho demana"
+  ],
+  "per": "El mateix infant mogut ho té més fàcil amb pati que en un pis petit (Thomas i Chess).",
+  "on": "el-temperament-no-tots-parteixen-del-mateix-lloc"
+ },
+ {
+  "id": "48.16",
+  "part": "Autoconcepte i autoestima",
+  "t": "tria",
+  "q": "Quina diferència hi ha entre autoconcepte i autoestima?",
+  "o": [
+   "El primer descriu i la segona valora",
+   "El primer és de grans i la segona, d'infants",
+   "El primer es mesura i la segona no es pot mesurar mai",
+   "Cap: són dues maneres de dir el mateix"
+  ],
+  "per": "«Tinc quatre anys i corro molt» i «m'agrada com soc».",
+  "on": "dossier-el-coneixement-de-si-mateix-autoconcepte"
+ },
+ {
+  "id": "48.17",
+  "part": "Autoconcepte i autoestima",
+  "t": "tria",
+  "q": "Què ensenyen els estudis fets a Kenya amb la prova del mirall?",
+  "o": [
+   "Que la prova no val com a mesura universal",
+   "Que allà els infants triguen sis anys a saber qui són",
+   "Que cal començar la prova abans dels 18 mesos",
+   "Que el mirall espanta els infants petits i no s'ha de fer servir"
+  ],
+  "per": "Gairebé cap dels 82 infants no es va tocar la taca. Una fita també és cultural (Broesch, 2011).",
+  "on": "com-es-construeix"
+ },
+ {
+  "id": "48.18",
+  "part": "Autoconcepte i autoestima",
+  "t": "num",
+  "q": "Quants anys tenien els 234 infants amb qui es va mesurar una autoestima clara amb una prova indirecta?",
+  "r": 5,
+  "tol": 0,
+  "u": "anys",
+  "per": "Cvencek, Greenwald i Meltzoff, 2016. No la saben explicar, però ja la tenen.",
+  "on": "lautoestima-abans-dels-sis-anys"
+ },
+ {
+  "id": "48.19",
+  "part": "Autoconcepte i autoestima",
+  "t": "tria",
+  "q": "Una nena ensenya un dibuix. Quin comentari s'ajusta més al que en sabem?",
+  "o": [
+   "«Has omplert tot el cel. Com has fet el violeta?»",
+   "«Ets la millor dibuixant de tota la classe, no paris mai!»",
+   "«Que bonic!»",
+   "«És el dibuix més increïble que he vist»"
+  ],
+  "per": "Descriure i interessar-se per com ho ha fet. Els superlatius posen el llistó massa amunt.",
+  "on": "lelogi-quin-ajuda-i-quin-no"
+ },
+ {
+  "id": "48.20",
+  "part": "Autoconcepte i autoestima",
+  "t": "tria",
+  "q": "Per què s'ha de ser prudent en citar Brummelman (2017) sobre l'elogi inflat?",
+  "o": [
+   "Perquè els infants tenien de 7 a 11 anys",
+   "Perquè només hi havia nenes",
+   "Perquè l'estudi es va fer amb mestres i no amb famílies",
+   "Perquè deia que tots els elogis són perjudicials"
+  ],
+  "per": "Eren 120 famílies. L'elogi inflat anava seguit d'autoestima més baixa. El no inflat, de cap canvi.",
+  "on": "lelogi-quin-ajuda-i-quin-no"
+ },
+ {
+  "id": "48.21",
+  "part": "Socialització i normes",
+  "t": "tria",
+  "q": "«No ha estat res. Mira, un ocell!» Quina de les quatre respostes és?",
+  "o": [
+   "Treure-hi importància",
+   "Desaprovar l'emoció",
+   "Deixar fer, sense guia",
+   "Acompanyar en cinc passos"
+  ],
+  "per": "Sol venir de qui l'estima. Es proposa afegir-hi una frase, no renyar la família.",
+  "on": "quatre-maneres-de-respondre-a-una-emoció"
+ },
+ {
+  "id": "48.22",
+  "part": "Socialització i normes",
+  "t": "ordre",
+  "q": "Ordena els cinc passos per acompanyar una emoció.",
+  "o": [
+   "Adonar-se'n",
+   "Acostar-s'hi",
+   "Escoltar i posar-hi nom",
+   "Acceptar-la i limitar l'acte",
+   "Buscar què s'hi pot fer"
+  ],
+  "per": "Per a les emocions de cada dia. Si està desbordat, primer va la seguretat (tema 42).",
+  "on": "acompanyar-en-cinc-passos"
+ },
+ {
+  "id": "48.23",
+  "part": "Socialització i normes",
+  "t": "tria",
+  "q": "Què conclou la revisió de Chaplin i Aldao sobre nens i nenes?",
+  "o": [
+   "Que les diferències són molt petites i depenen de qui mira",
+   "Que les nenes ploren el doble des del naixement",
+   "Que els nens no expressen tristesa abans dels sis anys",
+   "Que no hi ha cap diferència en cap edat ni en cap situació de les estudiades"
+  ],
+  "per": "166 estudis. Creixen amb desconeguts i companys: fa pensar en una norma social.",
+  "on": "nenes-i-nens-qui-té-permís-per-a-què"
+ },
+ {
+  "id": "48.24",
+  "part": "Socialització i normes",
+  "t": "tria",
+  "q": "Quin eix del Decret 21/2023 és el centre d'aquest tema?",
+  "o": [
+   "Un infant que creix amb autonomia i confiança",
+   "Un infant que descobreix l'entorn amb curiositat",
+   "Un infant que forma part de la diversitat del món",
+   "Un infant que es comunica amb diferents llenguatges"
+  ],
+  "per": "És l'eix 1: autoimatge ajustada i positiva, i viure les emocions amb seguretat afectiva.",
+  "on": "on-surt-al-decret-212023"
+ },
+ {
+  "id": "48.25",
+  "part": "Socialització i normes",
+  "t": "tria",
+  "q": "On parla la LOE de gestió emocional?",
+  "o": [
+   "A l'article 14.3",
+   "A l'article 76",
+   "A l'article 121.1",
+   "A l'article 40.1"
+  ],
+  "per": "Hi demana també una imatge positiva, equilibrada i igualitària. L'autoestima és al 14.6.",
+  "on": "la-resta-de-normes"
+ },
+ {
+  "id": "48.26",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "La Montse ha dit a la Sira, davant de tothom, que sembla un nadó. Com ho repara?",
+  "o": [
+   "Es disculpa davant del grup, sense excuses",
+   "Li ho diu a l'orella perquè no passi vergonya",
+   "Li deixa repartir els gots l'endemà com a compensació",
+   "Li explica que estava cansada i li demana que l'entengui"
+  ],
+  "per": "Ho havia dit davant de tothom. I no li demana ni perdó ni un petó.",
+  "on": "dossier-cas-practic-breu-la-sira-i-la-disculpa"
+ },
+ {
+  "id": "48.27",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "A La Cadernera, què es fa amb el racó de la calma?",
+  "o": [
+   "S'hi va per triar, i ningú no hi envia ningú",
+   "Es treu, perquè el decret no en parla",
+   "S'hi posa un rellotge de cinc minuts per a tothom",
+   "Es reserva per als infants que tenen un pla de suport"
+  ],
+  "per": "Si l'hi envien, funciona com un càstig.",
+  "on": "un-cas-resolt-en-esquema-la-cadernera"
+ },
+ {
+  "id": "48.28",
+  "part": "Cas, supòsit i aula",
+  "t": "tria",
+  "q": "On va la situació d'aprenentatge d'un cas que demana simular tècniques per treballar emocions amb infants?",
+  "o": [
+   "0016, RA6",
+   "0016, RA3",
+   "0015, RA4",
+   "Expressió i comunicació"
+  ],
+  "per": "El CA 6.4 parla d'expressar i identificar emocions. Expressió i comunicació és de la 625.",
+  "on": "on-ubicar-la-situació-daprenentatge"
+ }
+]
